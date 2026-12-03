@@ -1682,3 +1682,4 @@ details.dk-ans > summary { cursor: pointer; color: var(--accent); font-weight: 6
 .gantt-mark.today { background: #d64545; color: #fff; transform: translateX(-50%); z-index: 2; }
 .gantt-mark.deadline { color: #b45309; border: 1px dashed #b45309; background: var(--panel); transform: translateX(-100%); }
 .gantt-mark.band { color: var(--muted); background: rgba(120,120,130,0.12); }
+.gantt-date.inside { background: var(--panel); padding: 0 4px; border-radius: 3px; z-index: 3; }

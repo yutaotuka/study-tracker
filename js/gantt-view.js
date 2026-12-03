@@ -1,9 +1,9 @@
 // ★12/3（v6.19）：ガントチャート。大きめのカテゴリ → タスク（→ 手順）で期間と進み具合を見る
 // 手順の期間は日の割り当て（PLAN.days[].plan）から計算する。日付を手で持たないので、
 // 計画をずらしてもここは直さなくてよい。
-import * as store from "./storage.js?v=29";
-import { el, fmtDate, todayIso } from "./utils.js?v=29";
-import { PLAN } from "./data.js?v=29";
+import * as store from "./storage.js?v=31";
+import { el, fmtDate, todayIso } from "./utils.js?v=31";
+import { PLAN } from "./data.js?v=31";
 
 const DAY = 86400000;
 const toMs = (iso) => Date.parse(`${iso}T00:00:00Z`);
@@ -251,12 +251,14 @@ export function renderGantt(root, filters, rerender) {
       }),
       dateText
         ? el("span", {
-            class: "gantt-date",
             text: dateText,
+            class: `gantt-date${nearEnd && left < 160 ? " inside" : ""}`,
             attrs: {
-              style: nearEnd
-                ? `right:${trackW - left + 6}px`
-                : `left:${left + w + 6}px`,
+              style: !nearEnd
+                ? `left:${left + w + 6}px`
+                : left >= 160
+                  ? `right:${trackW - left + 6}px`
+                  : `left:${left + 6}px`,
             },
           })
         : null,
@@ -354,19 +356,41 @@ export function renderGantt(root, filters, rerender) {
         "ev",
         "夜の枠",
         `${ev.weekdays.join("・")} ${ev.time} ${ev.minutes}分`,
-        bar("cat-ev", ev.from, planEnd, null, "夜の枠", `${fmtDate(ev.from)}〜（朝の達成率には数えない）`)
+        bar("cat-ev", ev.from, (ev.sessions || []).at(-1)?.date || planEnd, null, "夜の枠", `${fmtDate(ev.from)}〜${fmtDate((ev.sessions || []).at(-1)?.date || planEnd)}・朝の達成率には数えない`)
       )
     );
     if (!closed.has("ev")) {
-      ev.items.forEach((it, i) => {
+      // 講座ごと（独習JSは周ごと）に、最初と最後の回の日付で棒にする
+      const groups = [];
+      for (const ss of ev.sessions || []) {
+        let g = groups.at(-1);
+        if (!g || g.course !== ss.course) groups.push((g = { course: ss.course, items: [] }));
+        g.items.push(ss);
+      }
+      groups.forEach((g, gi) => {
+        const from = g.items[0].date;
+        const to = g.items.at(-1).date;
+        if (!inRange(from, to)) return;
+        const doneNote = `${g.items.length}回`;
         rows.push(
           taskRow(
-            "gantt-task gantt-seq",
-            `${"①②③④⑤⑥⑦⑧⑨"[i] || i + 1} ${it.title}`,
-            i === 0 ? `${fmtDate(ev.from)}から` : "前が終わったら",
-            [el("span", { class: "gantt-seq-note", text: `順番に進める（長さは未定）・${it.why}`, attrs: { style: `left:${Math.max(0, x(ev.from)) + 6}px` } })]
+            "gantt-task",
+            `${"①②③④⑤⑥⑦⑧⑨"[gi] || gi + 1} ${g.course}`,
+            doneNote,
+            bar("cat-ev task", from, to, null, g.course, range2(from, to))
           )
         );
+        if (!filters.steps) return;
+        for (const ss of g.items) {
+          rows.push(
+            taskRow(
+              "gantt-step",
+              `第${ss.no}回 ${ss.what.join(" ／ ")}`,
+              ss.minutes ? `${ss.minutes}分` : "",
+              bar("cat-ev step", ss.date, ss.date, null, ss.what.join(" ／ "), `${fmtDate(ss.date)}（${ss.wd}）`)
+            )
+          );
+        }
       });
     }
   }

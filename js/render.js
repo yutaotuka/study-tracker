@@ -1,6 +1,6 @@
 // 画面描画（DOM組み立てのみ。イベント登録は main.js 側）
-import { PLAN } from "./data.js?v=29";
-import * as store from "./storage.js?v=29";
+import { PLAN } from "./data.js?v=31";
+import * as store from "./storage.js?v=31";
 import {
   CATS,
   CAT_CLASS,
@@ -16,7 +16,7 @@ import {
   TRACK_LIST,
   TRACK_CLASS,
   wdOf,
-} from "./utils.js?v=29";
+} from "./utils.js?v=31";
 
 // ---------- 集計 ----------
 export function weekStats(weekNo) {
@@ -277,18 +277,32 @@ export function renderToday(root) {
 export function eveningBox(day) {
   const ev = PLAN.evening;
   if (!ev || day.date < ev.from || !ev.weekdays.includes(day.wd)) return null;
+  const sessions = ev.sessions || [];
+  const i = sessions.findIndex((x) => x.date === day.date);
+  const cur = i >= 0 ? sessions[i] : null;
+  const next = i >= 0 ? sessions[i + 1] : sessions.find((x) => x.date > day.date);
   return el("div", {
     class: "evening-box",
     children: [
       el("h3", { text: `★夜の予定（${ev.time}・${ev.minutes}分）` }),
-      el("p", {
-        text: "上から順に進めます。前回の続きから。",
-      }),
-      el("ol", {
-        children: ev.items.map((it) =>
-          el("li", { text: `${it.title}（${it.src}）— ${it.why}` })
-        ),
-      }),
+      cur
+        ? el("p", {
+            children: [
+              el("strong", { text: `第${cur.no}回 ${cur.course}` }),
+              el("span", { class: "muted", text: cur.minutes ? `（動画 約${cur.minutes}分）` : "" }),
+            ],
+          })
+        : el("p", { class: "muted", text: "この日は夜の回がありません（年末年始など）。" }),
+      cur ? el("ul", { children: cur.what.map((w) => el("li", { text: w })) }) : null,
+      cur && !cur.course.startsWith("独習JS")
+        ? el("p", { class: "muted", text: "動画は20分まで。残りの10分で手元で試すか、明日の仕事で試すことを1行メモする。" })
+        : null,
+      next
+        ? el("p", {
+            class: "muted",
+            text: `次回 ${fmtDate(next.date)}（${next.wd}）：${next.course} ${next.what[0]}${next.what.length > 1 ? " ほか" : ""}`,
+          })
+        : null,
       el("p", { class: "muted", text: ev.note }),
     ],
   });

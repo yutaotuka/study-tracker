@@ -1,9 +1,9 @@
 // ★12/3（v6.19）：ガントチャート。大きめのカテゴリ → タスク（→ 手順）で期間と進み具合を見る
 // 手順の期間は日の割り当て（PLAN.days[].plan）から計算する。日付を手で持たないので、
 // 計画をずらしてもここは直さなくてよい。
-import * as store from "./storage.js?v=28";
-import { el, fmtDate, todayIso } from "./utils.js?v=28";
-import { PLAN } from "./data.js?v=28";
+import * as store from "./storage.js?v=29";
+import { el, fmtDate, todayIso } from "./utils.js?v=29";
+import { PLAN } from "./data.js?v=29";
 
 const DAY = 86400000;
 const toMs = (iso) => Date.parse(`${iso}T00:00:00Z`);
@@ -72,17 +72,14 @@ export function ganttRows() {
   return cats;
 }
 
-function monthTicks(start, end) {
-  const ticks = [];
-  const d = new Date(start);
-  d.setUTCDate(1);
-  if (d.getTime() < start) d.setUTCMonth(d.getUTCMonth() + 1);
-  while (d.getTime() <= end) {
-    ticks.push({ ms: d.getTime(), m: d.getUTCMonth() + 1, y: d.getUTCFullYear() });
-    d.setUTCMonth(d.getUTCMonth() + 1);
-  }
-  return ticks;
-}
+const WD_MS = (ms) => (new Date(ms).getUTCDay() + 6) % 7; // 0=月
+const mondayOf = (ms) => ms - WD_MS(ms) * DAY;
+const isoOf = (ms) => new Date(ms).toISOString().slice(0, 10);
+const md = (ms) => {
+  const d = new Date(ms);
+  return `${d.getUTCMonth() + 1}/${d.getUTCDate()}`;
+};
+const range2 = (a, b) => (a === b ? fmtDate(a) : `${fmtDate(a)}〜${fmtDate(b)}`);
 
 export function renderGantt(root, filters, rerender) {
   root.replaceChildren();
@@ -93,25 +90,33 @@ export function renderGantt(root, filters, rerender) {
   const after = PLAN.afterPlan || [];
   const planFirst = PLAN.days[0].date;
   const planEnd = PLAN.days.at(-1).date;
-  // 「この計画」は今月の頭から。済んだ期間を省いて、これからの分を広く見せる
-  const thisMonth = `${todayIso().slice(0, 7)}-01`;
-  const nearStart = thisMonth > planFirst && thisMonth < planEnd ? thisMonth : planFirst;
   const wide = filters.range === "next";
-  const rangeStart = toMs(filters.range === "all" ? planFirst : nearStart);
-  const rangeEnd = toMs(wide && after.length ? after.at(-1).to : planEnd) + DAY;
-  const span = rangeEnd - rangeStart;
-  const pct = (iso) =>
-    Math.min(100, Math.max(0, ((toMs(iso) - rangeStart) / span) * 100));
-  const width = (a, b) => Math.max(0.6, pct(b) + (DAY / span) * 100 - pct(a));
+  const todayMs = toMs(todayIso());
+
+  // ---- 目盛り：週表示は1日8px（1週56px）。次の計画までは月表示で1日2px ----
+  const dayPx = wide ? 2 : 8;
+  const weekMode = !wide;
+  let startMs;
+  if (filters.range === "all") startMs = mondayOf(toMs(planFirst));
+  else {
+    // 先週の月曜から（計画の範囲に収める）
+    const s0 = mondayOf(todayMs) - 7 * DAY;
+    startMs = Math.min(Math.max(s0, mondayOf(toMs(planFirst))), mondayOf(toMs(planEnd)));
+  }
+  const endMs = toMs(wide && after.length ? after.at(-1).to : planEnd) + DAY;
+  const days = Math.round((endMs - startMs) / DAY);
+  const trackW = days * dayPx;
+  const x = (iso) => Math.round(((toMs(iso) - startMs) / DAY) * dayPx);
+  const inRange = (from, to) => toMs(to) + DAY > startMs && toMs(from) < endMs;
 
   // ---- 操作 ----
   const rangeSel = el("select", {
     class: "gantt-range",
     attrs: { "aria-label": "表示する期間" },
     children: [
-      ["plan", "この計画（今月〜6/27）"],
-      ["all", "この計画の全部（9/10〜）"],
-      ["next", "次の計画まで（〜2028年）"],
+      ["plan", "週ごと：先週〜6/27"],
+      ["all", "週ごと：この計画の全部（9/10〜）"],
+      ["next", "月ごと：次の計画まで（〜2028年）"],
     ].map(([v, t]) => {
       const o = el("option", { text: t, attrs: { value: v } });
       if (v === filters.range) o.selected = true;
@@ -153,45 +158,112 @@ export function renderGantt(root, filters, rerender) {
     el("p", {
       class: "muted",
       text:
-        "カテゴリの行を押すと、タスクを開いたり閉じたりできます。棒の濃い部分は終わった手順の時間です。" +
-        "期間は日の割り当てから出しているので、計画をずらすと自動で動きます。",
+        "縦線は週の区切り（月曜）、棒の右の数字が期間です。赤い線が今日、点線が締切。" +
+        "カテゴリの行を押すと開いたり閉じたりできます。棒の濃い部分は終わった手順の時間です。",
     })
   );
 
-  // ---- 本体 ----
+  // ---- 見出し（月の行＋週の行） ----
+  const monthCells = [];
+  {
+    const d = new Date(startMs);
+    d.setUTCDate(1);
+    let prevY = null;
+    while (d.getTime() < endMs) {
+      const ms = Math.max(d.getTime(), startMs);
+      const y = d.getUTCFullYear();
+      const label = prevY === null || y !== prevY ? `${y}年${d.getUTCMonth() + 1}月` : `${d.getUTCMonth() + 1}月`;
+      const next = new Date(d);
+      next.setUTCMonth(next.getUTCMonth() + 1);
+      const visiblePx = ((Math.min(next.getTime(), endMs) - ms) / DAY) * dayPx;
+      if (visiblePx < 80) {
+        d.setUTCMonth(d.getUTCMonth() + 1);
+        continue; // 端で少ししか見えない月は名前を出さない（隣と重なるため）
+      }
+      prevY = y;
+      monthCells.push(
+        el("span", {
+          class: "gantt-month",
+          text: label,
+          attrs: { style: `left:${Math.round(((ms - startMs) / DAY) * dayPx)}px` },
+        })
+      );
+      d.setUTCMonth(d.getUTCMonth() + 1);
+    }
+  }
+  const weekCells = [];
+  const gridLines = [];
+  if (weekMode) {
+    for (let ms = startMs; ms < endMs; ms += 7 * DAY) {
+      const left = Math.round(((ms - startMs) / DAY) * dayPx);
+      const wk = PLAN.days.find((d) => d.date === isoOf(ms))?.week;
+      weekCells.push(
+        el("span", {
+          class: "gantt-week",
+          attrs: { style: `left:${left}px;width:${7 * dayPx}px`, title: wk != null ? `${wk}週目` : "" },
+          text: md(ms),
+        })
+      );
+      gridLines.push(el("i", { class: "gantt-vline", attrs: { style: `left:${left}px` } }));
+    }
+  } else {
+    const d = new Date(startMs);
+    d.setUTCDate(1);
+    d.setUTCMonth(d.getUTCMonth() + 1);
+    while (d.getTime() < endMs) {
+      gridLines.push(
+        el("i", { class: "gantt-vline", attrs: { style: `left:${Math.round(((d.getTime() - startMs) / DAY) * dayPx)}px` } })
+      );
+      d.setUTCMonth(d.getUTCMonth() + 1);
+    }
+  }
+
   const rows = [];
-  const header = el("div", {
-    class: "gantt-row gantt-head",
-    children: [
-      el("div", { class: "gantt-label", text: "" }),
-      el("div", {
-        class: "gantt-track",
-        children: monthTicks(rangeStart, rangeEnd).map((t) => {
-          const left = ((t.ms - rangeStart) / span) * 100;
-          return el("span", {
-            class: "gantt-tick",
-            text: t.m === 1 || wide ? `${String(t.y).slice(2)}/${t.m}` : `${t.m}月`,
-            attrs: { style: `left:${left}%` },
-          });
+  rows.push(
+    el("div", {
+      class: "gantt-row gantt-head",
+      children: [
+        el("div", { class: "gantt-label", text: weekMode ? "週の始まり（月曜）" : "" }),
+        el("div", {
+          class: "gantt-track",
+          children: [
+            el("div", { class: "gantt-months", children: monthCells }),
+            weekMode ? el("div", { class: "gantt-weeks", children: weekCells }) : null,
+          ],
         }),
-      }),
-    ],
-  });
-  rows.push(header);
+      ],
+    })
+  );
 
   const closed = new Set(filters.closed || []);
-  const bar = (cls, from, to, ratio, title) =>
-    el("div", {
-      class: `gantt-bar ${cls}`,
-      attrs: { style: `left:${pct(from)}%;width:${width(from, to)}%`, title },
-      children:
-        ratio != null
-          ? [el("div", { class: "gantt-fill", attrs: { style: `width:${Math.round(ratio * 100)}%` } })]
-          : [],
-    });
-  const inRange = (from, to) => toMs(to) + DAY > rangeStart && toMs(from) < rangeEnd;
+  const bar = (cls, from, to, ratio, title, dateText) => {
+    const left = x(from);
+    const w = Math.max(4, x(isoOf(toMs(to) + DAY)) - left);
+    const nearEnd = left + w > trackW - 90;
+    return [
+      el("div", {
+        class: `gantt-bar ${cls}`,
+        attrs: { style: `left:${left}px;width:${w}px`, title },
+        children:
+          ratio != null
+            ? [el("div", { class: "gantt-fill", attrs: { style: `width:${Math.round(ratio * 100)}%` } })]
+            : [],
+      }),
+      dateText
+        ? el("span", {
+            class: "gantt-date",
+            text: dateText,
+            attrs: {
+              style: nearEnd
+                ? `right:${trackW - left + 6}px`
+                : `left:${left + w + 6}px`,
+            },
+          })
+        : null,
+    ];
+  };
 
-  const catRow = (key, label, sub, barNode) => {
+  const catRow = (key, label, sub, bars) => {
     const isClosed = closed.has(key);
     const row = el("div", {
       class: `gantt-row gantt-cat${isClosed ? " closed" : ""}`,
@@ -205,7 +277,7 @@ export function renderGantt(root, filters, rerender) {
             sub ? el("span", { class: "gantt-sub", text: sub }) : null,
           ],
         }),
-        el("div", { class: "gantt-track", children: [barNode] }),
+        el("div", { class: "gantt-track", children: bars }),
       ],
     });
     const toggle = () => {
@@ -223,30 +295,30 @@ export function renderGantt(root, filters, rerender) {
     });
     return row;
   };
-  const taskRow = (cls, label, sub, barNode) =>
+  const taskRow = (cls, label, sub, bars) =>
     el("div", {
       class: `gantt-row ${cls}`,
       children: [
         el("div", {
           class: "gantt-label",
+          attrs: { title: label },
           children: [
-            el("span", { text: label }),
+            el("span", { class: "gantt-name", text: label }),
             sub ? el("span", { class: "gantt-sub", text: sub }) : null,
           ],
         }),
-        el("div", { class: "gantt-track", children: [barNode] }),
+        el("div", { class: "gantt-track", children: bars }),
       ],
     });
 
   for (const c of cats) {
     if (!inRange(c.from, c.to)) continue;
-    const ratio = c.h ? c.doneH / c.h : 0;
     rows.push(
       catRow(
         c.key,
         c.name,
-        `${fmtDate(c.from)}〜${fmtDate(c.to)}${c.deadline ? `・締切 ${fmtDate(c.deadline)}` : ""}・${c.doneH}/${c.h}h`,
-        bar(`cat-${c.key}`, c.from, c.to, ratio, `${c.name} ${c.from}〜${c.to}`)
+        `${c.deadline ? `締切 ${fmtDate(c.deadline)}・` : ""}${c.doneH}/${c.h}h`,
+        bar(`cat-${c.key}`, c.from, c.to, c.h ? c.doneH / c.h : 0, `${c.name} ${c.from}〜${c.to}`, range2(c.from, c.to))
       )
     );
     if (closed.has(c.key)) continue;
@@ -257,8 +329,8 @@ export function renderGantt(root, filters, rerender) {
         taskRow(
           `gantt-task${done ? " done" : ""}`,
           t.name,
-          `${fmtDate(t.from)}〜${fmtDate(t.to)}・${t.h}h`,
-          bar(`cat-${c.key} task`, t.from, t.to, t.h ? t.doneH / t.h : 0, `${t.name} ${t.from}〜${t.to}`)
+          `${t.h}h`,
+          bar(`cat-${c.key} task`, t.from, t.to, t.h ? t.doneH / t.h : 0, `${t.name} ${t.from}〜${t.to}`, range2(t.from, t.to))
         )
       );
       if (!filters.steps) continue;
@@ -267,8 +339,8 @@ export function renderGantt(root, filters, rerender) {
           taskRow(
             `gantt-step${s.done ? " done" : ""}`,
             `${s.done ? "✓ " : ""}${s.name}`,
-            `${fmtDate(s.from)}${s.to !== s.from ? `〜${fmtDate(s.to)}` : ""}・${s.h}h`,
-            bar(`cat-${c.key} step`, s.from, s.to, s.done ? 1 : 0, s.name)
+            `${s.h}h`,
+            bar(`cat-${c.key} step`, s.from, s.to, s.done ? 1 : 0, s.name, range2(s.from, s.to))
           )
         );
       }
@@ -281,8 +353,8 @@ export function renderGantt(root, filters, rerender) {
       catRow(
         "ev",
         "夜の枠",
-        `${ev.weekdays.join("・")} ${ev.time} ${ev.minutes}分・朝の達成率には数えない`,
-        bar("cat-ev", ev.from, planEnd, null, "夜の枠")
+        `${ev.weekdays.join("・")} ${ev.time} ${ev.minutes}分`,
+        bar("cat-ev", ev.from, planEnd, null, "夜の枠", `${fmtDate(ev.from)}〜（朝の達成率には数えない）`)
       )
     );
     if (!closed.has("ev")) {
@@ -291,8 +363,8 @@ export function renderGantt(root, filters, rerender) {
           taskRow(
             "gantt-task gantt-seq",
             `${"①②③④⑤⑥⑦⑧⑨"[i] || i + 1} ${it.title}`,
-            i === 0 ? `${fmtDate(ev.from)}から・順番に` : "前が終わったら",
-            el("div", { class: "gantt-seq-note", text: it.why })
+            i === 0 ? `${fmtDate(ev.from)}から` : "前が終わったら",
+            [el("span", { class: "gantt-seq-note", text: `順番に進める（長さは未定）・${it.why}`, attrs: { style: `left:${Math.max(0, x(ev.from)) + 6}px` } })]
           )
         );
       });
@@ -305,36 +377,68 @@ export function renderGantt(root, filters, rerender) {
       catRow(
         "after",
         "次の計画（6/27より後）",
-        "1つずつ。日の割り当ては6/27の後に作る",
-        bar("cat-after", after[0].from, after.at(-1).to, null, "次の計画")
+        "1つずつ",
+        bar("cat-after", after[0].from, after.at(-1).to, null, "次の計画", `${after[0].when.replace(/〜.*/, "")}〜`)
       )
     );
     if (!closed.has("after")) {
       for (const a of after) {
-        rows.push(
-          taskRow("gantt-task", a.what, a.when, bar("cat-after task", a.from, a.to, null, a.how))
-        );
+        rows.push(taskRow("gantt-task", a.what, "", bar("cat-after task", a.from, a.to, null, a.how, a.when)));
       }
     }
-  } else if (after.length) {
-    rows.push(
-      el("p", {
-        class: "muted gantt-after-note",
-        text: `6/27より後（${after.map((a) => a.what).join(" → ")}）は「次の計画まで」を選ぶと出ます。`,
-      })
-    );
   }
 
-  // 今日の線
-  const t = todayIso();
-  const chart = el("div", { class: "gantt", children: rows });
-  if (toMs(t) >= rangeStart && toMs(t) < rangeEnd) {
-    chart.appendChild(
+  // ---- 重ねる線：週の区切り・年末年始・締切・今日（名前は見出しの3段目に出す） ----
+  const overlay = [...gridLines];
+  const marks = [];
+  const mark = (cls, left, text) =>
+    marks.push(el("span", { class: `gantt-mark ${cls}`, text, attrs: { style: `left:${left}px` } }));
+  const rest = PLAN.days.filter((d) => d.rest).map((d) => d.date);
+  if (rest.length && inRange(rest[0], rest.at(-1))) {
+    const l = x(rest[0]);
+    overlay.push(
       el("div", {
-        class: "gantt-today",
-        attrs: { style: `--today:${pct(t) / 100}`, title: `今日 ${fmtDate(t)}` },
+        class: "gantt-band",
+        attrs: { style: `left:${l}px;width:${x(isoOf(toMs(rest.at(-1)) + DAY)) - l}px` },
       })
     );
+    mark("band", l, "年末年始");
   }
-  root.appendChild(el("div", { class: "gantt-scroll", children: [chart] }));
+  for (const c of cats) {
+    if (!c.deadline || !inRange(c.deadline, c.deadline)) continue;
+    overlay.push(
+      el("div", {
+        class: "gantt-deadline",
+        attrs: { style: `left:${x(isoOf(toMs(c.deadline) + DAY))}px` },
+      })
+    );
+    mark("deadline", x(isoOf(toMs(c.deadline) + DAY)), `締切 ${fmtDate(c.deadline)}`);
+  }
+  if (todayMs >= startMs && todayMs < endMs) {
+    overlay.push(
+      el("div", {
+        class: "gantt-today",
+        attrs: { style: `left:${x(todayIso()) + Math.round(dayPx / 2)}px`, title: `今日 ${fmtDate(todayIso())}` },
+      })
+    );
+    mark("today", x(todayIso()) + Math.round(dayPx / 2), `今日 ${fmtDate(todayIso())}`);
+  }
+
+  rows[0].querySelector(".gantt-track").appendChild(el("div", { class: "gantt-marks", children: marks }));
+  const chart = el("div", {
+    class: "gantt",
+    attrs: { style: `--track:${trackW}px` },
+    children: [...rows, el("div", { class: "gantt-overlay", children: overlay })],
+  });
+  if (after.length && !wide) {
+    root.appendChild(el("div", { class: "gantt-scroll", children: [chart] }));
+    root.appendChild(
+      el("p", {
+        class: "muted gantt-after-note",
+        text: `6/27より後（${after.map((a) => a.what).join(" → ")}）は「月ごと：次の計画まで」を選ぶと出ます。`,
+      })
+    );
+  } else {
+    root.appendChild(el("div", { class: "gantt-scroll", children: [chart] }));
+  }
 }

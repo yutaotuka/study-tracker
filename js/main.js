@@ -1,10 +1,10 @@
 // 初期化・ルーティング・イベント登録
-import * as store from "./storage.js?v=28";
-import * as view from "./render.js?v=28";
-import * as sync from "./sync.js?v=28";
-import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=28";
-import { PLAN } from "./data.js?v=28";
-import * as gantt from "./gantt-view.js?v=28";
+import * as store from "./storage.js?v=29";
+import * as view from "./render.js?v=29";
+import * as sync from "./sync.js?v=29";
+import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=29";
+import { PLAN } from "./data.js?v=29";
+import * as gantt from "./gantt-view.js?v=29";
 
 const main = document.querySelector("#main");
 const nav = document.querySelector("#nav");
@@ -25,8 +25,8 @@ let dokushu = null;
 async function loadDokushu() {
   if (!dokushu) {
     const [data, dview] = await Promise.all([
-      import("./dokushu.js?v=28"),
-      import("./dokushu-view.js?v=28"),
+      import("./dokushu.js?v=29"),
+      import("./dokushu-view.js?v=29"),
     ]);
     dokushu = { data: data.DOKUSHU, view: dview };
   }

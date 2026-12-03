@@ -1,6 +1,6 @@
 // 画面描画（DOM組み立てのみ。イベント登録は main.js 側）
-import { PLAN } from "./data.js?v=28";
-import * as store from "./storage.js?v=28";
+import { PLAN } from "./data.js?v=29";
+import * as store from "./storage.js?v=29";
 import {
   CATS,
   CAT_CLASS,
@@ -16,7 +16,7 @@ import {
   TRACK_LIST,
   TRACK_CLASS,
   wdOf,
-} from "./utils.js?v=28";
+} from "./utils.js?v=29";
 
 // ---------- 集計 ----------
 export function weekStats(weekNo) {

@@ -1,6 +1,6 @@
 // 画面描画（DOM組み立てのみ。イベント登録は main.js 側）
-import { PLAN } from "./data.js?v=25";
-import * as store from "./storage.js?v=25";
+import { PLAN } from "./data.js?v=28";
+import * as store from "./storage.js?v=28";
 import {
   CATS,
   CAT_CLASS,
@@ -16,7 +16,7 @@ import {
   TRACK_LIST,
   TRACK_CLASS,
   wdOf,
-} from "./utils.js?v=25";
+} from "./utils.js?v=28";
 
 // ---------- 集計 ----------
 export function weekStats(weekNo) {
@@ -264,12 +264,34 @@ export function renderToday(root) {
           class: "muted",
           text: "「コア」を先に片付けてください。時間が足りない日は「余力」を落として構いません。前後1〜2日のずれは問題ありません。",
         }),
+        outOfRange ? null : eveningBox(day),
         todayRefBox(day),
         outOfRange ? null : todayChecks(day),
         outOfRange ? null : todayLog(day),
       ],
     })
   );
+}
+
+// ★12/3（v6.19）：夜の枠。月・火・木の18:30〜。朝の割り当て・達成率とは別に出す
+export function eveningBox(day) {
+  const ev = PLAN.evening;
+  if (!ev || day.date < ev.from || !ev.weekdays.includes(day.wd)) return null;
+  return el("div", {
+    class: "evening-box",
+    children: [
+      el("h3", { text: `★夜の予定（${ev.time}・${ev.minutes}分）` }),
+      el("p", {
+        text: "上から順に進めます。前回の続きから。",
+      }),
+      el("ol", {
+        children: ev.items.map((it) =>
+          el("li", { text: `${it.title}（${it.src}）— ${it.why}` })
+        ),
+      }),
+      el("p", { class: "muted", text: ev.note }),
+    ],
+  });
 }
 
 // ★今日やることの中に「飛ばした章に戻る」ものがあれば、その場に出す。
@@ -1581,6 +1603,24 @@ export function renderRules(root) {
     })
   );
   root.appendChild(phaseList());
+
+  // ★12/3（v6.19）：6/27より後の順番。日の割り当ては持たない
+  if (PLAN.afterPlan && PLAN.afterPlan.length) {
+    root.appendChild(el("h2", { text: "この計画の後（次の計画）" }));
+    root.appendChild(
+      el("ol", {
+        class: "after-plan",
+        children: PLAN.afterPlan.map((a) =>
+          el("li", {
+            children: [
+              el("strong", { text: `${a.when}：${a.what}` }),
+              el("p", { class: "muted", text: a.how }),
+            ],
+          })
+        ),
+      })
+    );
+  }
 
   root.appendChild(el("h2", { text: "前提" }));
   const totalTarget = round1(sum(PLAN.days, (d) => d.target));

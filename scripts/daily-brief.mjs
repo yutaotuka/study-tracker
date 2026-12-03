@@ -97,6 +97,14 @@ export function buildMessage(plan, progress, dateIso) {
     lines.push(`• [${label(p)}] ${p.todo} — ${p.h}h`);
   }
 
+  // ★12/3（v6.19）：夜の枠（月・火・木）。朝の割り当てとは別に1行だけ出す
+  const ev = plan.evening;
+  if (ev && day.date >= ev.from && ev.weekdays.includes(day.wd)) {
+    lines.push("");
+    lines.push(`*夜の予定（${ev.time}・${ev.minutes}分）*`);
+    lines.push(`• ${ev.items.map((it) => it.title).join(" → ")}（前回の続きから）`);
+  }
+
   // ★飛ばしたJSの章に戻る場面がある日は、その節をここに出す。
   //   アプリを開かなくても、朝の通知だけで「どこを開けばいいか」が分かる。
   const refMap = Object.fromEntries(

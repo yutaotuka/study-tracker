@@ -1,14 +1,15 @@
 // 初期化・ルーティング・イベント登録
-import * as store from "./storage.js?v=25";
-import * as view from "./render.js?v=25";
-import * as sync from "./sync.js?v=25";
-import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=25";
-import { PLAN } from "./data.js?v=25";
+import * as store from "./storage.js?v=28";
+import * as view from "./render.js?v=28";
+import * as sync from "./sync.js?v=28";
+import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=28";
+import { PLAN } from "./data.js?v=28";
+import * as gantt from "./gantt-view.js?v=28";
 
 const main = document.querySelector("#main");
 const nav = document.querySelector("#nav");
 
-const VIEWS = ["summary", "steps", "tasks", "logs", "refs", "dokushu", "rules"];
+const VIEWS = ["summary", "gantt", "steps", "tasks", "logs", "refs", "dokushu", "rules"];
 
 const filters = {
   steps: { week: "all", cat: "all", q: "", hideDone: false, coreOnly: false },
@@ -16,6 +17,7 @@ const filters = {
   logs: { week: "all" },
   refs: { track: "all" },
   dokushu: { round: "r2", ch: "all", show: "all" },
+  gantt: { range: "plan", steps: false, closed: [] },
 };
 
 // 独習JSタブ。問題データが大きいので、タブを開いたときに1度だけ読み込む
@@ -23,8 +25,8 @@ let dokushu = null;
 async function loadDokushu() {
   if (!dokushu) {
     const [data, dview] = await Promise.all([
-      import("./dokushu.js?v=25"),
-      import("./dokushu-view.js?v=25"),
+      import("./dokushu.js?v=28"),
+      import("./dokushu-view.js?v=28"),
     ]);
     dokushu = { data: data.DOKUSHU, view: dview };
   }
@@ -59,6 +61,7 @@ function render() {
     btn.classList.toggle("active", btn.dataset.view === v);
   }
   if (v === "summary") view.renderSummary(main);
+  else if (v === "gantt") gantt.renderGantt(main, filters.gantt, render);
   else if (v === "steps") view.renderSteps(main, filters.steps);
   else if (v === "tasks") view.renderTasks(main, filters.tasks);
   else if (v === "logs") view.renderLogs(main, filters.logs);

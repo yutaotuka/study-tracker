@@ -1,18 +1,18 @@
-// 学習計画v6（2026/9/10〜2027/6/6・全39週）の静的データ
-// 目標 427.0h ／ コア 201.5h ／ 余力 13.0h ／ バッファ 225.5h
+// 学習計画v6（2026/9/10〜2027/6/27・全42週）の静的データ
+// 目標 461.5h ／ コア 216.0h ／ 余力 13.0h ／ バッファ 245.5h
 export const PLAN = {
   "meta": {
     "version": "v6",
-    "revisedOn": "2026-11-24",
-    "period": "9/10〜6/6",
-    "coreHours": 201.5,
+    "revisedOn": "2026-12-03",
+    "period": "9/10〜6/27",
+    "coreHours": 216.0,
     "optionalHours": 13.0,
-    "totalHours": 214.5,
-    "targetHours": 427.0,
-    "bufferHours": 225.5,
-    "spareHours": 172.0,
-    "assignedHours": 201.5,
-    "note": "★11/24更新（v6.17）。11/11〜11/24も学習が滞ったので、TS本2.1〜2.4（v5s125）を11/25に置き、後ろをさらに2週ずらした。締切は TS本1周目12/27 ／ React本1周目2/7 ／ 自作3/28 ／ 2・3周目5/30（予備週5/31〜6/6）。年末年始の週は空けたまま。★11/11（v6.16）。10/27〜11/10は学習が滞ったので、TS本2.1〜2.4（v5s125）を11/11に置き、後ろを2週ずらした。締切は TS本1周目12/13 ／ React本1周目1/24 ／ 自作3/14 ／ 2・3周目5/16（予備週5/17〜5/23）。年末年始の週は空けた。★10/25（v6.15）。本人の判断で、本2冊を3周する形に組み替えた。TS本（プロを目指す人のためのTypeScript入門）1周目 11/29 → React本（挫折しないReactの教科書）1周目 1/10 → 白紙から自作 2/28 → 2周目（予想問題）・3周目（白紙お題）5/2。5/3〜5/9はGWの予備。第1期の残り（React公式の手順）・11/28の判定・テスト（フェーズB）・棚卸し（フェーズC）は外した。1日の目標は平日1.5h／土日2.0h、予備日は木・日のまま。コアは週6〜7.5h。独習JSの2・3周目は別枠のまま（計画の時間に入れない）"
+    "totalHours": 229.0,
+    "targetHours": 461.5,
+    "bufferHours": 245.5,
+    "spareHours": 192.0,
+    "assignedHours": 216.0,
+    "note": "★12/3更新（v6.19）。本人の相談で、自作アプリにFigmaでの画面設計・Claude Codeでのレビューと機能追加・CMSへの組み込みを足し、2週延ばした（自作4/18・2・3周目6/20・予備週6/21〜6/27）。夜の枠（月・火・木18:30〜・30分）を足した（Claude Code講座 → 独習JS）。6/27より後はデザイン→AIマネタイズ→iOS→電気工事士。★12/3（v6.18）。11/25〜12/3も学習が滞ったので、TS本2.1〜2.4（v5s125）を12/4に置き、後ろをさらに1週ずらした。締切は TS本1周目1/10 ／ React本1周目2/14 ／ 自作4/4 ／ 2・3周目6/6（予備週6/7〜6/13）。年末年始の週は空けたまま。★11/11（v6.16）。10/27〜11/10は学習が滞ったので、TS本2.1〜2.4（v5s125）を11/11に置き、後ろを2週ずらした。締切は TS本1周目12/13 ／ React本1周目1/24 ／ 自作3/14 ／ 2・3周目5/16（予備週5/17〜5/23）。年末年始の週は空けた。★10/25（v6.15）。本人の判断で、本2冊を3周する形に組み替えた。TS本（プロを目指す人のためのTypeScript入門）1周目 11/29 → React本（挫折しないReactの教科書）1周目 1/10 → 白紙から自作 2/28 → 2周目（予想問題）・3周目（白紙お題）5/2。5/3〜5/9はGWの予備。第1期の残り（React公式の手順）・11/28の判定・テスト（フェーズB）・棚卸し（フェーズC）は外した。1日の目標は平日1.5h／土日2.0h、予備日は木・日のまま。コアは週6〜7.5h。独習JSの2・3周目は別枠のまま（計画の時間に入れない）"
   },
   "phases": [
     {
@@ -20,68 +20,68 @@ export const PLAN = {
       "name": "第1期",
       "weeks": [
         1,
-        15
+        17
       ],
       "title": "TypeScript本を1周する",
-      "deadline": "2026-12-27",
+      "deadline": "2027-01-10",
       "aim": "TS本（プロを目指す人のためのTypeScript入門）の全章を読み、力試しを先に自分で解いた状態にする",
-      "note": "★10/25に組み替えた。1〜6週目は動画（柴山コース）とTS-3・React環境まで終えた実績。7週目からTS本を1章から読む。今の案件で少しTSを使うので、TSを先に置いた。★11/11・11/24に後ろ倒し（10/27〜11/24は学習が滞った）。締切は11/29→12/13→12/27",
+      "note": "★10/25に組み替えた。1〜6週目は動画（柴山コース）とTS-3・React環境まで終えた実績。7週目からTS本を1章から読む。今の案件で少しTSを使うので、TSを先に置いた。★11/11・11/24・12/3に後ろ倒し（10/27〜12/3は学習が滞った）。締切は11/29→12/13→12/27→1/10。16週目（12/28〜1/3）は年末年始で割り当てなし。9章と締めは年明けの17週目",
       "start": "2026-09-14",
-      "end": "2026-12-27",
-      "target": 172.5,
+      "end": "2027-01-10",
+      "target": 185.5,
       "core": 59.0,
       "optional": 7.0,
-      "buffer": 113.5
+      "buffer": 126.5
     },
     {
       "key": "p2",
       "name": "第2期",
       "weeks": [
-        16,
-        21
+        18,
+        22
       ],
       "title": "React本を1周する",
-      "deadline": "2027-02-07",
+      "deadline": "2027-02-14",
       "aim": "React本（挫折しないReactの教科書）の全章を読み、ToDoアプリをTSで書き直した状態にする",
-      "note": "React公式は答え合わせ用に回す。4章のToDoアプリは写経のあと本を閉じてTSで書き直す。16週目（12/28〜1/3）は年末年始で、割り当てなし（11/11の後ろ倒しで空けた）",
-      "start": "2026-12-28",
-      "end": "2027-02-07",
-      "target": 59.0,
+      "note": "React公式は答え合わせ用に回す。4章のToDoアプリは写経のあと本を閉じてTSで書き直す。★12/3の後ろ倒しで、React本は年明け（1/11）から",
+      "start": "2027-01-11",
+      "end": "2027-02-14",
+      "target": 57.5,
       "core": 35.0,
       "optional": 1.0,
-      "buffer": 24.0
+      "buffer": 22.5
     },
     {
       "key": "pa",
       "name": "フェーズA",
       "weeks": [
-        22,
-        28
+        23,
+        31
       ],
       "title": "白紙から自作する",
-      "deadline": "2027-03-28",
+      "deadline": "2027-04-18",
       "aim": "要件定義から自分でやったアプリを1本、公開した状態にする",
-      "note": "★一番重要。本は写経がベース、ここは白紙から。配布版は28週目の読み比べ（A-6）まで開かない。本に無い useReducer・カスタムフック・依存配列のバグ・List<T> もここでやる",
-      "start": "2027-02-08",
-      "end": "2027-03-28",
-      "target": 80.5,
-      "core": 48.5,
+      "note": "★一番重要。本は写経がベース、ここは白紙から。配布版は31週目の読み比べ（A-6）まで開かない。本に無い useReducer・カスタムフック・依存配列のバグ・List<T> もここでやる。★12/3に、Figmaでの画面設計・Claude Codeでのレビューと機能追加・CMSへの組み込みを足して、2週延ばした",
+      "start": "2027-02-15",
+      "end": "2027-04-18",
+      "target": 103.5,
+      "core": 63.0,
       "optional": 5.0,
-      "buffer": 32.0
+      "buffer": 40.5
     },
     {
       "key": "pr",
       "name": "2・3周目",
       "weeks": [
-        29,
-        38
+        32,
+        41
       ],
       "title": "本を2周目（予想問題）・3周目（白紙お題）で回す",
-      "deadline": "2027-05-30",
+      "deadline": "2027-06-20",
       "aim": "2冊の内容を、見ないで書ける状態にする",
-      "note": "読み直しではない。2周目はコードの結果を先に書いてから実行、3周目はお題を見て本を閉じて書く（独習JSと同じ形）。38週目（5/31〜6/6）は予備週で、割り当てなし。★11/11の後ろ倒しで、GW（5/3〜5/9）は通常の週になった",
-      "start": "2027-03-29",
-      "end": "2027-06-06",
+      "note": "読み直しではない。2周目はコードの結果を先に書いてから実行、3周目はお題を見て本を閉じて書く（独習JSと同じ形）。41週目（6/21〜6/27）は予備週で、割り当てなし。★3周目は2周目が終わった時点（5月）で、○が付いた章を外してよい。★11/11の後ろ倒しで、GW（5/3〜5/9）は通常の週になった",
+      "start": "2027-04-19",
+      "end": "2027-06-27",
       "target": 115.0,
       "core": 59.0,
       "optional": 0,
@@ -205,7 +205,7 @@ export const PLAN = {
       "end": "2026-11-29",
       "js": "―",
       "cc": "―",
-      "other": "★11/25（水）から再開。TS本 2章（基本の文法と型・FizzBuzz）・3.1〜3.2（オブジェクトの型）",
+      "other": "★学習が滞った週（11/24に一度後ろ倒し）",
       "phase": "p1",
       "phaseName": "第1期"
     },
@@ -215,7 +215,7 @@ export const PLAN = {
       "end": "2026-12-06",
       "js": "―",
       "cc": "―",
-      "other": "TS本 3.3〜3.8（部分型・配列・★分割代入・力試し）・4.1〜4.2（関数の型・★アロー関数）",
+      "other": "★12/4（金）から再開。TS本 2章（基本の文法と型・FizzBuzz）",
       "phase": "p1",
       "phaseName": "第1期"
     },
@@ -225,7 +225,7 @@ export const PLAN = {
       "end": "2026-12-13",
       "js": "―",
       "cc": "―",
-      "other": "TS本 4.3〜4.6（ジェネリクス・力試し）・5章（クラス）",
+      "other": "TS本 3.1〜3.8（オブジェクトの型・部分型・配列・★分割代入・力試し）・4.1〜4.2（関数の型・★アロー関数）",
       "phase": "p1",
       "phaseName": "第1期"
     },
@@ -234,8 +234,8 @@ export const PLAN = {
       "start": "2026-12-14",
       "end": "2026-12-20",
       "js": "―",
-      "cc": "Cursorの使い分け（余力枠）",
-      "other": "TS本 6章（ユニオン・絞り込み・keyof・unknown・高度な型・タグ付きユニオン）",
+      "cc": "―",
+      "other": "TS本 4.3〜4.6（ジェネリクス・力試し）・5章（クラス）",
       "phase": "p1",
       "phaseName": "第1期"
     },
@@ -244,8 +244,8 @@ export const PLAN = {
       "start": "2026-12-21",
       "end": "2026-12-27",
       "js": "―",
-      "cc": "―",
-      "other": "TS本 7章（モジュール）・8章（非同期）・9章（tsconfig）／ ★力試しを白紙で解き直す（締め 12/27）",
+      "cc": "Cursorの使い分け（余力枠）",
+      "other": "TS本 6章（ユニオン・絞り込み・keyof・unknown・高度な型・タグ付きユニオン）",
       "phase": "p1",
       "phaseName": "第1期"
     },
@@ -256,8 +256,8 @@ export const PLAN = {
       "js": "―",
       "cc": "―",
       "other": "★年末年始。割り当てなし（12/29〜1/3は目標0h、12/28も予備日）",
-      "phase": "p2",
-      "phaseName": "第2期"
+      "phase": "p1",
+      "phaseName": "第1期"
     },
     {
       "no": 17,
@@ -265,9 +265,9 @@ export const PLAN = {
       "end": "2027-01-10",
       "js": "―",
       "cc": "―",
-      "other": "React本 1章・2章（JSの基礎）・3.1〜3.3（環境・JSX）",
-      "phase": "p2",
-      "phaseName": "第2期"
+      "other": "TS本 7章（モジュール）・8章（非同期）・9章（tsconfig）／ ★力試しを白紙で解き直す（締め 1/10）",
+      "phase": "p1",
+      "phaseName": "第1期"
     },
     {
       "no": 18,
@@ -275,7 +275,7 @@ export const PLAN = {
       "end": "2027-01-17",
       "js": "―",
       "cc": "―",
-      "other": "React本 3.4〜3.9（props・state・イベント・レンダリング・key）",
+      "other": "React本 1章・2章（JSの基礎）・3.1〜3.3（環境・JSX）",
       "phase": "p2",
       "phaseName": "第2期"
     },
@@ -285,7 +285,7 @@ export const PLAN = {
       "end": "2027-01-24",
       "js": "―",
       "cc": "―",
-      "other": "React本 4章（ToDoアプリ）→ ★本を閉じてTSで書き直す ／ 5章（Context）",
+      "other": "React本 3.4〜3.9（props・state・イベント・レンダリング・key）",
       "phase": "p2",
       "phaseName": "第2期"
     },
@@ -295,7 +295,7 @@ export const PLAN = {
       "end": "2027-01-31",
       "js": "―",
       "cc": "―",
-      "other": "React本 6.1〜6.6（メモアプリ：ルーティング・一覧・追加・通知）",
+      "other": "React本 4章（ToDoアプリ）→ ★本を閉じてTSで書き直す ／ 5章（Context）",
       "phase": "p2",
       "phaseName": "第2期"
     },
@@ -305,7 +305,7 @@ export const PLAN = {
       "end": "2027-02-07",
       "js": "―",
       "cc": "―",
-      "other": "React本 6.7〜6.10（編集・削除・ページネーション・検索）・7章（DevTools・最適化・TS）（締め 2/7）",
+      "other": "React本 6.1〜6.6（メモアプリ：ルーティング・一覧・追加・通知）",
       "phase": "p2",
       "phaseName": "第2期"
     },
@@ -315,9 +315,9 @@ export const PLAN = {
       "end": "2027-02-14",
       "js": "―",
       "cc": "―",
-      "other": "【A①】★配布版は開かない。題材を決める(A-1) → 型を先に決める(A-7) → Vite（React＋TS）",
-      "phase": "pa",
-      "phaseName": "フェーズA"
+      "other": "React本 6.7〜6.10（編集・削除・ページネーション・検索）・7章（DevTools・最適化・TS）（締め 2/14）",
+      "phase": "p2",
+      "phaseName": "第2期"
     },
     {
       "no": 23,
@@ -325,7 +325,7 @@ export const PLAN = {
       "end": "2027-02-21",
       "js": "―",
       "cc": "―",
-      "other": "【A①】構成とGit ／【A②】一覧表示 ／ 絞り込みUI",
+      "other": "【A①】★配布版は開かない。題材を決める(A-1) → ★Figmaで画面を設計する（デザインの4原則・ワイヤー・画面）",
       "phase": "pa",
       "phaseName": "フェーズA"
     },
@@ -333,9 +333,9 @@ export const PLAN = {
       "no": 24,
       "start": "2027-02-22",
       "end": "2027-02-28",
-      "js": "★Ch10を回収：正規表現 ／ Date",
+      "js": "―",
       "cc": "―",
-      "other": "【A②】★キーワード検索(A-2) ／【A③】日付での絞り込みと並べ替え(A-3) ／ 一度公開する",
+      "other": "【A①】型を先に決める(A-7) → Vite（React＋TS） ／ 構成とGit",
       "phase": "pa",
       "phaseName": "フェーズA"
     },
@@ -343,9 +343,9 @@ export const PLAN = {
       "no": 25,
       "start": "2027-03-01",
       "end": "2027-03-07",
-      "js": "★Ch15を回収：preventDefault とイベント伝播",
+      "js": "★Ch10を回収：正規表現",
       "cc": "―",
-      "other": "【A③】URLクエリ ／ フォーム追加(A-4) ／【A④】モーダル(A-5)",
+      "other": "【A②】一覧表示 ／ 絞り込みUI ／ ★キーワード検索(A-2)",
       "phase": "pa",
       "phaseName": "フェーズA"
     },
@@ -353,9 +353,9 @@ export const PLAN = {
       "no": 26,
       "start": "2027-03-08",
       "end": "2027-03-14",
-      "js": "―",
+      "js": "★Ch10を回収：Date",
       "cc": "―",
-      "other": "【A④】Escキーとクリーンアップ ／ localStorage ／ ★依存配列のバグ(R-2) ／ 集計",
+      "other": "【A③】日付での絞り込みと並べ替え(A-3) ／ 一度公開する ／ URLクエリ",
       "phase": "pa",
       "phaseName": "フェーズA"
     },
@@ -363,9 +363,9 @@ export const PLAN = {
       "no": 27,
       "start": "2027-03-15",
       "end": "2027-03-21",
-      "js": "―",
+      "js": "★Ch15を回収：preventDefault とイベント伝播",
       "cc": "―",
-      "other": "【A⑤】★useReducer(R-5) ／ カスタムフック ／ List<T> ／ 可視化",
+      "other": "【A③】★フォーム追加(A-4) ／【A④】★モーダル(A-5) ／ Escキーとクリーンアップ",
       "phase": "pa",
       "phaseName": "フェーズA"
     },
@@ -375,7 +375,7 @@ export const PLAN = {
       "end": "2027-03-28",
       "js": "―",
       "cc": "―",
-      "other": "【A⑤】★型の見直し ／ README ／ ★配布版を初めて開いて読み比べる(A-6) ／ 差分の言語化（締め 3/28）",
+      "other": "【A④】localStorage ／ ★依存配列のバグ(R-2) ／ 集計 ／ 可視化",
       "phase": "pa",
       "phaseName": "フェーズA"
     },
@@ -385,9 +385,9 @@ export const PLAN = {
       "end": "2027-04-04",
       "js": "―",
       "cc": "―",
-      "other": "TS本2周目（予想問題）1〜4章",
-      "phase": "pr",
-      "phaseName": "2・3周目"
+      "other": "【A⑤】★useReducer(R-5) ／ カスタムフック ／ List<T> ／ 型の見直し",
+      "phase": "pa",
+      "phaseName": "フェーズA"
     },
     {
       "no": 30,
@@ -395,9 +395,9 @@ export const PLAN = {
       "end": "2027-04-11",
       "js": "―",
       "cc": "―",
-      "other": "TS本2周目 5〜6章",
-      "phase": "pr",
-      "phaseName": "2・3周目"
+      "other": "【A⑥】★Claude Codeでレビューと機能追加 → 自分のコードと比べる ／ CMSを立てる",
+      "phase": "pa",
+      "phaseName": "フェーズA"
     },
     {
       "no": 31,
@@ -405,9 +405,9 @@ export const PLAN = {
       "end": "2027-04-18",
       "js": "―",
       "cc": "―",
-      "other": "TS本2周目 7〜9章 ／ React本2周目 1〜3.5",
-      "phase": "pr",
-      "phaseName": "2・3周目"
+      "other": "【A⑥】★CMSに組み込む ／ README ／ ★配布版を初めて開いて読み比べる(A-6) ／ 差分の言語化（締め 4/18）",
+      "phase": "pa",
+      "phaseName": "フェーズA"
     },
     {
       "no": 32,
@@ -415,7 +415,7 @@ export const PLAN = {
       "end": "2027-04-25",
       "js": "―",
       "cc": "―",
-      "other": "React本2周目 3.6〜5章",
+      "other": "TS本2周目（予想問題）1〜4章",
       "phase": "pr",
       "phaseName": "2・3周目"
     },
@@ -425,7 +425,7 @@ export const PLAN = {
       "end": "2027-05-02",
       "js": "―",
       "cc": "―",
-      "other": "React本2周目 6〜7章",
+      "other": "TS本2周目 5〜6章",
       "phase": "pr",
       "phaseName": "2・3周目"
     },
@@ -435,7 +435,7 @@ export const PLAN = {
       "end": "2027-05-09",
       "js": "―",
       "cc": "―",
-      "other": "TS本3周目（白紙お題）2〜5章",
+      "other": "TS本2周目 7〜9章 ／ React本2周目 1〜3.5",
       "phase": "pr",
       "phaseName": "2・3周目"
     },
@@ -445,7 +445,7 @@ export const PLAN = {
       "end": "2027-05-16",
       "js": "―",
       "cc": "―",
-      "other": "TS本3周目 6〜9章 ／ 力試しを全部白紙で（GWの週）",
+      "other": "React本2周目 3.6〜5章",
       "phase": "pr",
       "phaseName": "2・3周目"
     },
@@ -455,7 +455,7 @@ export const PLAN = {
       "end": "2027-05-23",
       "js": "―",
       "cc": "―",
-      "other": "React本3周目 2〜5章 ／ ★ToDoアプリを白紙からTSで",
+      "other": "React本2周目 6〜7章 ／ ★○が付いた章を3周目から外すか決める",
       "phase": "pr",
       "phaseName": "2・3周目"
     },
@@ -465,7 +465,7 @@ export const PLAN = {
       "end": "2027-05-30",
       "js": "―",
       "cc": "―",
-      "other": "React本3周目 6〜7章 ／ ★全体の締め・次の計画（5/30）",
+      "other": "TS本3周目（白紙お題）2〜5章",
       "phase": "pr",
       "phaseName": "2・3周目"
     },
@@ -475,7 +475,37 @@ export const PLAN = {
       "end": "2027-06-06",
       "js": "―",
       "cc": "―",
-      "other": "★予備週（5/31〜6/6）。割り当てなし。遅れていなければ休む",
+      "other": "TS本3周目 6〜9章 ／ 力試しを全部白紙で",
+      "phase": "pr",
+      "phaseName": "2・3周目"
+    },
+    {
+      "no": 39,
+      "start": "2027-06-07",
+      "end": "2027-06-13",
+      "js": "―",
+      "cc": "―",
+      "other": "React本3周目 2〜5章 ／ ★ToDoアプリを白紙からTSで",
+      "phase": "pr",
+      "phaseName": "2・3周目"
+    },
+    {
+      "no": 40,
+      "start": "2027-06-14",
+      "end": "2027-06-20",
+      "js": "―",
+      "cc": "―",
+      "other": "React本3周目 6〜7章 ／ ★全体の締め・次の計画（6/20）",
+      "phase": "pr",
+      "phaseName": "2・3周目"
+    },
+    {
+      "no": 41,
+      "start": "2027-06-21",
+      "end": "2027-06-27",
+      "js": "―",
+      "cc": "―",
+      "other": "★予備週（6/21〜6/27）。割り当てなし。遅れていなければ休む",
       "phase": "pr",
       "phaseName": "2・3周目"
     }
@@ -771,7 +801,7 @@ export const PLAN = {
     },
     {
       "id": "v5s24",
-      "week": 18,
+      "week": 19,
       "cat": "振り返り",
       "no": 1,
       "todo": "ReactとJSの対応関係を整理する(どこがJSの知識で説明できるか)",
@@ -799,7 +829,7 @@ export const PLAN = {
     },
     {
       "id": "v5s27",
-      "week": 26,
+      "week": 28,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "★依存配列を空にして古い値を掴むバグを再現し、直す(課題R-2)",
@@ -817,7 +847,7 @@ export const PLAN = {
     },
     {
       "id": "v5s34",
-      "week": 14,
+      "week": 15,
       "cat": "Claude Code",
       "no": 1,
       "todo": "Cursorをインストールし、Claude Codeとの使い分けを決める(課題CC-6)",
@@ -831,7 +861,7 @@ export const PLAN = {
     },
     {
       "id": "v5s35",
-      "week": 13,
+      "week": 14,
       "cat": "振り返り",
       "no": 1,
       "todo": "週の振り返りと日次ログ",
@@ -845,7 +875,7 @@ export const PLAN = {
     },
     {
       "id": "v5s47",
-      "week": 15,
+      "week": 17,
       "cat": "振り返り",
       "no": 1,
       "todo": "5週間を1枚に総括し、スキルシートに書ける形にする",
@@ -859,7 +889,7 @@ export const PLAN = {
     },
     {
       "id": "v5s48",
-      "week": 15,
+      "week": 17,
       "cat": "振り返り",
       "no": 2,
       "todo": "最終の日次ログ記入と達成率の確認",
@@ -873,7 +903,7 @@ export const PLAN = {
     },
     {
       "id": "v5s49",
-      "week": 22,
+      "week": 23,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "★ここで題材を決める。配布版は開かない。作りたいものを箇条書きで書き出す(課題A-1)",
@@ -893,9 +923,9 @@ export const PLAN = {
     },
     {
       "id": "v5s50",
-      "week": 22,
+      "week": 24,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 1,
       "todo": "画面とデータを設計する。★型を先に決めて types.ts に書く",
       "out": "types.ts",
       "h": 2.5,
@@ -911,9 +941,9 @@ export const PLAN = {
     },
     {
       "id": "v5s51",
-      "week": 22,
+      "week": 24,
       "cat": "TS/React/Next",
-      "no": 3,
+      "no": 2,
       "todo": "Vite でプロジェクトを作る(React + TypeScript)",
       "out": "起動する",
       "h": 1.5,
@@ -929,9 +959,9 @@ export const PLAN = {
     },
     {
       "id": "v5s52",
-      "week": 23,
+      "week": 24,
       "cat": "TS/React/Next",
-      "no": 1,
+      "no": 3,
       "todo": "ディレクトリ構成を自分で決めて、理由を design-log.md に書く",
       "out": "構成と理由",
       "h": 1.5,
@@ -947,9 +977,9 @@ export const PLAN = {
     },
     {
       "id": "v5s53",
-      "week": 23,
+      "week": 24,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 4,
       "todo": "GitHubにリポジトリを作り、最初のコミットとpushをする",
       "out": "リポジトリ",
       "h": 1.0,
@@ -965,9 +995,9 @@ export const PLAN = {
     },
     {
       "id": "v5s54",
-      "week": 23,
+      "week": 25,
       "cat": "TS/React/Next",
-      "no": 3,
+      "no": 1,
       "todo": "一覧表示を作る。ダミーデータを型付きで描画する",
       "out": "一覧が出る",
       "h": 2.5,
@@ -983,7 +1013,7 @@ export const PLAN = {
     },
     {
       "id": "v5s55",
-      "week": 22,
+      "week": 23,
       "cat": "振り返り",
       "no": 1,
       "todo": "第1期(9/14〜10/18)の総括と、フェーズAの週の進め方を決める",
@@ -997,9 +1027,9 @@ export const PLAN = {
     },
     {
       "id": "v5s56",
-      "week": 23,
+      "week": 25,
       "cat": "TS/React/Next",
-      "no": 4,
+      "no": 2,
       "todo": "絞り込みUIを作る。状態をどこに持つかは自分で決める",
       "out": "絞り込みが効く",
       "h": 2.5,
@@ -1015,9 +1045,9 @@ export const PLAN = {
     },
     {
       "id": "v5s57",
-      "week": 24,
+      "week": 25,
       "cat": "TS/React/Next",
-      "no": 1,
+      "no": 3,
       "todo": "★キーワード検索。部分一致・大文字小文字を無視する(課題A-2)",
       "out": "検索が効く",
       "h": 2.5,
@@ -1035,9 +1065,9 @@ export const PLAN = {
     },
     {
       "id": "v5s58",
-      "week": 24,
+      "week": 26,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 1,
       "todo": "★日付での絞り込みと並べ替えを作る(課題A-3)",
       "out": "期間で絞れる",
       "h": 2.5,
@@ -1055,9 +1085,9 @@ export const PLAN = {
     },
     {
       "id": "v5s59",
-      "week": 25,
+      "week": 26,
       "cat": "TS/React/Next",
-      "no": 1,
+      "no": 2,
       "todo": "絞り込み条件をURLのクエリに持たせる(URLSearchParams。リロードしても残る)",
       "out": "URLで共有できる",
       "h": 2.0,
@@ -1073,7 +1103,7 @@ export const PLAN = {
     },
     {
       "id": "v5s60",
-      "week": 24,
+      "week": 26,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "ここまでをVercelにデプロイして一度公開する",
@@ -1091,7 +1121,7 @@ export const PLAN = {
     },
     {
       "id": "v5s61",
-      "week": 24,
+      "week": 26,
       "cat": "振り返り",
       "no": 1,
       "todo": "週の振り返り。詰まった箇所を weak-points.md に1件だけ書く",
@@ -1105,9 +1135,9 @@ export const PLAN = {
     },
     {
       "id": "v5s62",
-      "week": 25,
+      "week": 27,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 1,
       "todo": "★フォームで記録を追加する。送信でページが再読み込みされる問題を直す(課題A-4)",
       "out": "追加できる",
       "h": 2.5,
@@ -1125,9 +1155,9 @@ export const PLAN = {
     },
     {
       "id": "v5s63",
-      "week": 25,
+      "week": 27,
       "cat": "TS/React/Next",
-      "no": 3,
+      "no": 2,
       "todo": "★モーダルを作る。外側をクリックしたら閉じるようにする(課題A-5)",
       "out": "モーダルが動く",
       "h": 2.5,
@@ -1145,9 +1175,9 @@ export const PLAN = {
     },
     {
       "id": "v5s64",
-      "week": 26,
+      "week": 27,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 3,
       "todo": "Escキーでも閉じられるようにする。後片付け(クリーンアップ)まで書く",
       "out": "キーでも閉じる",
       "h": 1.5,
@@ -1165,9 +1195,9 @@ export const PLAN = {
     },
     {
       "id": "v5s65",
-      "week": 26,
+      "week": 28,
       "cat": "TS/React/Next",
-      "no": 3,
+      "no": 2,
       "todo": "localStorageに保存して復元する。壊れたデータが入っていても落ちないようにする",
       "out": "リロードしても残る",
       "h": 2.0,
@@ -1183,7 +1213,7 @@ export const PLAN = {
     },
     {
       "id": "v5s67",
-      "week": 26,
+      "week": 28,
       "cat": "振り返り",
       "no": 1,
       "todo": "キーボード操作とフォーカスの扱いを見直す(余力)",
@@ -1197,9 +1227,9 @@ export const PLAN = {
     },
     {
       "id": "v5s68",
-      "week": 26,
+      "week": 28,
       "cat": "TS/React/Next",
-      "no": 4,
+      "no": 3,
       "todo": "集計を作る。件数・合計・割合のどれかを出す（トラッカーなら週別の合計と達成率）",
       "out": "集計が出る",
       "h": 2.5,
@@ -1217,9 +1247,9 @@ export const PLAN = {
     },
     {
       "id": "v5s69",
-      "week": 27,
+      "week": 28,
       "cat": "TS/React/Next",
-      "no": 1,
+      "no": 4,
       "todo": "進捗バーかグラフで見えるようにする",
       "out": "視覚化できた",
       "h": 2.0,
@@ -1235,7 +1265,7 @@ export const PLAN = {
     },
     {
       "id": "v5s70",
-      "week": 28,
+      "week": 31,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "READMEと設計判断メモを書く(何を作ったか / なぜそう作ったか)",
@@ -1253,7 +1283,7 @@ export const PLAN = {
     },
     {
       "id": "v5s71",
-      "week": 28,
+      "week": 31,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "★人が書いた同じ規模のコードと自分の設計を読み比べる(課題A-6)。トラッカーを作ったなら配布版を初めて開く。別の題材なら公開リポジトリを1つ選ぶ",
@@ -1273,7 +1303,7 @@ export const PLAN = {
     },
     {
       "id": "v5s72",
-      "week": 28,
+      "week": 31,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "差分を言語化して design-log.md に書く。どちらが良いかも自分で判断する",
@@ -1291,7 +1321,7 @@ export const PLAN = {
     },
     {
       "id": "v5s73",
-      "week": 28,
+      "week": 31,
       "cat": "振り返り",
       "no": 1,
       "todo": "フェーズAの総括。スキルシートに書ける形にする",
@@ -1325,9 +1355,9 @@ export const PLAN = {
     },
     {
       "id": "v5s119",
-      "week": 27,
+      "week": 29,
       "cat": "TS/React/Next",
-      "no": 4,
+      "no": 1,
       "todo": "★useReducer に書き換える。自作アプリの追加・削除・絞り込みの更新を reducer 1か所に集める(課題R-5)",
       "out": "reducer と Action の型",
       "h": 2.0,
@@ -1343,9 +1373,9 @@ export const PLAN = {
     },
     {
       "id": "v5s120",
-      "week": 27,
+      "week": 29,
       "cat": "TS/React/Next",
-      "no": 5,
+      "no": 2,
       "todo": "カスタムフックに切り出す(useLocalStorage など)。戻り値に型を付ける",
       "out": "型付きのカスタムフック",
       "h": 1.5,
@@ -1361,9 +1391,9 @@ export const PLAN = {
     },
     {
       "id": "v5s122",
-      "week": 27,
+      "week": 29,
       "cat": "TS/React/Next",
-      "no": 6,
+      "no": 3,
       "todo": "ジェネリックなコンポーネントを書く。List<T> で自作アプリの別の一覧も描けるようにする",
       "out": "List<T> が動く",
       "h": 1.0,
@@ -1379,9 +1409,9 @@ export const PLAN = {
     },
     {
       "id": "v5s123",
-      "week": 28,
+      "week": 29,
       "cat": "TS/React/Next",
-      "no": 6,
+      "no": 4,
       "todo": "★自作アプリの型を見直す。ユーティリティ型とタグ付きユニオンで書き直せる所を直す",
       "out": "直した箇所と理由",
       "h": 2.0,
@@ -1415,9 +1445,9 @@ export const PLAN = {
     },
     {
       "id": "v5s125",
-      "week": 11,
+      "week": 12,
       "cat": "TS/React/Next",
-      "no": 7,
+      "no": 1,
       "todo": "TS本 2.1〜2.4：文と式・変数・プリミティブ型・演算子",
       "out": "例のコードを打って結果を予想",
       "h": 2.0,
@@ -1433,9 +1463,9 @@ export const PLAN = {
     },
     {
       "id": "v5s126",
-      "week": 11,
+      "week": 12,
       "cat": "TS/React/Next",
-      "no": 8,
+      "no": 2,
       "todo": "TS本 2.5〜2.6：制御構文。★力試しのFizzBuzzは解説を読む前に自分で解く",
       "out": "FizzBuzz（自分で書いたもの）",
       "h": 2.0,
@@ -1451,9 +1481,9 @@ export const PLAN = {
     },
     {
       "id": "v5s127",
-      "week": 11,
+      "week": 13,
       "cat": "TS/React/Next",
-      "no": 9,
+      "no": 1,
       "todo": "TS本 3.1〜3.2：オブジェクトとオブジェクトの型（type / interface / インデックスシグネチャ / readonly / typeof）",
       "out": "data.ts の型と見比べたメモ",
       "h": 1.5,
@@ -1469,9 +1499,9 @@ export const PLAN = {
     },
     {
       "id": "v5s128",
-      "week": 12,
+      "week": 13,
       "cat": "TS/React/Next",
-      "no": 1,
+      "no": 2,
       "todo": "TS本 3.3〜3.4：部分型関係・型引数を持つ型",
       "out": "部分型を自分の例で1つ書く",
       "h": 2.0,
@@ -1487,9 +1517,9 @@ export const PLAN = {
     },
     {
       "id": "v5s129",
-      "week": 12,
+      "week": 13,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 3,
       "todo": "TS本 3.5〜3.7：配列・タプル・分割代入・組み込みオブジェクト ★3.1.5のスプレッドと分割代入は10/16の抜け",
       "out": "{...obj, name} が書ける",
       "h": 2.0,
@@ -1508,9 +1538,9 @@ export const PLAN = {
     },
     {
       "id": "v5s130",
-      "week": 12,
+      "week": 13,
       "cat": "TS/React/Next",
-      "no": 3,
+      "no": 4,
       "todo": "TS本 3.8：力試し「データ処理」。★解説の前に自分で解く",
       "out": "自分の解答と解説の差分メモ",
       "h": 1.0,
@@ -1526,9 +1556,9 @@ export const PLAN = {
     },
     {
       "id": "v5s131",
-      "week": 12,
+      "week": 13,
       "cat": "TS/React/Next",
-      "no": 4,
+      "no": 5,
       "todo": "TS本 4.1〜4.2：関数の作り方・関数の型 ★アロー関数の省略形と暗黙のreturn",
       "out": "{} の有無で戻り値が変わる例を書ける",
       "h": 2.0,
@@ -1544,7 +1574,7 @@ export const PLAN = {
     },
     {
       "id": "v5s132",
-      "week": 13,
+      "week": 14,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本 4.3〜4.5：関数型の部分型関係・ジェネリクス・スコープ",
@@ -1562,7 +1592,7 @@ export const PLAN = {
     },
     {
       "id": "v5s133",
-      "week": 13,
+      "week": 14,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本 4.6：力試し（簡単な関数・コールバック関数）。★解説の前に自分で解く",
@@ -1580,7 +1610,7 @@ export const PLAN = {
     },
     {
       "id": "v5s134",
-      "week": 13,
+      "week": 14,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本 5.1〜5.3：クラスの宣言・クラスの型・継承",
@@ -1600,7 +1630,7 @@ export const PLAN = {
     },
     {
       "id": "v5s135",
-      "week": 13,
+      "week": 14,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "TS本 5.4〜5.6：this・例外処理・力試し（クラス⇄関数の書き換え）",
@@ -1618,7 +1648,7 @@ export const PLAN = {
     },
     {
       "id": "v5s136",
-      "week": 14,
+      "week": 15,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本 6.1〜6.2：ユニオン型・インターセクション型・リテラル型・widening",
@@ -1636,7 +1666,7 @@ export const PLAN = {
     },
     {
       "id": "v5s137",
-      "week": 14,
+      "week": 15,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本 6.3〜6.4：型の絞り込み・keyof・lookup型 ★案件のTSで出たら書き足す",
@@ -1654,7 +1684,7 @@ export const PLAN = {
     },
     {
       "id": "v5s138",
-      "week": 14,
+      "week": 15,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本 6.5〜6.7：as・any と unknown・さらに高度な型（never・型述語・mapped・conditional・組み込みの型）",
@@ -1672,7 +1702,7 @@ export const PLAN = {
     },
     {
       "id": "v5s139",
-      "week": 14,
+      "week": 15,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "TS本 6.8：力試し「タグ付きユニオン」(1)〜(3)。★解説の前に自分で解く",
@@ -1690,7 +1720,7 @@ export const PLAN = {
     },
     {
       "id": "v5s140",
-      "week": 15,
+      "week": 17,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本 7章：モジュール（import / export・default・型のimport・npm・@types）★10/16の抜け（CJS/ESMの書き分け）",
@@ -1710,7 +1740,7 @@ export const PLAN = {
     },
     {
       "id": "v5s141",
-      "week": 15,
+      "week": 17,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本 8.1〜8.3：非同期処理・コールバック・Promise",
@@ -1728,7 +1758,7 @@ export const PLAN = {
     },
     {
       "id": "v5s142",
-      "week": 15,
+      "week": 17,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本 8.4〜8.5：async/await・力試し（fs/promises・タイムアウト）",
@@ -1746,7 +1776,7 @@ export const PLAN = {
     },
     {
       "id": "v5s143",
-      "week": 15,
+      "week": 17,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "TS本 9章：tsconfig（strict・strictNullChecks・noUncheckedIndexedAccess）。data.ts で有効にして出たエラーを直す",
@@ -1764,10 +1794,10 @@ export const PLAN = {
     },
     {
       "id": "v5s144",
-      "week": 15,
+      "week": 17,
       "cat": "振り返り",
       "no": 3,
-      "todo": "★TS本1周目の締め（12/27の区切り）：各章の力試しを1つずつ白紙でもう一度解く",
+      "todo": "★TS本1周目の締め（1/10の区切り）：各章の力試しを1つずつ白紙でもう一度解く",
       "out": "解けた／解けなかった章の一覧",
       "h": 1.0,
       "tier": "コア",
@@ -1782,7 +1812,7 @@ export const PLAN = {
     },
     {
       "id": "v5s145",
-      "week": 17,
+      "week": 18,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "React本 1章・2.1〜2.3：Reactとは・変数と定数・条件分岐とよく使う省略記法",
@@ -1800,7 +1830,7 @@ export const PLAN = {
     },
     {
       "id": "v5s146",
-      "week": 17,
+      "week": 18,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "React本 2.4〜2.5：配列とオブジェクトの便利な記法・関数 ★スプレッド・アロー関数・filter/map",
@@ -1820,7 +1850,7 @@ export const PLAN = {
     },
     {
       "id": "v5s147",
-      "week": 17,
+      "week": 18,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "React本 2.6〜2.7：繰り返し処理・非同期処理（Promise / async / await）",
@@ -1838,7 +1868,7 @@ export const PLAN = {
     },
     {
       "id": "v5s148",
-      "week": 17,
+      "week": 18,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "React本 3.1〜3.3：開発環境・はじめてのReactアプリ・JSXの基本文法 ★クイックスタートの写経と見比べる",
@@ -1856,9 +1886,9 @@ export const PLAN = {
     },
     {
       "id": "v5s149",
-      "week": 18,
+      "week": 19,
       "cat": "TS/React/Next",
-      "no": 1,
+      "no": 4,
       "todo": "React本 3.4〜3.5：JSXの実践的な使い方・コンポーネントとprops ★propsにTSの型を付けてみる",
       "out": "型付きpropsが動く",
       "h": 2.0,
@@ -1874,9 +1904,9 @@ export const PLAN = {
     },
     {
       "id": "v5s150",
-      "week": 18,
+      "week": 19,
       "cat": "TS/React/Next",
-      "no": 2,
+      "no": 5,
       "todo": "React本 3.6〜3.7：state（状態管理）・イベント処理",
       "out": "入力が state に反映される",
       "h": 2.0,
@@ -1894,9 +1924,9 @@ export const PLAN = {
     },
     {
       "id": "v5s151",
-      "week": 18,
+      "week": 19,
       "cat": "TS/React/Next",
-      "no": 3,
+      "no": 6,
       "todo": "React本 3.8〜3.9：レンダリング・リストとキー ★商品データ20件で一覧を出す",
       "out": "data.ts から一覧が出る",
       "h": 2.0,
@@ -1912,7 +1942,7 @@ export const PLAN = {
     },
     {
       "id": "v5s152",
-      "week": 19,
+      "week": 20,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "React本 4.1〜4.3：ToDoアプリ（一覧の表示・追加）",
@@ -1930,7 +1960,7 @@ export const PLAN = {
     },
     {
       "id": "v5s153",
-      "week": 19,
+      "week": 20,
       "cat": "TS/React/Next",
       "no": 5,
       "todo": "React本 4.4〜4.6：ToDoアプリ（完了・削除・状態での絞り込み）",
@@ -1948,7 +1978,7 @@ export const PLAN = {
     },
     {
       "id": "v5s154",
-      "week": 19,
+      "week": 20,
       "cat": "TS/React/Next",
       "no": 6,
       "todo": "★ToDoアプリを本を閉じてTSで書き直す（写経で終わらせない・ルール5b）",
@@ -1966,7 +1996,7 @@ export const PLAN = {
     },
     {
       "id": "v5s155",
-      "week": 19,
+      "week": 20,
       "cat": "TS/React/Next",
       "no": 7,
       "todo": "React本 5章：グローバルステートとContext API",
@@ -1984,7 +2014,7 @@ export const PLAN = {
     },
     {
       "id": "v5s156",
-      "week": 20,
+      "week": 21,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "React本 6.1〜6.3：メモアプリ（全体像・ルーティング・バックエンドのセットアップ）",
@@ -2002,7 +2032,7 @@ export const PLAN = {
     },
     {
       "id": "v5s157",
-      "week": 20,
+      "week": 21,
       "cat": "TS/React/Next",
       "no": 5,
       "todo": "React本 6.4：メモの一覧を表示する（useEffect とデータ取得）",
@@ -2020,7 +2050,7 @@ export const PLAN = {
     },
     {
       "id": "v5s158",
-      "week": 20,
+      "week": 21,
       "cat": "TS/React/Next",
       "no": 6,
       "todo": "React本 6.5：新しいメモを追加する（フォーム）",
@@ -2038,7 +2068,7 @@ export const PLAN = {
     },
     {
       "id": "v5s159",
-      "week": 20,
+      "week": 21,
       "cat": "TS/React/Next",
       "no": 7,
       "todo": "React本 6.6：通知メッセージ（★11/11の後ろ倒しで、年末年始の12/28から外した）",
@@ -2056,9 +2086,9 @@ export const PLAN = {
     },
     {
       "id": "v5s160",
-      "week": 21,
+      "week": 22,
       "cat": "TS/React/Next",
-      "no": 4,
+      "no": 5,
       "todo": "React本 6.7〜6.8：メモの編集・削除",
       "out": "編集と削除が動く",
       "h": 2.0,
@@ -2074,9 +2104,9 @@ export const PLAN = {
     },
     {
       "id": "v5s161",
-      "week": 21,
+      "week": 22,
       "cat": "TS/React/Next",
-      "no": 5,
+      "no": 6,
       "todo": "React本 6.9〜6.10：ページネーション・検索",
       "out": "ページ送りと検索が動く",
       "h": 2.0,
@@ -2092,9 +2122,9 @@ export const PLAN = {
     },
     {
       "id": "v5s162",
-      "week": 21,
+      "week": 22,
       "cat": "TS/React/Next",
-      "no": 6,
+      "no": 7,
       "todo": "React本 7.1〜7.2：DevToolsでデバッグ・パフォーマンス最適化 ★どの操作でどこが再レンダーされるか観察する",
       "out": "観察メモ（memo が要る所／要らない所）",
       "h": 2.0,
@@ -2110,10 +2140,10 @@ export const PLAN = {
     },
     {
       "id": "v5s163",
-      "week": 21,
+      "week": 22,
       "cat": "TS/React/Next",
-      "no": 7,
-      "todo": "React本 7.3：TypeScriptでReact ＋ 1周目の締め（2/7）：メモアプリの要所を1つ選んでTSで書き直す",
+      "no": 8,
+      "todo": "React本 7.3：TypeScriptでReact ＋ 1周目の締め（2/14）：メモアプリの要所を1つ選んでTSで書き直す",
       "out": "TSで書き直したコンポーネント",
       "h": 1.5,
       "tier": "コア",
@@ -2128,7 +2158,7 @@ export const PLAN = {
     },
     {
       "id": "v5s164",
-      "week": 29,
+      "week": 32,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本2周目 1〜2章：予想問題を解く（結果を先に書いてから実行）",
@@ -2146,7 +2176,7 @@ export const PLAN = {
     },
     {
       "id": "v5s165",
-      "week": 29,
+      "week": 32,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本2周目 3章：予想問題（オブジェクト・部分型・配列・分割代入）",
@@ -2164,7 +2194,7 @@ export const PLAN = {
     },
     {
       "id": "v5s166",
-      "week": 29,
+      "week": 32,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本2周目 4章：予想問題（関数の型・ジェネリクス）",
@@ -2182,7 +2212,7 @@ export const PLAN = {
     },
     {
       "id": "v5s167",
-      "week": 30,
+      "week": 33,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本2周目 5章：予想問題（クラス・this・例外）",
@@ -2200,7 +2230,7 @@ export const PLAN = {
     },
     {
       "id": "v5s168",
-      "week": 30,
+      "week": 33,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本2周目 6.1〜6.4：予想問題（ユニオン・リテラル・絞り込み・keyof）",
@@ -2218,7 +2248,7 @@ export const PLAN = {
     },
     {
       "id": "v5s169",
-      "week": 30,
+      "week": 33,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本2周目 6.5〜6.8：予想問題（as・unknown・高度な型・タグ付きユニオン）",
@@ -2236,7 +2266,7 @@ export const PLAN = {
     },
     {
       "id": "v5s170",
-      "week": 31,
+      "week": 34,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本2周目 7〜8章：予想問題（モジュール・非同期の実行順）",
@@ -2254,7 +2284,7 @@ export const PLAN = {
     },
     {
       "id": "v5s171",
-      "week": 31,
+      "week": 34,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本2周目 9章 ＋ ×が付いた問題の解き直し",
@@ -2272,7 +2302,7 @@ export const PLAN = {
     },
     {
       "id": "v5s172",
-      "week": 31,
+      "week": 34,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "React本2周目 1〜2章：予想問題（JSの基礎）",
@@ -2290,7 +2320,7 @@ export const PLAN = {
     },
     {
       "id": "v5s173",
-      "week": 31,
+      "week": 34,
       "cat": "TS/React/Next",
       "no": 4,
       "todo": "React本2周目 3.1〜3.5：予想問題（JSX・props）",
@@ -2308,7 +2338,7 @@ export const PLAN = {
     },
     {
       "id": "v5s174",
-      "week": 32,
+      "week": 35,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "React本2周目 3.6〜3.9：予想問題（state・イベント・レンダリング・key）",
@@ -2326,7 +2356,7 @@ export const PLAN = {
     },
     {
       "id": "v5s175",
-      "week": 32,
+      "week": 35,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "React本2周目 4章：予想問題（ToDoアプリのコード）",
@@ -2344,7 +2374,7 @@ export const PLAN = {
     },
     {
       "id": "v5s176",
-      "week": 32,
+      "week": 35,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "React本2周目 5章：予想問題（Context）",
@@ -2362,7 +2392,7 @@ export const PLAN = {
     },
     {
       "id": "v5s177",
-      "week": 33,
+      "week": 36,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "React本2周目 6.1〜6.5：予想問題（ルーティング・一覧・追加）",
@@ -2380,7 +2410,7 @@ export const PLAN = {
     },
     {
       "id": "v5s178",
-      "week": 33,
+      "week": 36,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "React本2周目 6.6〜6.10：予想問題（通知・編集・削除・ページネーション・検索）",
@@ -2398,7 +2428,7 @@ export const PLAN = {
     },
     {
       "id": "v5s179",
-      "week": 33,
+      "week": 36,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "React本2周目 7章 ＋ ×が付いた問題の解き直し",
@@ -2416,7 +2446,7 @@ export const PLAN = {
     },
     {
       "id": "v5s180",
-      "week": 34,
+      "week": 37,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本3周目 2〜3章：白紙お題（基本の型・オブジェクトの型）",
@@ -2434,7 +2464,7 @@ export const PLAN = {
     },
     {
       "id": "v5s181",
-      "week": 34,
+      "week": 37,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本3周目 4章：白紙お題（関数・ジェネリクス）",
@@ -2452,7 +2482,7 @@ export const PLAN = {
     },
     {
       "id": "v5s182",
-      "week": 34,
+      "week": 37,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本3周目 5章：白紙お題（クラス）",
@@ -2470,7 +2500,7 @@ export const PLAN = {
     },
     {
       "id": "v5s183",
-      "week": 35,
+      "week": 38,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "TS本3周目 6章：白紙お題（ユニオン・絞り込み・タグ付きユニオン・組み込みの型）",
@@ -2488,7 +2518,7 @@ export const PLAN = {
     },
     {
       "id": "v5s184",
-      "week": 35,
+      "week": 38,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "TS本3周目 7〜9章：白紙お題（モジュール・非同期・tsconfig）",
@@ -2506,7 +2536,7 @@ export const PLAN = {
     },
     {
       "id": "v5s185",
-      "week": 35,
+      "week": 38,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "TS本3周目の締め：全章の力試しを白紙で解き直す",
@@ -2524,7 +2554,7 @@ export const PLAN = {
     },
     {
       "id": "v5s186",
-      "week": 36,
+      "week": 39,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "React本3周目 2〜3章：白紙お題（JSの基礎・JSX・props・state・リスト）",
@@ -2542,7 +2572,7 @@ export const PLAN = {
     },
     {
       "id": "v5s187",
-      "week": 36,
+      "week": 39,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "React本3周目 4章：★ToDoアプリを白紙からTSで作る",
@@ -2560,7 +2590,7 @@ export const PLAN = {
     },
     {
       "id": "v5s188",
-      "week": 36,
+      "week": 39,
       "cat": "TS/React/Next",
       "no": 3,
       "todo": "React本3周目 5章：白紙お題（Context）",
@@ -2578,7 +2608,7 @@ export const PLAN = {
     },
     {
       "id": "v5s189",
-      "week": 37,
+      "week": 40,
       "cat": "TS/React/Next",
       "no": 1,
       "todo": "React本3周目 6章：★メモアプリの要所（一覧・追加・編集）を白紙からTSで書く",
@@ -2596,7 +2626,7 @@ export const PLAN = {
     },
     {
       "id": "v5s190",
-      "week": 37,
+      "week": 40,
       "cat": "TS/React/Next",
       "no": 2,
       "todo": "React本3周目 7章：白紙お題（最適化・TSでReact）",
@@ -2614,10 +2644,10 @@ export const PLAN = {
     },
     {
       "id": "v5s191",
-      "week": 37,
+      "week": 40,
       "cat": "振り返り",
       "no": 1,
-      "todo": "★全体の締め（5/30）：3周の○△×を振り返り、weak-points.md を整理し、次の計画を決める",
+      "todo": "★全体の締め（6/20）：3周の○△×を振り返り、weak-points.md を整理し、次の計画を決める",
       "out": "振り返り1枚と次の計画",
       "h": 2.0,
       "tier": "コア",
@@ -2628,6 +2658,132 @@ export const PLAN = {
         "type": "説明",
         "q": "3周で一番伸びたものと、まだ穴が残っているものを1つずつ。次の3ヶ月で何をやるかも1行。",
         "judge": "3つとも書けた"
+      }
+    },
+    {
+      "id": "v5s192",
+      "week": 23,
+      "cat": "TS/React/Next",
+      "no": 5,
+      "todo": "★デザインの4原則（近接・整列・反復・コントラスト）を押さえ、自作アプリの画面のワイヤーをFigmaで描く",
+      "out": "ワイヤー（Figma）",
+      "h": 2.0,
+      "tier": "コア",
+      "track": "設計・公開",
+      "refs": [],
+      "seq": 49.3,
+      "check": {
+        "type": "説明",
+        "q": "自作アプリの画面で、4原則（近接・整列・反復・コントラスト）をそれぞれどこに使ったか、1つずつ言えるか。",
+        "judge": "4つとも画面の場所を指して言えた"
+      }
+    },
+    {
+      "id": "v5s193",
+      "week": 23,
+      "cat": "TS/React/Next",
+      "no": 6,
+      "todo": "Figmaで一覧・フォーム・モーダルの画面を作る（オートレイアウト・コンポーネントを使う）。作る前にこの画面を正解にする",
+      "out": "画面デザイン（Figma）",
+      "h": 2.5,
+      "tier": "コア",
+      "track": "設計・公開",
+      "refs": [],
+      "seq": 49.6,
+      "check": {
+        "type": "再現",
+        "q": "Figmaで、オートレイアウトとコンポーネントを使って一覧の1行を作り直せるか。何も見ずに。",
+        "judge": "見ないで作れた"
+      }
+    },
+    {
+      "id": "v5s194",
+      "week": 30,
+      "cat": "Claude Code",
+      "no": 1,
+      "todo": "★ShinCode Academy「はじめてのClaude Code入門」の内容で、自作アプリをClaude Codeにレビューさせる。指摘は1つずつ理解して自分の手で直す（ルール8）",
+      "out": "レビューの指摘と直した内容",
+      "h": 2.0,
+      "tier": "コア",
+      "track": "Claude Code",
+      "refs": [],
+      "seq": 65.6,
+      "check": {
+        "type": "説明",
+        "q": "Claude Codeの指摘のうち、採用したものと採用しなかったものを1つずつ、理由と一緒に言えるか。",
+        "judge": "両方とも理由まで言えた"
+      }
+    },
+    {
+      "id": "v5s195",
+      "week": 30,
+      "cat": "Claude Code",
+      "no": 2,
+      "todo": "Claude Codeに機能を1つ追加させる（CLAUDE.mdに設計の決まりを書いてから）。自分ならどう書くかを先にメモしておく",
+      "out": "追加された機能・CLAUDE.md",
+      "h": 2.0,
+      "tier": "コア",
+      "track": "Claude Code",
+      "refs": [],
+      "seq": 65.7,
+      "check": {
+        "type": "説明",
+        "q": "CLAUDE.mdに書いた決まりのうち、追加された機能で守られた所と守られなかった所を言えるか。",
+        "judge": "守られた所と守られなかった所を1つずつ言えた"
+      }
+    },
+    {
+      "id": "v5s196",
+      "week": 30,
+      "cat": "Claude Code",
+      "no": 3,
+      "todo": "自分で書いたコードとClaude Codeが書いたコードを比べ、差と、AIに任せてよい所・任せない所を design-log.md に書く",
+      "out": "design-log.md",
+      "h": 1.5,
+      "tier": "コア",
+      "track": "Claude Code",
+      "refs": [],
+      "seq": 65.8,
+      "check": {
+        "type": "説明",
+        "q": "AIに任せてよい作業と、自分で書くべき作業を、自作アプリの例で1つずつ言えるか。",
+        "judge": "例を挙げて1つずつ言えた"
+      }
+    },
+    {
+      "id": "v5s197",
+      "week": 30,
+      "cat": "TS/React/Next",
+      "no": 1,
+      "todo": "CMSを1つローカルに立てる（今の案件と同じCMS。分からなければWordPress）。テーマとテンプレートの置き場所を確かめる",
+      "out": "動くCMS",
+      "h": 2.0,
+      "tier": "コア",
+      "track": "設計・公開",
+      "refs": [],
+      "seq": 69.3,
+      "check": {
+        "type": "説明",
+        "q": "そのCMSで、ページのテンプレートとCSS・JSを読み込む場所がどこか言えるか。",
+        "judge": "ファイルの場所まで言えた"
+      }
+    },
+    {
+      "id": "v5s198",
+      "week": 31,
+      "cat": "TS/React/Next",
+      "no": 4,
+      "todo": "★自作アプリをビルドして、CMSのページに組み込む。CSSのぶつかりとデータの渡し方で詰まった所を design-log.md に書く",
+      "out": "CMSに載ったアプリ",
+      "h": 2.5,
+      "tier": "コア",
+      "track": "設計・公開",
+      "refs": [],
+      "seq": 69.6,
+      "check": {
+        "type": "説明",
+        "q": "アプリをCMSに組み込むときにぶつかったこと（CSS・パス・データの渡し方）を1つ、直し方と一緒に言えるか。",
+        "judge": "1つ以上、直し方まで言えた"
       }
     }
   ],
@@ -4130,48 +4286,6 @@ export const PLAN = {
       "refs": []
     },
     {
-      "id": "t33",
-      "track": "TypeScript",
-      "code": "A-7",
-      "name": "型を先に決める",
-      "goal": "データの形を先に決めてから作る進め方が身につく。型から書くと、画面を作る前に矛盾に気づける。",
-      "files": [
-        {
-          "path": "tracker-app/src/types.ts",
-          "note": "アプリで扱うデータの型"
-        },
-        {
-          "path": "tracker-app/src/lib/sample.ts",
-          "note": "型に沿ったサンプルデータを10件"
-        }
-      ],
-      "steps": [
-        "requirements.md を見て、扱うデータを名詞で書き出す",
-        "それぞれの型を書く。まず必須のフィールドだけ",
-        "「あってもなくてもよい」フィールドをオプショナルにする",
-        "取りうる値が決まっているものはユニオン型にする（文字列にしない）",
-        "型に沿ったサンプルデータを10件書く。型エラーが出ないところまで直す"
-      ],
-      "reqs": [
-        "アプリの主要なデータに型が付いている",
-        "状態を表すフィールドが string ではなくユニオン型になっている",
-        "サンプルデータ10件が型エラーなしで通る",
-        "any を1つも使っていない"
-      ],
-      "feats": "type/interface, ユニオン型, オプショナルプロパティ, リテラル型",
-      "judge": "サンプルデータのフィールド名をわざと間違えると、エディタで赤くなる",
-      "hints": [
-        "ユニオン型にするか迷ったら、取りうる値を実際に並べてみる。5個以内なら型にする",
-        "日付は Date と string のどちらで持つか、ここで決めて design-log.md に理由を書く"
-      ],
-      "review": "私が書いた型定義です。後で困りそうな設計を指摘してください。直したコードは書かず、何が問題かだけ教えてください",
-      "h": 2.5,
-      "week": 22,
-      "tier": "コア",
-      "status": "型を先に決めてから作る",
-      "refs": []
-    },
-    {
       "id": "t32",
       "track": "設計・公開",
       "code": "A-1",
@@ -4217,9 +4331,51 @@ export const PLAN = {
       ],
       "review": "私が書いた要件定義です。①題材が学習の狙い（8機能・Ch10とCh15の回収）を満たしているか ②スコープが広すぎる箇所 ③「作らない」の判断が甘い箇所 を指摘してください。要件は書き直さないでください",
       "h": 2.0,
-      "week": 22,
+      "week": 23,
       "tier": "コア",
       "status": "★配布版は開かない。要件定義から自分でやる",
+      "refs": []
+    },
+    {
+      "id": "t33",
+      "track": "TypeScript",
+      "code": "A-7",
+      "name": "型を先に決める",
+      "goal": "データの形を先に決めてから作る進め方が身につく。型から書くと、画面を作る前に矛盾に気づける。",
+      "files": [
+        {
+          "path": "tracker-app/src/types.ts",
+          "note": "アプリで扱うデータの型"
+        },
+        {
+          "path": "tracker-app/src/lib/sample.ts",
+          "note": "型に沿ったサンプルデータを10件"
+        }
+      ],
+      "steps": [
+        "requirements.md を見て、扱うデータを名詞で書き出す",
+        "それぞれの型を書く。まず必須のフィールドだけ",
+        "「あってもなくてもよい」フィールドをオプショナルにする",
+        "取りうる値が決まっているものはユニオン型にする（文字列にしない）",
+        "型に沿ったサンプルデータを10件書く。型エラーが出ないところまで直す"
+      ],
+      "reqs": [
+        "アプリの主要なデータに型が付いている",
+        "状態を表すフィールドが string ではなくユニオン型になっている",
+        "サンプルデータ10件が型エラーなしで通る",
+        "any を1つも使っていない"
+      ],
+      "feats": "type/interface, ユニオン型, オプショナルプロパティ, リテラル型",
+      "judge": "サンプルデータのフィールド名をわざと間違えると、エディタで赤くなる",
+      "hints": [
+        "ユニオン型にするか迷ったら、取りうる値を実際に並べてみる。5個以内なら型にする",
+        "日付は Date と string のどちらで持つか、ここで決めて design-log.md に理由を書く"
+      ],
+      "review": "私が書いた型定義です。後で困りそうな設計を指摘してください。直したコードは書かず、何が問題かだけ教えてください",
+      "h": 2.5,
+      "week": 24,
+      "tier": "コア",
+      "status": "型を先に決めてから作る",
       "refs": []
     },
     {
@@ -4261,7 +4417,7 @@ export const PLAN = {
       ],
       "review": "私が書いた検索処理です。正規表現を使う/使わないの判断が妥当か、見落としている入力パターンがないか指摘してください",
       "h": 2.5,
-      "week": 24,
+      "week": 25,
       "tier": "コア",
       "status": "★Ch10の正規表現を、詰まってから読む",
       "refs": [
@@ -4307,7 +4463,7 @@ export const PLAN = {
       ],
       "review": "私が書いた日付処理です。タイムゾーンと境界値で問題が起きそうな箇所を指摘してください。直し方の方向だけで結構です",
       "h": 2.5,
-      "week": 24,
+      "week": 26,
       "tier": "コア",
       "status": "★Ch10のDateを、詰まってから読む",
       "refs": [
@@ -4353,7 +4509,7 @@ export const PLAN = {
       ],
       "review": "私が書いたフォームです。バリデーションの漏れと、state の持ち方で後で困りそうな箇所を指摘してください",
       "h": 2.5,
-      "week": 25,
+      "week": 27,
       "tier": "コア",
       "status": "★Ch15のpreventDefault。まず一度壊す",
       "refs": [
@@ -4401,7 +4557,7 @@ export const PLAN = {
       ],
       "review": "私が書いたモーダルです。イベントの扱いとクリーンアップで問題がある箇所を指摘してください。コードは書き直さないでください",
       "h": 2.5,
-      "week": 25,
+      "week": 27,
       "tier": "コア",
       "status": "★Ch15のイベント伝播。今回のJS回収の本丸",
       "refs": [
@@ -4457,7 +4613,7 @@ export const PLAN = {
       ],
       "review": "依存配列の書き忘れで起きる問題のパターンを整理して教えて",
       "h": 2.5,
-      "week": 26,
+      "week": 28,
       "tier": "コア",
       "status": "★10/25に自作アプリ（フェーズA）へ移した。本に無いため",
       "refs": []
@@ -4506,7 +4662,7 @@ export const PLAN = {
       ],
       "review": "useReducer に移した範囲が妥当か、指摘だけお願いします。直したコードは書かないで",
       "h": 6.0,
-      "week": 27,
+      "week": 29,
       "tier": "コア",
       "status": "★10/25に自作アプリ（フェーズA）へ移した。本に無いため",
       "refs": []
@@ -4546,7 +4702,7 @@ export const PLAN = {
       ],
       "review": "自作版と配布版の差分をこう整理しました。見落としている観点があれば教えてください。どちらが正しいかの判定は求めていません",
       "h": 2.5,
-      "week": 28,
+      "week": 31,
       "tier": "コア",
       "status": "★ここで初めて配布版を開く",
       "refs": []
@@ -5559,6 +5715,96 @@ export const PLAN = {
       "target": 1.5,
       "done": false,
       "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-11-26",
+      "wd": "木",
+      "week": 11,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-11-27",
+      "wd": "金",
+      "week": 11,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-11-28",
+      "wd": "土",
+      "week": 11,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-11-29",
+      "wd": "日",
+      "week": 11,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-11-30",
+      "wd": "月",
+      "week": 12,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-12-01",
+      "wd": "火",
+      "week": 12,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-12-02",
+      "wd": "水",
+      "week": 12,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-12-03",
+      "wd": "木",
+      "week": 12,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-12-04",
+      "wd": "金",
+      "week": 12,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
       "spare": false,
       "plan": [
         {
@@ -5578,20 +5824,10 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-11-26",
-      "wd": "木",
-      "week": 11,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": true,
-      "plan": []
-    },
-    {
-      "date": "2026-11-27",
-      "wd": "金",
-      "week": 11,
-      "target": 1.5,
+      "date": "2026-12-05",
+      "wd": "土",
+      "week": 12,
+      "target": 2.0,
       "done": false,
       "rest": false,
       "spare": false,
@@ -5613,10 +5849,20 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-11-28",
-      "wd": "土",
-      "week": 11,
+      "date": "2026-12-06",
+      "wd": "日",
+      "week": 12,
       "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-12-07",
+      "wd": "月",
+      "week": 13,
+      "target": 1.5,
       "done": false,
       "rest": false,
       "spare": false,
@@ -5638,19 +5884,9 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-11-29",
-      "wd": "日",
-      "week": 11,
-      "target": 2.0,
-      "done": false,
-      "rest": false,
-      "spare": true,
-      "plan": []
-    },
-    {
-      "date": "2026-11-30",
-      "wd": "月",
-      "week": 12,
+      "date": "2026-12-08",
+      "wd": "火",
+      "week": 13,
       "target": 1.5,
       "done": false,
       "rest": false,
@@ -5673,9 +5909,9 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-01",
-      "wd": "火",
-      "week": 12,
+      "date": "2026-12-09",
+      "wd": "水",
+      "week": 13,
       "target": 1.5,
       "done": false,
       "rest": false,
@@ -5701,9 +5937,19 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-02",
-      "wd": "水",
-      "week": 12,
+      "date": "2026-12-10",
+      "wd": "木",
+      "week": 13,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2026-12-11",
+      "wd": "金",
+      "week": 13,
       "target": 1.5,
       "done": false,
       "rest": false,
@@ -5726,20 +5972,10 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-03",
-      "wd": "木",
-      "week": 12,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": true,
-      "plan": []
-    },
-    {
-      "date": "2026-12-04",
-      "wd": "金",
-      "week": 12,
-      "target": 1.5,
+      "date": "2026-12-12",
+      "wd": "土",
+      "week": 13,
+      "target": 2.0,
       "done": false,
       "rest": false,
       "spare": false,
@@ -5761,19 +5997,9 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-05",
-      "wd": "土",
-      "week": 12,
-      "target": 2.0,
-      "done": false,
-      "rest": false,
-      "spare": false,
-      "plan": []
-    },
-    {
-      "date": "2026-12-06",
+      "date": "2026-12-13",
       "wd": "日",
-      "week": 12,
+      "week": 13,
       "target": 2.0,
       "done": false,
       "rest": false,
@@ -5781,9 +6007,9 @@ export const PLAN = {
       "plan": []
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "wd": "月",
-      "week": 13,
+      "week": 14,
       "target": 1.5,
       "done": false,
       "rest": false,
@@ -5806,9 +6032,9 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "wd": "火",
-      "week": 13,
+      "week": 14,
       "target": 1.5,
       "done": false,
       "rest": false,
@@ -5831,9 +6057,9 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "wd": "水",
-      "week": 13,
+      "week": 14,
       "target": 1.5,
       "done": false,
       "rest": false,
@@ -5858,136 +6084,6 @@ export const PLAN = {
       ]
     },
     {
-      "date": "2026-12-10",
-      "wd": "木",
-      "week": 13,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": true,
-      "plan": []
-    },
-    {
-      "date": "2026-12-11",
-      "wd": "金",
-      "week": 13,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": false,
-      "plan": [
-        {
-          "id": "v5s135",
-          "cat": "TS/React/Next",
-          "todo": "TS本 5.4〜5.6：this・例外処理・力試し（クラス⇄関数の書き換え）",
-          "h": 1.5,
-          "tier": "コア",
-          "track": "TypeScript",
-          "refs": [],
-          "check": {
-            "type": "予測",
-            "q": "メソッドを変数に取り出して呼んだときの this を予想してから実行する。アロー関数の場合とも比べる。",
-            "judge": "両方の結果を当てた"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "wd": "土",
-      "week": 13,
-      "target": 2.0,
-      "done": false,
-      "rest": false,
-      "spare": false,
-      "plan": []
-    },
-    {
-      "date": "2026-12-13",
-      "wd": "日",
-      "week": 13,
-      "target": 2.0,
-      "done": false,
-      "rest": false,
-      "spare": true,
-      "plan": []
-    },
-    {
-      "date": "2026-12-14",
-      "wd": "月",
-      "week": 14,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": false,
-      "plan": [
-        {
-          "id": "v5s136",
-          "cat": "TS/React/Next",
-          "todo": "TS本 6.1〜6.2：ユニオン型・インターセクション型・リテラル型・widening",
-          "h": 2.0,
-          "tier": "コア",
-          "track": "TypeScript",
-          "refs": [],
-          "check": {
-            "type": "予測",
-            "q": "let と const で宣言した \"a\" の型がそれぞれ何になるか、ホバーする前に書く。",
-            "judge": "両方当たり、widening を説明できた"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "wd": "火",
-      "week": 14,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": false,
-      "plan": [
-        {
-          "id": "v5s137",
-          "cat": "TS/React/Next",
-          "todo": "TS本 6.3〜6.4：型の絞り込み・keyof・lookup型 ★案件のTSで出たら書き足す",
-          "h": 2.0,
-          "tier": "コア",
-          "track": "TypeScript",
-          "refs": [],
-          "check": {
-            "type": "再現",
-            "q": "見ないで、タグ付きユニオンを switch で絞り込む関数を書く。",
-            "judge": "型エラーなしで書けた"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "wd": "水",
-      "week": 14,
-      "target": 1.5,
-      "done": false,
-      "rest": false,
-      "spare": false,
-      "plan": [
-        {
-          "id": "v5s138",
-          "cat": "TS/React/Next",
-          "todo": "TS本 6.5〜6.7：as・any と unknown・さらに高度な型（never・型述語・mapped・conditional・組み込みの型）",
-          "h": 2.0,
-          "tier": "コア",
-          "track": "TypeScript",
-          "refs": [],
-          "check": {
-            "type": "穴埋め",
-            "q": "any と unknown の違いは「使う前に ____ が要るかどうか」。as は型を ____ だけで、値は変わらない。",
-            "judge": "2つとも自分の言葉で埋められた"
-          }
-        }
-      ]
-    },
-    {
       "date": "2026-12-17",
       "wd": "木",
       "week": 14,
@@ -6007,17 +6103,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s139",
+          "id": "v5s135",
           "cat": "TS/React/Next",
-          "todo": "TS本 6.8：力試し「タグ付きユニオン」(1)〜(3)。★解説の前に自分で解く",
-          "h": 1.0,
+          "todo": "TS本 5.4〜5.6：this・例外処理・力試し（クラス⇄関数の書き換え）",
+          "h": 1.5,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "タグ付きユニオンの力試しで、自分の解答と解説の違いを1つ書く。",
-            "judge": "違いを具体的に言えた"
+            "type": "予測",
+            "q": "メソッドを変数に取り出して呼んだときの this を予想してから実行する。アロー関数の場合とも比べる。",
+            "judge": "両方の結果を当てた"
           }
         }
       ]
@@ -6052,19 +6148,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s140",
+          "id": "v5s136",
           "cat": "TS/React/Next",
-          "todo": "TS本 7章：モジュール（import / export・default・型のimport・npm・@types）★10/16の抜け（CJS/ESMの書き分け）",
+          "todo": "TS本 6.1〜6.2：ユニオン型・インターセクション型・リテラル型・widening",
           "h": 2.0,
           "tier": "コア",
           "track": "TypeScript",
-          "refs": [
-            "npm"
-          ],
+          "refs": [],
           "check": {
-            "type": "説明",
-            "q": "named export と default export を、自分のコードでどちらにするか決め、理由を1行。CommonJSとの違いも1つ。",
-            "judge": "export の選び方と CommonJS との違いを両方言えた"
+            "type": "予測",
+            "q": "let と const で宣言した \"a\" の型がそれぞれ何になるか、ホバーする前に書く。",
+            "judge": "両方当たり、widening を説明できた"
           }
         }
       ]
@@ -6079,17 +6173,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s141",
+          "id": "v5s137",
           "cat": "TS/React/Next",
-          "todo": "TS本 8.1〜8.3：非同期処理・コールバック・Promise",
+          "todo": "TS本 6.3〜6.4：型の絞り込み・keyof・lookup型 ★案件のTSで出たら書き足す",
           "h": 2.0,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "setTimeout・Promise・同期処理が混ざったコードの出力順を予想してから実行する。",
-            "judge": "順番が当たった"
+            "type": "再現",
+            "q": "見ないで、タグ付きユニオンを switch で絞り込む関数を書く。",
+            "judge": "型エラーなしで書けた"
           }
         }
       ]
@@ -6104,17 +6198,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s142",
+          "id": "v5s138",
           "cat": "TS/React/Next",
-          "todo": "TS本 8.4〜8.5：async/await・力試し（fs/promises・タイムアウト）",
-          "h": 1.5,
+          "todo": "TS本 6.5〜6.7：as・any と unknown・さらに高度な型（never・型述語・mapped・conditional・組み込みの型）",
+          "h": 2.0,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "見ないで、async 関数の中で await と try/catch を使う例を書く。",
-            "judge": "動き、エラー時の流れを言えた"
+            "type": "穴埋め",
+            "q": "any と unknown の違いは「使う前に ____ が要るかどうか」。as は型を ____ だけで、値は変わらない。",
+            "judge": "2つとも自分の言葉で埋められた"
           }
         }
       ]
@@ -6139,17 +6233,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s143",
+          "id": "v5s139",
           "cat": "TS/React/Next",
-          "todo": "TS本 9章：tsconfig（strict・strictNullChecks・noUncheckedIndexedAccess）。data.ts で有効にして出たエラーを直す",
-          "h": 1.5,
+          "todo": "TS本 6.8：力試し「タグ付きユニオン」(1)〜(3)。★解説の前に自分で解く",
+          "h": 1.0,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "noUncheckedIndexedAccess を有効にする前に、products[0].name の型がどう変わるか予想する。",
-            "judge": "undefined が付くと予想でき、直し方も言えた"
+            "type": "説明",
+            "q": "タグ付きユニオンの力試しで、自分の解答と解説の違いを1つ書く。",
+            "judge": "違いを具体的に言えた"
           }
         }
       ]
@@ -6162,22 +6256,7 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": [
-        {
-          "id": "v5s144",
-          "cat": "振り返り",
-          "todo": "★TS本1周目の締め（12/27の区切り）：各章の力試しを1つずつ白紙でもう一度解く",
-          "h": 1.0,
-          "tier": "コア",
-          "track": "振り返り",
-          "refs": [],
-          "check": {
-            "type": "説明",
-            "q": "白紙で解けなかった力試しの章を書き出し、2周目で特に注意する章を1つ決める。",
-            "judge": "章の一覧と、決めた1つが書けた"
-          }
-        }
-      ]
+      "plan": []
     },
     {
       "date": "2026-12-27",
@@ -6269,17 +6348,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s145",
+          "id": "v5s140",
           "cat": "TS/React/Next",
-          "todo": "React本 1章・2.1〜2.3：Reactとは・変数と定数・条件分岐とよく使う省略記法",
-          "h": 1.5,
+          "todo": "TS本 7章：モジュール（import / export・default・型のimport・npm・@types）★10/16の抜け（CJS/ESMの書き分け）",
+          "h": 2.0,
           "tier": "コア",
-          "track": "React",
-          "refs": [],
+          "track": "TypeScript",
+          "refs": [
+            "npm"
+          ],
           "check": {
-            "type": "予測",
-            "q": "本の省略記法（三項演算子・&&・??）の例から3つ選び、結果を予想してから実行する。",
-            "judge": "3つとも当たった"
+            "type": "説明",
+            "q": "named export と default export を、自分のコードでどちらにするか決め、理由を1行。CommonJSとの違いも1つ。",
+            "judge": "export の選び方と CommonJS との違いを両方言えた"
           }
         }
       ]
@@ -6294,19 +6375,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s146",
+          "id": "v5s141",
           "cat": "TS/React/Next",
-          "todo": "React本 2.4〜2.5：配列とオブジェクトの便利な記法・関数 ★スプレッド・アロー関数・filter/map",
+          "todo": "TS本 8.1〜8.3：非同期処理・コールバック・Promise",
           "h": 2.0,
           "tier": "コア",
-          "track": "React",
-          "refs": [
-            "spread"
-          ],
+          "track": "TypeScript",
+          "refs": [],
           "check": {
-            "type": "再現",
-            "q": "見ないで、state の更新でよく出る3つを書く。①オブジェクトの1キーだけ変える ②配列に1件足す ③配列から1件消す（どれも元を壊さない）。",
-            "judge": "3つとも見ないで書けた"
+            "type": "予測",
+            "q": "setTimeout・Promise・同期処理が混ざったコードの出力順を予想してから実行する。",
+            "judge": "順番が当たった"
           }
         }
       ]
@@ -6321,17 +6400,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s147",
+          "id": "v5s142",
           "cat": "TS/React/Next",
-          "todo": "React本 2.6〜2.7：繰り返し処理・非同期処理（Promise / async / await）",
+          "todo": "TS本 8.4〜8.5：async/await・力試し（fs/promises・タイムアウト）",
           "h": 1.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "forEach と map の戻り値の違いを予想してから実行する。",
-            "judge": "両方当たった"
+            "type": "再現",
+            "q": "見ないで、async 関数の中で await と try/catch を使う例を書く。",
+            "judge": "動き、エラー時の流れを言えた"
           }
         }
       ]
@@ -6356,17 +6435,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s148",
+          "id": "v5s143",
           "cat": "TS/React/Next",
-          "todo": "React本 3.1〜3.3：開発環境・はじめてのReactアプリ・JSXの基本文法 ★クイックスタートの写経と見比べる",
-          "h": 2.0,
+          "todo": "TS本 9章：tsconfig（strict・strictNullChecks・noUncheckedIndexedAccess）。data.ts で有効にして出たエラーを直す",
+          "h": 1.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "穴埋め",
-            "q": "JSXは最終的に ____ の呼び出しに変わる。JSXの中で {} の中に書けるのは ____ だけ。",
-            "judge": "2つとも自分の言葉で埋められた"
+            "type": "予測",
+            "q": "noUncheckedIndexedAccess を有効にする前に、products[0].name の型がどう変わるか予想する。",
+            "judge": "undefined が付くと予想でき、直し方も言えた"
           }
         }
       ]
@@ -6379,7 +6458,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s144",
+          "cat": "振り返り",
+          "todo": "★TS本1周目の締め（1/10の区切り）：各章の力試しを1つずつ白紙でもう一度解く",
+          "h": 1.0,
+          "tier": "コア",
+          "track": "振り返り",
+          "refs": [],
+          "check": {
+            "type": "説明",
+            "q": "白紙で解けなかった力試しの章を書き出し、2周目で特に注意する章を1つ決める。",
+            "judge": "章の一覧と、決めた1つが書けた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-01-10",
@@ -6401,17 +6495,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s149",
+          "id": "v5s145",
           "cat": "TS/React/Next",
-          "todo": "React本 3.4〜3.5：JSXの実践的な使い方・コンポーネントとprops ★propsにTSの型を付けてみる",
-          "h": 2.0,
+          "todo": "React本 1章・2.1〜2.3：Reactとは・変数と定数・条件分岐とよく使う省略記法",
+          "h": 1.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "見ないで、型付きpropsを受け取る子コンポーネントを書き、親から渡す。",
-            "judge": "型エラーなしで動いた"
+            "type": "予測",
+            "q": "本の省略記法（三項演算子・&&・??）の例から3つ選び、結果を予想してから実行する。",
+            "judge": "3つとも当たった"
           }
         }
       ]
@@ -6426,19 +6520,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s150",
+          "id": "v5s146",
           "cat": "TS/React/Next",
-          "todo": "React本 3.6〜3.7：state（状態管理）・イベント処理",
+          "todo": "React本 2.4〜2.5：配列とオブジェクトの便利な記法・関数 ★スプレッド・アロー関数・filter/map",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [
-            "form"
+            "spread"
           ],
           "check": {
-            "type": "予測",
-            "q": "setCount(count + 1) を同じ関数の中で2回呼んだとき、1回のクリックで何増えるか予想してから試す。",
-            "judge": "1と予想でき、理由を言えた"
+            "type": "再現",
+            "q": "見ないで、state の更新でよく出る3つを書く。①オブジェクトの1キーだけ変える ②配列に1件足す ③配列から1件消す（どれも元を壊さない）。",
+            "judge": "3つとも見ないで書けた"
           }
         }
       ]
@@ -6453,17 +6547,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s151",
+          "id": "v5s147",
           "cat": "TS/React/Next",
-          "todo": "React本 3.8〜3.9：レンダリング・リストとキー ★商品データ20件で一覧を出す",
-          "h": 2.0,
+          "todo": "React本 2.6〜2.7：繰り返し処理・非同期処理（Promise / async / await）",
+          "h": 1.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "key に配列のインデックスを使うと何が起きうるか、自分の言葉で1行。",
-            "judge": "具体的な例で言えた"
+            "type": "予測",
+            "q": "forEach と map の戻り値の違いを予想してから実行する。",
+            "judge": "両方当たった"
           }
         }
       ]
@@ -6486,7 +6580,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s148",
+          "cat": "TS/React/Next",
+          "todo": "React本 3.1〜3.3：開発環境・はじめてのReactアプリ・JSXの基本文法 ★クイックスタートの写経と見比べる",
+          "h": 2.0,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "穴埋め",
+            "q": "JSXは最終的に ____ の呼び出しに変わる。JSXの中で {} の中に書けるのは ____ だけ。",
+            "judge": "2つとも自分の言葉で埋められた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-01-16",
@@ -6518,17 +6627,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s152",
+          "id": "v5s149",
           "cat": "TS/React/Next",
-          "todo": "React本 4.1〜4.3：ToDoアプリ（一覧の表示・追加）",
+          "todo": "React本 3.4〜3.5：JSXの実践的な使い方・コンポーネントとprops ★propsにTSの型を付けてみる",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
             "type": "再現",
-            "q": "本を閉じて、ToDoの「追加」だけを書き直す。",
-            "judge": "見ないで動いた"
+            "q": "見ないで、型付きpropsを受け取る子コンポーネントを書き、親から渡す。",
+            "judge": "型エラーなしで動いた"
           }
         }
       ]
@@ -6543,17 +6652,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s153",
+          "id": "v5s150",
           "cat": "TS/React/Next",
-          "todo": "React本 4.4〜4.6：ToDoアプリ（完了・削除・状態での絞り込み）",
-          "h": 1.5,
+          "todo": "React本 3.6〜3.7：state（状態管理）・イベント処理",
+          "h": 2.0,
           "tier": "コア",
           "track": "React",
-          "refs": [],
+          "refs": [
+            "form"
+          ],
           "check": {
-            "type": "説明",
-            "q": "完了の切り替えで、元の配列を壊さずに更新する理由を1行。",
-            "judge": "「Reactが変化を検知できない」ことを自分の言葉で言えた"
+            "type": "予測",
+            "q": "setCount(count + 1) を同じ関数の中で2回呼んだとき、1回のクリックで何増えるか予想してから試す。",
+            "judge": "1と予想でき、理由を言えた"
           }
         }
       ]
@@ -6568,17 +6679,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s154",
+          "id": "v5s151",
           "cat": "TS/React/Next",
-          "todo": "★ToDoアプリを本を閉じてTSで書き直す（写経で終わらせない・ルール5b）",
+          "todo": "React本 3.8〜3.9：レンダリング・リストとキー ★商品データ20件で一覧を出す",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
             "type": "説明",
-            "q": "TSで書き直して型エラーが出た所を1つ選び、何が守られたかを1行。",
-            "judge": "具体的に言えた"
+            "q": "key に配列のインデックスを使うと何が起きうるか、自分の言葉で1行。",
+            "judge": "具体的な例で言えた"
           }
         }
       ]
@@ -6601,22 +6712,7 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": [
-        {
-          "id": "v5s155",
-          "cat": "TS/React/Next",
-          "todo": "React本 5章：グローバルステートとContext API",
-          "h": 1.5,
-          "tier": "コア",
-          "track": "React",
-          "refs": [],
-          "check": {
-            "type": "説明",
-            "q": "Context を使うべき場面と、props で十分な場面を1つずつ。",
-            "judge": "両方具体的に言えた"
-          }
-        }
-      ]
+      "plan": []
     },
     {
       "date": "2027-01-23",
@@ -6648,17 +6744,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s156",
+          "id": "v5s152",
           "cat": "TS/React/Next",
-          "todo": "React本 6.1〜6.3：メモアプリ（全体像・ルーティング・バックエンドのセットアップ）",
+          "todo": "React本 4.1〜4.3：ToDoアプリ（一覧の表示・追加）",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "穴埋め",
-            "q": "ルーティングは URL と ____ を対応させる仕組み。バックエンドを立てたのは ____ のため。",
-            "judge": "2つとも自分の言葉で埋められた"
+            "type": "再現",
+            "q": "本を閉じて、ToDoの「追加」だけを書き直す。",
+            "judge": "見ないで動いた"
           }
         }
       ]
@@ -6673,17 +6769,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s157",
+          "id": "v5s153",
           "cat": "TS/React/Next",
-          "todo": "React本 6.4：メモの一覧を表示する（useEffect とデータ取得）",
-          "h": 2.0,
+          "todo": "React本 4.4〜4.6：ToDoアプリ（完了・削除・状態での絞り込み）",
+          "h": 1.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "useEffect の依存配列を空にした場合と省いた場合で、何回動くか予想してから確かめる。",
-            "judge": "両方当たった"
+            "type": "説明",
+            "q": "完了の切り替えで、元の配列を壊さずに更新する理由を1行。",
+            "judge": "「Reactが変化を検知できない」ことを自分の言葉で言えた"
           }
         }
       ]
@@ -6698,17 +6794,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s158",
+          "id": "v5s154",
           "cat": "TS/React/Next",
-          "todo": "React本 6.5：新しいメモを追加する（フォーム）",
+          "todo": "★ToDoアプリを本を閉じてTSで書き直す（写経で終わらせない・ルール5b）",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "見ないで、入力欄の値を state に持ち、送信で一覧に足すフォームを書く。",
-            "judge": "見ないで動いた"
+            "type": "説明",
+            "q": "TSで書き直して型エラーが出た所を1つ選び、何が守られたかを1行。",
+            "judge": "具体的に言えた"
           }
         }
       ]
@@ -6733,17 +6829,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s159",
+          "id": "v5s155",
           "cat": "TS/React/Next",
-          "todo": "React本 6.6：通知メッセージ（★11/11の後ろ倒しで、年末年始の12/28から外した）",
+          "todo": "React本 5章：グローバルステートとContext API",
           "h": 1.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
             "type": "説明",
-            "q": "通知メッセージを出す仕組みを、どの state をどこに置いたかで1行説明する。",
-            "judge": "置き場所と理由を言えた"
+            "q": "Context を使うべき場面と、props で十分な場面を1つずつ。",
+            "judge": "両方具体的に言えた"
           }
         }
       ]
@@ -6778,17 +6874,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s160",
+          "id": "v5s156",
           "cat": "TS/React/Next",
-          "todo": "React本 6.7〜6.8：メモの編集・削除",
+          "todo": "React本 6.1〜6.3：メモアプリ（全体像・ルーティング・バックエンドのセットアップ）",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "見ないで、一覧から1件だけ書き換える更新（map で id が一致したものだけ変える）を書く。",
-            "judge": "見ないで書けた"
+            "type": "穴埋め",
+            "q": "ルーティングは URL と ____ を対応させる仕組み。バックエンドを立てたのは ____ のため。",
+            "judge": "2つとも自分の言葉で埋められた"
           }
         }
       ]
@@ -6803,17 +6899,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s161",
+          "id": "v5s157",
           "cat": "TS/React/Next",
-          "todo": "React本 6.9〜6.10：ページネーション・検索",
+          "todo": "React本 6.4：メモの一覧を表示する（useEffect とデータ取得）",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "ページネーションの「今のページ」と「全件」は、どちらを state にしてどちらを計算で出すか。理由も。",
-            "judge": "state と計算の分け方を言えた"
+            "type": "予測",
+            "q": "useEffect の依存配列を空にした場合と省いた場合で、何回動くか予想してから確かめる。",
+            "judge": "両方当たった"
           }
         }
       ]
@@ -6828,17 +6924,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s162",
+          "id": "v5s158",
           "cat": "TS/React/Next",
-          "todo": "React本 7.1〜7.2：DevToolsでデバッグ・パフォーマンス最適化 ★どの操作でどこが再レンダーされるか観察する",
+          "todo": "React本 6.5：新しいメモを追加する（フォーム）",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "親の state を変えたとき、どの子が描き直されるか予想してから DevTools で確かめる。",
-            "judge": "予想が当たったか、外れた理由を言えた"
+            "type": "再現",
+            "q": "見ないで、入力欄の値を state に持ち、送信で一覧に足すフォームを書く。",
+            "judge": "見ないで動いた"
           }
         }
       ]
@@ -6863,17 +6959,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s163",
+          "id": "v5s159",
           "cat": "TS/React/Next",
-          "todo": "React本 7.3：TypeScriptでReact ＋ 1周目の締め（2/7）：メモアプリの要所を1つ選んでTSで書き直す",
+          "todo": "React本 6.6：通知メッセージ（★11/11の後ろ倒しで、年末年始の12/28から外した）",
           "h": 1.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
             "type": "説明",
-            "q": "JSのまま書いたときとTSで書き直したときで、気づけたバグや迷いが減った所を1つ。",
-            "judge": "具体的に言えた"
+            "q": "通知メッセージを出す仕組みを、どの state をどこに置いたかで1行説明する。",
+            "judge": "置き場所と理由を言えた"
           }
         }
       ]
@@ -6908,19 +7004,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s49",
+          "id": "v5s160",
           "cat": "TS/React/Next",
-          "todo": "★ここで題材を決める。配布版は開かない。作りたいものを箇条書きで書き出す(課題A-1)",
+          "todo": "React本 6.7〜6.8：メモの編集・削除",
           "h": 2.0,
           "tier": "コア",
-          "track": "設計・公開",
-          "refs": [
-            "subject"
-          ],
+          "track": "React",
+          "refs": [],
           "check": {
-            "type": "説明",
-            "q": "「作らない」と決めたものを1つ選び、無くても困らない理由を1行。",
-            "judge": "「使っていないから」より一段具体的な理由になった"
+            "type": "再現",
+            "q": "見ないで、一覧から1件だけ書き換える更新（map で id が一致したものだけ変える）を書く。",
+            "judge": "見ないで書けた"
           }
         }
       ]
@@ -6935,17 +7029,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s50",
+          "id": "v5s161",
           "cat": "TS/React/Next",
-          "todo": "画面とデータを設計する。★型を先に決めて types.ts に書く",
-          "h": 2.5,
+          "todo": "React本 6.9〜6.10：ページネーション・検索",
+          "h": 2.0,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "サンプルデータのプロパティ名をわざと1つ間違える。どこに赤線が出るか予測してから見る。",
-            "judge": "予測どおりの場所に出た"
+            "type": "説明",
+            "q": "ページネーションの「今のページ」と「全件」は、どちらを state にしてどちらを計算で出すか。理由も。",
+            "judge": "state と計算の分け方を言えた"
           }
         }
       ]
@@ -6960,17 +7054,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s51",
+          "id": "v5s162",
           "cat": "TS/React/Next",
-          "todo": "Vite でプロジェクトを作る(React + TypeScript)",
-          "h": 1.5,
+          "todo": "React本 7.1〜7.2：DevToolsでデバッグ・パフォーマンス最適化 ★どの操作でどこが再レンダーされるか観察する",
+          "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "穴埋め",
-            "q": "生成されたファイルのうち ____ が最初に読まれるHTML、____ がReactを画面に描き始める所、____ が型チェックの設定ファイル。",
-            "judge": "見ないで3つ言えて、実際のファイルで確認が取れた"
+            "type": "予測",
+            "q": "親の state を変えたとき、どの子が描き直されるか予想してから DevTools で確かめる。",
+            "judge": "予想が当たったか、外れた理由を言えた"
           }
         }
       ]
@@ -6993,7 +7087,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s163",
+          "cat": "TS/React/Next",
+          "todo": "React本 7.3：TypeScriptでReact ＋ 1周目の締め（2/14）：メモアプリの要所を1つ選んでTSで書き直す",
+          "h": 1.5,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "説明",
+            "q": "JSのまま書いたときとTSで書き直したときで、気づけたバグや迷いが減った所を1つ。",
+            "judge": "具体的に言えた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-02-13",
@@ -7025,17 +7134,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s52",
+          "id": "v5s49",
           "cat": "TS/React/Next",
-          "todo": "ディレクトリ構成を自分で決めて、理由を design-log.md に書く",
-          "h": 1.5,
+          "todo": "★ここで題材を決める。配布版は開かない。作りたいものを箇条書きで書き出す(課題A-1)",
+          "h": 2.0,
           "tier": "コア",
-          "track": "React",
-          "refs": [],
+          "track": "設計・公開",
+          "refs": [
+            "subject"
+          ],
           "check": {
             "type": "説明",
-            "q": "新しい機能を1つ足すとしたら、どのフォルダに何を置くか。迷わず言えるか試す。",
-            "judge": "迷わず言えた（迷ったら、それは構成の方を直すサイン）"
+            "q": "「作らない」と決めたものを1つ選び、無くても困らない理由を1行。",
+            "judge": "「使っていないから」より一段具体的な理由になった"
           }
         }
       ]
@@ -7050,17 +7161,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s53",
+          "id": "v5s192",
           "cat": "TS/React/Next",
-          "todo": "GitHubにリポジトリを作り、最初のコミットとpushをする",
-          "h": 1.0,
+          "todo": "★デザインの4原則（近接・整列・反復・コントラスト）を押さえ、自作アプリの画面のワイヤーをFigmaで描く",
+          "h": 2.0,
           "tier": "コア",
           "track": "設計・公開",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": ".gitignore に何が入っているか、見ないで3つ挙げてから開いて確認する。",
-            "judge": "3つとも入っていた"
+            "type": "説明",
+            "q": "自作アプリの画面で、4原則（近接・整列・反復・コントラスト）をそれぞれどこに使ったか、1つずつ言えるか。",
+            "judge": "4つとも画面の場所を指して言えた"
           }
         }
       ]
@@ -7075,17 +7186,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s54",
+          "id": "v5s193",
           "cat": "TS/React/Next",
-          "todo": "一覧表示を作る。ダミーデータを型付きで描画する",
+          "todo": "Figmaで一覧・フォーム・モーダルの画面を作る（オートレイアウト・コンポーネントを使う）。作る前にこの画面を正解にする",
           "h": 2.5,
           "tier": "コア",
-          "track": "React",
+          "track": "設計・公開",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "型に無いプロパティを画面で使ったらどうなるか予測してから書く。",
-            "judge": "予測が当たった"
+            "type": "再現",
+            "q": "Figmaで、オートレイアウトとコンポーネントを使って一覧の1行を作り直せるか。何も見ずに。",
+            "judge": "見ないで作れた"
           }
         }
       ]
@@ -7108,22 +7219,7 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": [
-        {
-          "id": "v5s56",
-          "cat": "TS/React/Next",
-          "todo": "絞り込みUIを作る。状態をどこに持つかは自分で決める",
-          "h": 2.5,
-          "tier": "コア",
-          "track": "React",
-          "refs": [],
-          "check": {
-            "type": "説明",
-            "q": "絞り込みの状態をどこに持ったか、その理由を1行。",
-            "judge": "別の場所に置いた場合の弊害を1つ言えた"
-          }
-        }
-      ]
+      "plan": []
     },
     {
       "date": "2027-02-20",
@@ -7155,19 +7251,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s57",
+          "id": "v5s50",
           "cat": "TS/React/Next",
-          "todo": "★キーワード検索。部分一致・大文字小文字を無視する(課題A-2)",
+          "todo": "画面とデータを設計する。★型を先に決めて types.ts に書く",
           "h": 2.5,
           "tier": "コア",
-          "track": "React",
-          "refs": [
-            "search"
-          ],
+          "track": "TypeScript",
+          "refs": [],
           "check": {
-            "type": "説明",
-            "q": "正規表現を使ったか、使わなかったか。その判断の理由を1行。",
-            "judge": "「includes で足りた／足りなかった」の根拠が具体的だった"
+            "type": "予測",
+            "q": "サンプルデータのプロパティ名をわざと1つ間違える。どこに赤線が出るか予測してから見る。",
+            "judge": "予測どおりの場所に出た"
           }
         }
       ]
@@ -7182,19 +7276,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s58",
+          "id": "v5s51",
           "cat": "TS/React/Next",
-          "todo": "★日付での絞り込みと並べ替えを作る(課題A-3)",
-          "h": 2.5,
+          "todo": "Vite でプロジェクトを作る(React + TypeScript)",
+          "h": 1.5,
           "tier": "コア",
           "track": "React",
-          "refs": [
-            "date"
-          ],
+          "refs": [],
           "check": {
-            "type": "予測",
-            "q": "new Date('2026-10-19') と new Date('2026/10/19') は同じ時刻になるか。予測してから両方 console.log する。",
-            "judge": "予測が当たった。違ったなら、なぜ違うのかを言えた"
+            "type": "穴埋め",
+            "q": "生成されたファイルのうち ____ が最初に読まれるHTML、____ がReactを画面に描き始める所、____ が型チェックの設定ファイル。",
+            "judge": "見ないで3つ言えて、実際のファイルで確認が取れた"
           }
         }
       ]
@@ -7209,17 +7301,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s60",
+          "id": "v5s52",
           "cat": "TS/React/Next",
-          "todo": "ここまでをVercelにデプロイして一度公開する",
+          "todo": "ディレクトリ構成を自分で決めて、理由を design-log.md に書く",
           "h": 1.5,
           "tier": "コア",
-          "track": "設計・公開",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "手元では動くのに公開後に壊れる箇所を1つ探す。",
-            "judge": "見つけて直したか、無いことを確認できた"
+            "type": "説明",
+            "q": "新しい機能を1つ足すとしたら、どのフォルダに何を置くか。迷わず言えるか試す。",
+            "judge": "迷わず言えた（迷ったら、それは構成の方を直すサイン）"
           }
         }
       ]
@@ -7242,7 +7334,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s53",
+          "cat": "TS/React/Next",
+          "todo": "GitHubにリポジトリを作り、最初のコミットとpushをする",
+          "h": 1.0,
+          "tier": "コア",
+          "track": "設計・公開",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": ".gitignore に何が入っているか、見ないで3つ挙げてから開いて確認する。",
+            "judge": "3つとも入っていた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-02-27",
@@ -7274,17 +7381,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s59",
+          "id": "v5s54",
           "cat": "TS/React/Next",
-          "todo": "絞り込み条件をURLのクエリに持たせる(URLSearchParams。リロードしても残る)",
-          "h": 2.0,
+          "todo": "一覧表示を作る。ダミーデータを型付きで描画する",
+          "h": 2.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "絞り込んだ状態でリロードしたら、何が残って何が消えるか予測してからやる。",
-            "judge": "予測どおりになるまで直せた"
+            "q": "型に無いプロパティを画面で使ったらどうなるか予測してから書く。",
+            "judge": "予測が当たった"
           }
         }
       ]
@@ -7299,19 +7406,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s62",
+          "id": "v5s56",
           "cat": "TS/React/Next",
-          "todo": "★フォームで記録を追加する。送信でページが再読み込みされる問題を直す(課題A-4)",
+          "todo": "絞り込みUIを作る。状態をどこに持つかは自分で決める",
           "h": 2.5,
           "tier": "コア",
           "track": "React",
-          "refs": [
-            "form"
-          ],
+          "refs": [],
           "check": {
             "type": "説明",
-            "q": "preventDefault を書く前に一度送信した。そのとき何が起きたかを1行。",
-            "judge": "「ページが再読み込みされた」に相当することが書け、なぜかも言えた"
+            "q": "絞り込みの状態をどこに持ったか、その理由を1行。",
+            "judge": "別の場所に置いた場合の弊害を1つ言えた"
           }
         }
       ]
@@ -7326,19 +7431,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s63",
+          "id": "v5s57",
           "cat": "TS/React/Next",
-          "todo": "★モーダルを作る。外側をクリックしたら閉じるようにする(課題A-5)",
+          "todo": "★キーワード検索。部分一致・大文字小文字を無視する(課題A-2)",
           "h": 2.5,
           "tier": "コア",
           "track": "React",
           "refs": [
-            "modal"
+            "search"
           ],
           "check": {
             "type": "説明",
-            "q": "中身をクリックしても閉じてしまったのはなぜか。stopPropagation を書く前に、自分の言葉で1行。",
-            "judge": "クリックが親まで伝わることに触れられた"
+            "q": "正規表現を使ったか、使わなかったか。その判断の理由を1行。",
+            "judge": "「includes で足りた／足りなかった」の根拠が具体的だった"
           }
         }
       ]
@@ -7393,19 +7498,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s64",
+          "id": "v5s58",
           "cat": "TS/React/Next",
-          "todo": "Escキーでも閉じられるようにする。後片付け(クリーンアップ)まで書く",
-          "h": 1.5,
+          "todo": "★日付での絞り込みと並べ替えを作る(課題A-3)",
+          "h": 2.5,
           "tier": "コア",
           "track": "React",
           "refs": [
-            "keyboard"
+            "date"
           ],
           "check": {
             "type": "予測",
-            "q": "後片付けを書かずに5回開け閉めしたら、リスナーは何個になるか。予測してから数える。",
-            "judge": "予測が当たり、直したあと1個になった"
+            "q": "new Date('2026-10-19') と new Date('2026/10/19') は同じ時刻になるか。予測してから両方 console.log する。",
+            "judge": "予測が当たった。違ったなら、なぜ違うのかを言えた"
           }
         }
       ]
@@ -7420,17 +7525,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s65",
+          "id": "v5s59",
           "cat": "TS/React/Next",
-          "todo": "localStorageに保存して復元する。壊れたデータが入っていても落ちないようにする",
+          "todo": "絞り込み条件をURLのクエリに持たせる(URLSearchParams。リロードしても残る)",
           "h": 2.0,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "保存データを手で壊してリロードしたらどうなるか予測してからやる。",
-            "judge": "予測が当たり、落ちないように直せた"
+            "q": "絞り込んだ状態でリロードしたら、何が残って何が消えるか予測してからやる。",
+            "judge": "予測どおりになるまで直せた"
           }
         }
       ]
@@ -7445,17 +7550,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s27",
+          "id": "v5s60",
           "cat": "TS/React/Next",
-          "todo": "★依存配列を空にして古い値を掴むバグを再現し、直す(課題R-2)",
+          "todo": "ここまでをVercelにデプロイして一度公開する",
           "h": 1.5,
           "tier": "コア",
-          "track": "React",
+          "track": "設計・公開",
           "refs": [],
           "check": {
             "type": "再現",
-            "q": "直したコードを閉じて、古い値を掴むバグをもう一度自分で再現させる。直す前に「なぜ古い値なのか」を1行書く。",
-            "judge": "再現できて、説明がクロージャの話になっていた"
+            "q": "手元では動くのに公開後に壊れる箇所を1つ探す。",
+            "judge": "見つけて直したか、無いことを確認できた"
           }
         }
       ]
@@ -7478,24 +7583,7 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": [
-        {
-          "id": "v5s68",
-          "cat": "TS/React/Next",
-          "todo": "集計を作る。件数・合計・割合のどれかを出す（トラッカーなら週別の合計と達成率）",
-          "h": 2.5,
-          "tier": "コア",
-          "track": "React",
-          "refs": [
-            "subject"
-          ],
-          "check": {
-            "type": "予測",
-            "q": "データが0件のとき達成率の表示はどうなるか、予測してから0件にする。",
-            "judge": "予測が当たった（NaN や Infinity が出たなら直した）"
-          }
-        }
-      ]
+      "plan": []
     },
     {
       "date": "2027-03-13",
@@ -7527,17 +7615,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s119",
+          "id": "v5s62",
           "cat": "TS/React/Next",
-          "todo": "★useReducer に書き換える。自作アプリの追加・削除・絞り込みの更新を reducer 1か所に集める(課題R-5)",
-          "h": 2.0,
+          "todo": "★フォームで記録を追加する。送信でページが再読み込みされる問題を直す(課題A-4)",
+          "h": 2.5,
           "tier": "コア",
           "track": "React",
-          "refs": [],
+          "refs": [
+            "form"
+          ],
           "check": {
             "type": "説明",
-            "q": "useState のままのときと useReducer にした後で、何が楽になり何が面倒になったかを1行ずつ。",
-            "judge": "両方を具体的に言えた"
+            "q": "preventDefault を書く前に一度送信した。そのとき何が起きたかを1行。",
+            "judge": "「ページが再読み込みされた」に相当することが書け、なぜかも言えた"
           }
         }
       ]
@@ -7552,17 +7642,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s120",
+          "id": "v5s63",
           "cat": "TS/React/Next",
-          "todo": "カスタムフックに切り出す(useLocalStorage など)。戻り値に型を付ける",
-          "h": 1.5,
+          "todo": "★モーダルを作る。外側をクリックしたら閉じるようにする(課題A-5)",
+          "h": 2.5,
           "tier": "コア",
           "track": "React",
-          "refs": [],
+          "refs": [
+            "modal"
+          ],
           "check": {
-            "type": "再現",
-            "q": "見ないで useLocalStorage を書き直す。戻り値の型も書く。",
-            "judge": "動き、戻り値に型が付いた"
+            "type": "説明",
+            "q": "中身をクリックしても閉じてしまったのはなぜか。stopPropagation を書く前に、自分の言葉で1行。",
+            "judge": "クリックが親まで伝わることに触れられた"
           }
         }
       ]
@@ -7577,17 +7669,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s122",
+          "id": "v5s64",
           "cat": "TS/React/Next",
-          "todo": "ジェネリックなコンポーネントを書く。List<T> で自作アプリの別の一覧も描けるようにする",
-          "h": 1.0,
+          "todo": "Escキーでも閉じられるようにする。後片付け(クリーンアップ)まで書く",
+          "h": 1.5,
           "tier": "コア",
-          "track": "TypeScript",
-          "refs": [],
+          "track": "React",
+          "refs": [
+            "keyboard"
+          ],
           "check": {
-            "type": "再現",
-            "q": "List<T> を見ないで書き、商品以外の配列（例: カテゴリ名の配列）でも使う。",
-            "judge": "型エラーなしで2種類の配列を描けた"
+            "type": "予測",
+            "q": "後片付けを書かずに5回開け閉めしたら、リスナーは何個になるか。予測してから数える。",
+            "judge": "予測が当たり、直したあと1個になった"
           }
         }
       ]
@@ -7610,22 +7704,7 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": [
-        {
-          "id": "v5s69",
-          "cat": "TS/React/Next",
-          "todo": "進捗バーかグラフで見えるようにする",
-          "h": 2.0,
-          "tier": "コア",
-          "track": "React",
-          "refs": [],
-          "check": {
-            "type": "説明",
-            "q": "100%を超えたときどう表示されるか。実際に超えさせて確認し、1行で書く。",
-            "judge": "実際に超えさせて目で見た"
-          }
-        }
-      ]
+      "plan": []
     },
     {
       "date": "2027-03-20",
@@ -7657,17 +7736,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s123",
+          "id": "v5s65",
           "cat": "TS/React/Next",
-          "todo": "★自作アプリの型を見直す。ユーティリティ型とタグ付きユニオンで書き直せる所を直す",
+          "todo": "localStorageに保存して復元する。壊れたデータが入っていても落ちないようにする",
           "h": 2.0,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "直した型を1つ選び、前の書き方のままだと何が起きえたかを1行。",
-            "judge": "起きえたバグを具体的に言えた"
+            "type": "予測",
+            "q": "保存データを手で壊してリロードしたらどうなるか予測してからやる。",
+            "judge": "予測が当たり、落ちないように直せた"
           }
         }
       ]
@@ -7682,17 +7761,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s70",
+          "id": "v5s27",
           "cat": "TS/React/Next",
-          "todo": "READMEと設計判断メモを書く(何を作ったか / なぜそう作ったか)",
+          "todo": "★依存配列を空にして古い値を掴むバグを再現し、直す(課題R-2)",
           "h": 1.5,
           "tier": "コア",
-          "track": "設計・公開",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "初めて見る人が最初に詰まるのはどこか予測して、そこに1行足す。",
-            "judge": "足した箇所を挙げられた"
+            "type": "再現",
+            "q": "直したコードを閉じて、古い値を掴むバグをもう一度自分で再現させる。直す前に「なぜ古い値なのか」を1行書く。",
+            "judge": "再現できて、説明がクロージャの話になっていた"
           }
         }
       ]
@@ -7707,19 +7786,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s71",
+          "id": "v5s68",
           "cat": "TS/React/Next",
-          "todo": "★人が書いた同じ規模のコードと自分の設計を読み比べる(課題A-6)。トラッカーを作ったなら配布版を初めて開く。別の題材なら公開リポジトリを1つ選ぶ",
+          "todo": "集計を作る。件数・合計・割合のどれかを出す（トラッカーなら週別の合計と達成率）",
           "h": 2.5,
           "tier": "コア",
-          "track": "設計・公開",
+          "track": "React",
           "refs": [
             "subject"
           ],
           "check": {
             "type": "予測",
-            "q": "★配布版を開く前に「相手はここが自分と違うはず」を1つ書いてから開く。",
-            "judge": "開く前に予測を書けた（当たり外れは問わない）"
+            "q": "データが0件のとき達成率の表示はどうなるか、予測してから0件にする。",
+            "judge": "予測が当たった（NaN や Infinity が出たなら直した）"
           }
         }
       ]
@@ -7744,17 +7823,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s72",
+          "id": "v5s69",
           "cat": "TS/React/Next",
-          "todo": "差分を言語化して design-log.md に書く。どちらが良いかも自分で判断する",
-          "h": 1.5,
+          "todo": "進捗バーかグラフで見えるようにする",
+          "h": 2.0,
           "tier": "コア",
-          "track": "設計・公開",
+          "track": "React",
           "refs": [],
           "check": {
             "type": "説明",
-            "q": "取り込まないと決めた点を1つ選び、その理由を1行。",
-            "judge": "「好みだから」以外の理由になった"
+            "q": "100%を超えたときどう表示されるか。実際に超えさせて確認し、1行で書く。",
+            "judge": "実際に超えさせて目で見た"
           }
         }
       ]
@@ -7789,17 +7868,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s164",
+          "id": "v5s119",
           "cat": "TS/React/Next",
-          "todo": "TS本2周目 1〜2章：予想問題を解く（結果を先に書いてから実行）",
+          "todo": "★useReducer に書き換える。自作アプリの追加・削除・絞り込みの更新を reducer 1か所に集める(課題R-5)",
           "h": 2.0,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "2周目の問題を、結果を先に書いてから実行する。",
-            "judge": "×が出た問題の理由が書けた（×の数より理由を重視）"
+            "type": "説明",
+            "q": "useState のままのときと useReducer にした後で、何が楽になり何が面倒になったかを1行ずつ。",
+            "judge": "両方を具体的に言えた"
           }
         }
       ]
@@ -7814,17 +7893,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s165",
+          "id": "v5s120",
           "cat": "TS/React/Next",
-          "todo": "TS本2周目 3章：予想問題（オブジェクト・部分型・配列・分割代入）",
-          "h": 2.5,
+          "todo": "カスタムフックに切り出す(useLocalStorage など)。戻り値に型を付ける",
+          "h": 1.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "TS本2周目の問題を、結果を先に書いてから実行する（3章）。特に分割代入・スプレッドの問題。",
-            "judge": "×の理由が書けた"
+            "type": "再現",
+            "q": "見ないで useLocalStorage を書き直す。戻り値の型も書く。",
+            "judge": "動き、戻り値に型が付いた"
           }
         }
       ]
@@ -7839,17 +7918,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s166",
+          "id": "v5s122",
           "cat": "TS/React/Next",
-          "todo": "TS本2周目 4章：予想問題（関数の型・ジェネリクス）",
-          "h": 2.5,
+          "todo": "ジェネリックなコンポーネントを書く。List<T> で自作アプリの別の一覧も描けるようにする",
+          "h": 1.0,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "TS本2周目の問題を、結果を先に書いてから実行する（4章）。特にアロー関数の戻り値とジェネリクスの推論。",
-            "judge": "×の理由が書けた"
+            "type": "再現",
+            "q": "List<T> を見ないで書き、商品以外の配列（例: カテゴリ名の配列）でも使う。",
+            "judge": "型エラーなしで2種類の配列を描けた"
           }
         }
       ]
@@ -7872,7 +7951,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s123",
+          "cat": "TS/React/Next",
+          "todo": "★自作アプリの型を見直す。ユーティリティ型とタグ付きユニオンで書き直せる所を直す",
+          "h": 2.0,
+          "tier": "コア",
+          "track": "TypeScript",
+          "refs": [],
+          "check": {
+            "type": "説明",
+            "q": "直した型を1つ選び、前の書き方のままだと何が起きえたかを1行。",
+            "judge": "起きえたバグを具体的に言えた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-04-03",
@@ -7904,17 +7998,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s167",
-          "cat": "TS/React/Next",
-          "todo": "TS本2周目 5章：予想問題（クラス・this・例外）",
+          "id": "v5s194",
+          "cat": "Claude Code",
+          "todo": "★ShinCode Academy「はじめてのClaude Code入門」の内容で、自作アプリをClaude Codeにレビューさせる。指摘は1つずつ理解して自分の手で直す（ルール8）",
           "h": 2.0,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "Claude Code",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "TS本2周目の問題を、結果を先に書いてから実行する（5章）。特に this。",
-            "judge": "×の理由が書けた"
+            "type": "説明",
+            "q": "Claude Codeの指摘のうち、採用したものと採用しなかったものを1つずつ、理由と一緒に言えるか。",
+            "judge": "両方とも理由まで言えた"
           }
         }
       ]
@@ -7929,17 +8023,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s168",
-          "cat": "TS/React/Next",
-          "todo": "TS本2周目 6.1〜6.4：予想問題（ユニオン・リテラル・絞り込み・keyof）",
-          "h": 2.5,
+          "id": "v5s195",
+          "cat": "Claude Code",
+          "todo": "Claude Codeに機能を1つ追加させる（CLAUDE.mdに設計の決まりを書いてから）。自分ならどう書くかを先にメモしておく",
+          "h": 2.0,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "Claude Code",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "TS本2周目の問題を、結果を先に書いてから実行する（6.1〜6.4）。",
-            "judge": "×の理由が書けた"
+            "type": "説明",
+            "q": "CLAUDE.mdに書いた決まりのうち、追加された機能で守られた所と守られなかった所を言えるか。",
+            "judge": "守られた所と守られなかった所を1つずつ言えた"
           }
         }
       ]
@@ -7954,17 +8048,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s169",
-          "cat": "TS/React/Next",
-          "todo": "TS本2周目 6.5〜6.8：予想問題（as・unknown・高度な型・タグ付きユニオン）",
-          "h": 2.5,
+          "id": "v5s196",
+          "cat": "Claude Code",
+          "todo": "自分で書いたコードとClaude Codeが書いたコードを比べ、差と、AIに任せてよい所・任せない所を design-log.md に書く",
+          "h": 1.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "Claude Code",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "TS本2周目の問題を、結果を先に書いてから実行する（6.5〜6.8）。",
-            "judge": "×の理由が書けた"
+            "type": "説明",
+            "q": "AIに任せてよい作業と、自分で書くべき作業を、自作アプリの例で1つずつ言えるか。",
+            "judge": "例を挙げて1つずつ言えた"
           }
         }
       ]
@@ -7987,7 +8081,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s197",
+          "cat": "TS/React/Next",
+          "todo": "CMSを1つローカルに立てる（今の案件と同じCMS。分からなければWordPress）。テーマとテンプレートの置き場所を確かめる",
+          "h": 2.0,
+          "tier": "コア",
+          "track": "設計・公開",
+          "refs": [],
+          "check": {
+            "type": "説明",
+            "q": "そのCMSで、ページのテンプレートとCSS・JSを読み込む場所がどこか言えるか。",
+            "judge": "ファイルの場所まで言えた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-04-10",
@@ -8019,17 +8128,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s170",
+          "id": "v5s70",
           "cat": "TS/React/Next",
-          "todo": "TS本2周目 7〜8章：予想問題（モジュール・非同期の実行順）",
-          "h": 2.5,
+          "todo": "READMEと設計判断メモを書く(何を作ったか / なぜそう作ったか)",
+          "h": 1.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "設計・公開",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "TS本2周目の問題を、結果を先に書いてから実行する（7〜8章）。特に非同期の実行順。",
-            "judge": "×の理由が書けた"
+            "q": "初めて見る人が最初に詰まるのはどこか予測して、そこに1行足す。",
+            "judge": "足した箇所を挙げられた"
           }
         }
       ]
@@ -8044,17 +8153,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s171",
+          "id": "v5s198",
           "cat": "TS/React/Next",
-          "todo": "TS本2周目 9章 ＋ ×が付いた問題の解き直し",
-          "h": 1.0,
+          "todo": "★自作アプリをビルドして、CMSのページに組み込む。CSSのぶつかりとデータの渡し方で詰まった所を design-log.md に書く",
+          "h": 2.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "設計・公開",
           "refs": [],
           "check": {
             "type": "説明",
-            "q": "2周目で×が残った問題を数え、1周目の力試しで解けなかった章と比べて1行。",
-            "judge": "重なり（または違い）を言えた"
+            "q": "アプリをCMSに組み込むときにぶつかったこと（CSS・パス・データの渡し方）を1つ、直し方と一緒に言えるか。",
+            "judge": "1つ以上、直し方まで言えた"
           }
         }
       ]
@@ -8069,17 +8178,19 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s172",
+          "id": "v5s71",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 1〜2章：予想問題（JSの基礎）",
-          "h": 2.0,
+          "todo": "★人が書いた同じ規模のコードと自分の設計を読み比べる(課題A-6)。トラッカーを作ったなら配布版を初めて開く。別の題材なら公開リポジトリを1つ選ぶ",
+          "h": 2.5,
           "tier": "コア",
-          "track": "React",
-          "refs": [],
+          "track": "設計・公開",
+          "refs": [
+            "subject"
+          ],
           "check": {
             "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（1〜2章）。",
-            "judge": "×の理由が書けた"
+            "q": "★配布版を開く前に「相手はここが自分と違うはず」を1つ書いてから開く。",
+            "judge": "開く前に予測を書けた（当たり外れは問わない）"
           }
         }
       ]
@@ -8104,17 +8215,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s173",
+          "id": "v5s72",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 3.1〜3.5：予想問題（JSX・props）",
-          "h": 2.0,
+          "todo": "差分を言語化して design-log.md に書く。どちらが良いかも自分で判断する",
+          "h": 1.5,
           "tier": "コア",
-          "track": "React",
+          "track": "設計・公開",
           "refs": [],
           "check": {
-            "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（3.1〜3.5）。",
-            "judge": "×の理由が書けた"
+            "type": "説明",
+            "q": "取り込まないと決めた点を1つ選び、その理由を1行。",
+            "judge": "「好みだから」以外の理由になった"
           }
         }
       ]
@@ -8149,17 +8260,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s174",
+          "id": "v5s164",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 3.6〜3.9：予想問題（state・イベント・レンダリング・key）",
-          "h": 2.5,
+          "todo": "TS本2周目 1〜2章：予想問題を解く（結果を先に書いてから実行）",
+          "h": 2.0,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（3.6〜3.9）。特に state 更新のタイミング。",
-            "judge": "×の理由が書けた"
+            "q": "2周目の問題を、結果を先に書いてから実行する。",
+            "judge": "×が出た問題の理由が書けた（×の数より理由を重視）"
           }
         }
       ]
@@ -8174,16 +8285,16 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s175",
+          "id": "v5s165",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 4章：予想問題（ToDoアプリのコード）",
+          "todo": "TS本2周目 3章：予想問題（オブジェクト・部分型・配列・分割代入）",
           "h": 2.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（4章）。",
+            "q": "TS本2周目の問題を、結果を先に書いてから実行する（3章）。特に分割代入・スプレッドの問題。",
             "judge": "×の理由が書けた"
           }
         }
@@ -8199,16 +8310,16 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s176",
+          "id": "v5s166",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 5章：予想問題（Context）",
-          "h": 1.5,
+          "todo": "TS本2周目 4章：予想問題（関数の型・ジェネリクス）",
+          "h": 2.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（5章）。",
+            "q": "TS本2周目の問題を、結果を先に書いてから実行する（4章）。特にアロー関数の戻り値とジェネリクスの推論。",
             "judge": "×の理由が書けた"
           }
         }
@@ -8264,16 +8375,16 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s177",
+          "id": "v5s167",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 6.1〜6.5：予想問題（ルーティング・一覧・追加）",
-          "h": 2.5,
+          "todo": "TS本2周目 5章：予想問題（クラス・this・例外）",
+          "h": 2.0,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（6.1〜6.5）。特に useEffect の実行回数。",
+            "q": "TS本2周目の問題を、結果を先に書いてから実行する（5章）。特に this。",
             "judge": "×の理由が書けた"
           }
         }
@@ -8289,16 +8400,16 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s178",
+          "id": "v5s168",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 6.6〜6.10：予想問題（通知・編集・削除・ページネーション・検索）",
+          "todo": "TS本2周目 6.1〜6.4：予想問題（ユニオン・リテラル・絞り込み・keyof）",
           "h": 2.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "予測",
-            "q": "React本2周目の問題を、結果を先に書いてから実行する（6.6〜6.10）。",
+            "q": "TS本2周目の問題を、結果を先に書いてから実行する（6.1〜6.4）。",
             "judge": "×の理由が書けた"
           }
         }
@@ -8314,17 +8425,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s179",
+          "id": "v5s169",
           "cat": "TS/React/Next",
-          "todo": "React本2周目 7章 ＋ ×が付いた問題の解き直し",
-          "h": 1.5,
+          "todo": "TS本2周目 6.5〜6.8：予想問題（as・unknown・高度な型・タグ付きユニオン）",
+          "h": 2.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "React本2周目で×が残った問題を数え、3周目で書くお題を優先順に3つ決める。",
-            "judge": "3つ決められた"
+            "type": "予測",
+            "q": "TS本2周目の問題を、結果を先に書いてから実行する（6.5〜6.8）。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8379,17 +8490,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s180",
+          "id": "v5s170",
           "cat": "TS/React/Next",
-          "todo": "TS本3周目 2〜3章：白紙お題（基本の型・オブジェクトの型）",
+          "todo": "TS本2周目 7〜8章：予想問題（モジュール・非同期の実行順）",
           "h": 2.5,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "お題だけを見て、本を閉じて書く（2〜3章）。",
-            "judge": "見ないで動いた"
+            "type": "予測",
+            "q": "TS本2周目の問題を、結果を先に書いてから実行する（7〜8章）。特に非同期の実行順。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8404,17 +8515,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s181",
+          "id": "v5s171",
           "cat": "TS/React/Next",
-          "todo": "TS本3周目 4章：白紙お題（関数・ジェネリクス）",
-          "h": 2.0,
+          "todo": "TS本2周目 9章 ＋ ×が付いた問題の解き直し",
+          "h": 1.0,
           "tier": "コア",
           "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "TS本3周目のお題だけを見て、本を閉じて書く（4章）。",
-            "judge": "見ないで動いた"
+            "type": "説明",
+            "q": "2周目で×が残った問題を数え、1周目の力試しで解けなかった章と比べて1行。",
+            "judge": "重なり（または違い）を言えた"
           }
         }
       ]
@@ -8429,17 +8540,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s182",
+          "id": "v5s172",
           "cat": "TS/React/Next",
-          "todo": "TS本3周目 5章：白紙お題（クラス）",
-          "h": 1.5,
+          "todo": "React本2周目 1〜2章：予想問題（JSの基礎）",
+          "h": 2.0,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "TS本3周目のお題だけを見て、本を閉じて書く（5章）。",
-            "judge": "見ないで動いた"
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（1〜2章）。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8462,7 +8573,22 @@ export const PLAN = {
       "done": false,
       "rest": false,
       "spare": false,
-      "plan": []
+      "plan": [
+        {
+          "id": "v5s173",
+          "cat": "TS/React/Next",
+          "todo": "React本2周目 3.1〜3.5：予想問題（JSX・props）",
+          "h": 2.0,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（3.1〜3.5）。",
+            "judge": "×の理由が書けた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-05-08",
@@ -8494,17 +8620,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s183",
+          "id": "v5s174",
           "cat": "TS/React/Next",
-          "todo": "TS本3周目 6章：白紙お題（ユニオン・絞り込み・タグ付きユニオン・組み込みの型）",
+          "todo": "React本2周目 3.6〜3.9：予想問題（state・イベント・レンダリング・key）",
           "h": 2.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "TS本3周目のお題だけを見て、本を閉じて書く（6章）。",
-            "judge": "見ないで動いた"
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（3.6〜3.9）。特に state 更新のタイミング。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8519,17 +8645,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s184",
+          "id": "v5s175",
           "cat": "TS/React/Next",
-          "todo": "TS本3周目 7〜9章：白紙お題（モジュール・非同期・tsconfig）",
-          "h": 2.0,
+          "todo": "React本2周目 4章：予想問題（ToDoアプリのコード）",
+          "h": 2.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "TS本3周目のお題だけを見て、本を閉じて書く（7〜9章）。",
-            "judge": "見ないで動いた"
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（4章）。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8544,17 +8670,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s185",
+          "id": "v5s176",
           "cat": "TS/React/Next",
-          "todo": "TS本3周目の締め：全章の力試しを白紙で解き直す",
+          "todo": "React本2周目 5章：予想問題（Context）",
           "h": 1.5,
           "tier": "コア",
-          "track": "TypeScript",
+          "track": "React",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "白紙で解けなかった力試しを書き出し、weak-points.md に移す。",
-            "judge": "一覧が書けた"
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（5章）。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8609,17 +8735,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s186",
+          "id": "v5s177",
           "cat": "TS/React/Next",
-          "todo": "React本3周目 2〜3章：白紙お題（JSの基礎・JSX・props・state・リスト）",
+          "todo": "React本2周目 6.1〜6.5：予想問題（ルーティング・一覧・追加）",
           "h": 2.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "お題だけを見て、本を閉じて書く（2〜3章）。",
-            "judge": "見ないで動いた"
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（6.1〜6.5）。特に useEffect の実行回数。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8634,17 +8760,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s187",
+          "id": "v5s178",
           "cat": "TS/React/Next",
-          "todo": "React本3周目 4章：★ToDoアプリを白紙からTSで作る",
+          "todo": "React本2周目 6.6〜6.10：予想問題（通知・編集・削除・ページネーション・検索）",
           "h": 2.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "ToDoアプリを白紙からTSで作る。本と見比べるのは動いてから。",
-            "judge": "見ないで動いた"
+            "type": "予測",
+            "q": "React本2周目の問題を、結果を先に書いてから実行する（6.6〜6.10）。",
+            "judge": "×の理由が書けた"
           }
         }
       ]
@@ -8659,17 +8785,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s188",
+          "id": "v5s179",
           "cat": "TS/React/Next",
-          "todo": "React本3周目 5章：白紙お題（Context）",
+          "todo": "React本2周目 7章 ＋ ×が付いた問題の解き直し",
           "h": 1.5,
           "tier": "コア",
           "track": "React",
           "refs": [],
           "check": {
-            "type": "再現",
-            "q": "お題だけを見て、本を閉じて書く（5章）。",
-            "judge": "見ないで動いた"
+            "type": "説明",
+            "q": "React本2周目で×が残った問題を数え、3周目で書くお題を優先順に3つ決める。",
+            "judge": "3つ決められた"
           }
         }
       ]
@@ -8724,16 +8850,16 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s189",
+          "id": "v5s180",
           "cat": "TS/React/Next",
-          "todo": "React本3周目 6章：★メモアプリの要所（一覧・追加・編集）を白紙からTSで書く",
+          "todo": "TS本3周目 2〜3章：白紙お題（基本の型・オブジェクトの型）",
           "h": 2.5,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "再現",
-            "q": "メモアプリの一覧・追加・編集を白紙からTSで書く。",
+            "q": "お題だけを見て、本を閉じて書く（2〜3章）。",
             "judge": "見ないで動いた"
           }
         }
@@ -8749,16 +8875,16 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s190",
+          "id": "v5s181",
           "cat": "TS/React/Next",
-          "todo": "React本3周目 7章：白紙お題（最適化・TSでReact）",
-          "h": 1.5,
+          "todo": "TS本3周目 4章：白紙お題（関数・ジェネリクス）",
+          "h": 2.0,
           "tier": "コア",
-          "track": "React",
+          "track": "TypeScript",
           "refs": [],
           "check": {
             "type": "再現",
-            "q": "お題だけを見て、本を閉じて書く（7章）。",
+            "q": "TS本3周目のお題だけを見て、本を閉じて書く（4章）。",
             "judge": "見ないで動いた"
           }
         }
@@ -8774,17 +8900,17 @@ export const PLAN = {
       "spare": false,
       "plan": [
         {
-          "id": "v5s191",
-          "cat": "振り返り",
-          "todo": "★全体の締め（5/30）：3周の○△×を振り返り、weak-points.md を整理し、次の計画を決める",
-          "h": 2.0,
+          "id": "v5s182",
+          "cat": "TS/React/Next",
+          "todo": "TS本3周目 5章：白紙お題（クラス）",
+          "h": 1.5,
           "tier": "コア",
-          "track": "振り返り",
+          "track": "TypeScript",
           "refs": [],
           "check": {
-            "type": "説明",
-            "q": "3周で一番伸びたものと、まだ穴が残っているものを1つずつ。次の3ヶ月で何をやるかも1行。",
-            "judge": "3つとも書けた"
+            "type": "再現",
+            "q": "TS本3周目のお題だけを見て、本を閉じて書く（5章）。",
+            "judge": "見ないで動いた"
           }
         }
       ]
@@ -8836,8 +8962,23 @@ export const PLAN = {
       "target": 1.5,
       "done": false,
       "rest": false,
-      "spare": true,
-      "plan": []
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s183",
+          "cat": "TS/React/Next",
+          "todo": "TS本3周目 6章：白紙お題（ユニオン・絞り込み・タグ付きユニオン・組み込みの型）",
+          "h": 2.5,
+          "tier": "コア",
+          "track": "TypeScript",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "TS本3周目のお題だけを見て、本を閉じて書く（6章）。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-06-01",
@@ -8846,8 +8987,23 @@ export const PLAN = {
       "target": 1.5,
       "done": false,
       "rest": false,
-      "spare": true,
-      "plan": []
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s184",
+          "cat": "TS/React/Next",
+          "todo": "TS本3周目 7〜9章：白紙お題（モジュール・非同期・tsconfig）",
+          "h": 2.0,
+          "tier": "コア",
+          "track": "TypeScript",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "TS本3周目のお題だけを見て、本を閉じて書く（7〜9章）。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-06-02",
@@ -8856,8 +9012,23 @@ export const PLAN = {
       "target": 1.5,
       "done": false,
       "rest": false,
-      "spare": true,
-      "plan": []
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s185",
+          "cat": "TS/React/Next",
+          "todo": "TS本3周目の締め：全章の力試しを白紙で解き直す",
+          "h": 1.5,
+          "tier": "コア",
+          "track": "TypeScript",
+          "refs": [],
+          "check": {
+            "type": "説明",
+            "q": "白紙で解けなかった力試しを書き出し、weak-points.md に移す。",
+            "judge": "一覧が書けた"
+          }
+        }
+      ]
     },
     {
       "date": "2027-06-03",
@@ -8876,7 +9047,7 @@ export const PLAN = {
       "target": 1.5,
       "done": false,
       "rest": false,
-      "spare": true,
+      "spare": false,
       "plan": []
     },
     {
@@ -8886,13 +9057,313 @@ export const PLAN = {
       "target": 2.0,
       "done": false,
       "rest": false,
-      "spare": true,
+      "spare": false,
       "plan": []
     },
     {
       "date": "2027-06-06",
       "wd": "日",
       "week": 38,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-07",
+      "wd": "月",
+      "week": 39,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s186",
+          "cat": "TS/React/Next",
+          "todo": "React本3周目 2〜3章：白紙お題（JSの基礎・JSX・props・state・リスト）",
+          "h": 2.5,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "お題だけを見て、本を閉じて書く（2〜3章）。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-06-08",
+      "wd": "火",
+      "week": 39,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s187",
+          "cat": "TS/React/Next",
+          "todo": "React本3周目 4章：★ToDoアプリを白紙からTSで作る",
+          "h": 2.5,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "ToDoアプリを白紙からTSで作る。本と見比べるのは動いてから。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-06-09",
+      "wd": "水",
+      "week": 39,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s188",
+          "cat": "TS/React/Next",
+          "todo": "React本3周目 5章：白紙お題（Context）",
+          "h": 1.5,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "お題だけを見て、本を閉じて書く（5章）。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-06-10",
+      "wd": "木",
+      "week": 39,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-11",
+      "wd": "金",
+      "week": 39,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": []
+    },
+    {
+      "date": "2027-06-12",
+      "wd": "土",
+      "week": 39,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": []
+    },
+    {
+      "date": "2027-06-13",
+      "wd": "日",
+      "week": 39,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-14",
+      "wd": "月",
+      "week": 40,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s189",
+          "cat": "TS/React/Next",
+          "todo": "React本3周目 6章：★メモアプリの要所（一覧・追加・編集）を白紙からTSで書く",
+          "h": 2.5,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "メモアプリの一覧・追加・編集を白紙からTSで書く。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-06-15",
+      "wd": "火",
+      "week": 40,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s190",
+          "cat": "TS/React/Next",
+          "todo": "React本3周目 7章：白紙お題（最適化・TSでReact）",
+          "h": 1.5,
+          "tier": "コア",
+          "track": "React",
+          "refs": [],
+          "check": {
+            "type": "再現",
+            "q": "お題だけを見て、本を閉じて書く（7章）。",
+            "judge": "見ないで動いた"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-06-16",
+      "wd": "水",
+      "week": 40,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": [
+        {
+          "id": "v5s191",
+          "cat": "振り返り",
+          "todo": "★全体の締め（6/20）：3周の○△×を振り返り、weak-points.md を整理し、次の計画を決める",
+          "h": 2.0,
+          "tier": "コア",
+          "track": "振り返り",
+          "refs": [],
+          "check": {
+            "type": "説明",
+            "q": "3周で一番伸びたものと、まだ穴が残っているものを1つずつ。次の3ヶ月で何をやるかも1行。",
+            "judge": "3つとも書けた"
+          }
+        }
+      ]
+    },
+    {
+      "date": "2027-06-17",
+      "wd": "木",
+      "week": 40,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-18",
+      "wd": "金",
+      "week": 40,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": []
+    },
+    {
+      "date": "2027-06-19",
+      "wd": "土",
+      "week": 40,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": false,
+      "plan": []
+    },
+    {
+      "date": "2027-06-20",
+      "wd": "日",
+      "week": 40,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-21",
+      "wd": "月",
+      "week": 41,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-22",
+      "wd": "火",
+      "week": 41,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-23",
+      "wd": "水",
+      "week": 41,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-24",
+      "wd": "木",
+      "week": 41,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-25",
+      "wd": "金",
+      "week": 41,
+      "target": 1.5,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-26",
+      "wd": "土",
+      "week": 41,
+      "target": 2.0,
+      "done": false,
+      "rest": false,
+      "spare": true,
+      "plan": []
+    },
+    {
+      "date": "2027-06-27",
+      "wd": "日",
+      "week": 41,
       "target": 2.0,
       "done": false,
       "rest": false,
@@ -8954,7 +9425,7 @@ export const PLAN = {
     {
       "no": "5b",
       "title": "★Reactは「写経 → 改造 → 自作」の3段で進める",
-      "body": "JS基礎は本を読めばゼロから書けるが、Reactは書き方の型を知らないと1行も書けない。①写経: React本のアプリを見ながらそのまま書く（AIは見ない）。②改造: 写経したものを本を閉じてTSで書き直す。壊して直す。ここで理解が入る。③自作: 何も見ずに書く。ルール5が効くのはここから。★10/25から、第2期（React本1周目）が①②、フェーズA（22〜28週目）が③にあたる。"
+      "body": "JS基礎は本を読めばゼロから書けるが、Reactは書き方の型を知らないと1行も書けない。①写経: React本のアプリを見ながらそのまま書く（AIは見ない）。②改造: 写経したものを本を閉じてTSで書き直す。壊して直す。ここで理解が入る。③自作: 何も見ずに書く。ルール5が効くのはここから。★10/25から、第2期（React本1周目）が①②、フェーズA（23〜31週目）が③にあたる。"
     },
     {
       "no": "6",
@@ -8989,7 +9460,7 @@ export const PLAN = {
     {
       "no": "12",
       "title": "★中身は削らない。期限で吸収する",
-      "body": "TS本1周目 12/27 → React本1周目 2/7 → 自作 3/28 → 2・3周目 5/30。9/30に一度40.0hを削ったが、全部戻して期限を伸ばす方に決めた。10/15にも本人の指示で、実績（週6.5h）に合わせて終了を2/21から3/28へ延ばした。★10/25に本を3周する形に組み替え、終了を5/2（予備込みで5/9）にした（本人が了承）。★11/11・11/24にも本人の指示で、学習が滞った2週ずつ後ろへずらした（終了5/30・予備込みで6/6）。★「時間が足りないから内容を削る」ではなく「必要なものは全部やる。かかる時間を認める」を選んだということ。全部終わらなくてよい。各期のコアが終わっていれば成功。"
+      "body": "TS本1周目 1/10 → React本1周目 2/14 → 自作 4/18 → 2・3周目 6/20。9/30に一度40.0hを削ったが、全部戻して期限を伸ばす方に決めた。10/15にも本人の指示で、実績（週6.5h）に合わせて終了を2/21から3/28へ延ばした。★10/25に本を3周する形に組み替え、終了を5/2（予備込みで5/9）にした（本人が了承）。★11/11・11/24・12/3にも本人の指示で、学習が滞った分だけ後ろへずらした（2週・2週・1週）。★12/3に自作アプリへデザイン・Claude Code・CMSを足して2週延ばした（終了6/20・予備込みで6/27）。★「時間が足りないから内容を削る」ではなく「必要なものは全部やる。かかる時間を認める」を選んだということ。全部終わらなくてよい。各期のコアが終わっていれば成功。"
     },
     {
       "no": "12c",
@@ -8999,11 +9470,11 @@ export const PLAN = {
     {
       "no": "12b",
       "title": "★遅れたときに削る順番は決めてある",
-      "body": "無理だと分かった時点で日付を倒すのではなく、この順で落とす。（10/15・10/25・11/11・11/24は本人の指示で例外的に日付を倒した。6/6からは、またこの順で削る）①React本3周目の5章・7章（Context・最適化）3.0h②TS本3周目の5章（クラス）1.5h と 7〜9章 2.0h③2周目の「×の解き直し」2.5h（×の一覧だけ残す）。★フェーズA（自作アプリ）と、3周目のToDo・メモアプリを白紙で書く手順は最後まで落とさない。白紙で書けることが、3周する目的そのものだから。"
+      "body": "無理だと分かった時点で日付を倒すのではなく、この順で落とす。（10/15・10/25・11/11・11/24・12/3は本人の指示で例外的に日付を倒した。6/27からは、またこの順で削る）①React本3周目の5章・7章（Context・最適化）3.0h②TS本3周目の5章（クラス）1.5h と 7〜9章 2.0h③2周目の「×の解き直し」2.5h（×の一覧だけ残す）。★フェーズA（自作アプリ）と、3周目のToDo・メモアプリを白紙で書く手順は最後まで落とさない。白紙で書けることが、3周する目的そのものだから。"
     },
     {
       "no": "12d",
-      "title": "★フェーズAの題材は自由。22週目のA-1で決める",
+      "title": "★フェーズAの題材は自由。23週目のA-1で決める",
       "body": "手順は題材に依存していない。学習トラッカーでも、自分の作りたいアプリでも、家族の事業のサイトでもよい。条件は8機能が一通り入ること。①一覧 ②絞り込み ③キーワード検索 ④日付での並べ替え ⑤URLクエリ ⑥フォームで追加 ⑦モーダル ⑧保存と復元。★③④⑥⑦は飛ばしたJSの章（Ch10・Ch15）を回収する枠なので抜かさない（ルール14）。静的な紹介サイトだけだと②③④⑦⑧が出てこないので、要件を足して満たすこと。★実際に納品するものは選ばない。壊して直せないとフェーズAの意味が無くなる。題材を変えても書き換えが必要なのは2手順だけ（集計の中身・読み比べる相手）。"
     },
     {
@@ -9029,7 +9500,376 @@ export const PLAN = {
     {
       "no": "15",
       "title": "★本は3周する。周ごとにやることを変える（10/25）",
-      "body": "1周目＝読む。例のコードを打ち、力試しは解説の前に自分で解く。2周目＝予想問題。コードを読んで結果を先に書き、実行して確かめる。3周目＝白紙お題。お題だけを見て本を閉じて書き、動いてから本と見比べる。★2・3周目の問題はClaudeが作る（独習JSと同じ形）。作るときは各章のコード例を写真かメモで見せる。1周目で○が付いた章は2周目を短くしてよい。浮いた時間は3周目の苦手な章に回す。★独習JSの2・3周目は今までどおり別枠。計画の時間に入れない。"
+      "body": "1周目＝読む。例のコードを打ち、力試しは解説の前に自分で解く。2周目＝予想問題。コードを読んで結果を先に書き、実行して確かめる。3周目＝白紙お題。お題だけを見て本を閉じて書き、動いてから本と見比べる。★2・3周目の問題はClaudeが作る（独習JSと同じ形）。作るときは各章のコード例を写真かメモで見せる。1周目で○が付いた章は2周目を短くしてよい。浮いた時間は3周目の苦手な章に回す。★3周目は、2周目が終わった5月に、○が付いた章を外してよい（12/3）。★独習JSの2・3周目は夜の枠でやる（ルール16）。朝の計画の時間には入れない。"
+    },
+    {
+      "no": "16",
+      "title": "★夜の枠：月・火・木の18:30〜、30分（12/7から）",
+      "body": "12/3に本人が決めた。「時間があったら」だとやらないので、朝以外も曜日と時間を決めた。中身は ①ShinCode Academy の Claude Code講座（入門 → セキュリティ → ハーネス設計 → Skills。仕事のAI駆動にすぐ効くものから） ②終わったら独習JSの2・3周目 ③7月からはデザイン。★30分で終わらなくても時間が来たらやめる。続けることを優先する。★朝の達成率・日次ログには混ぜない（混ぜると朝の遅れが見えなくなる）。講座は前の計画で買った Claude Code Academy と同じもの（購入済み）。"
+    },
+    {
+      "no": "17",
+      "title": "★6/27より後の順番は決めてある（次の計画）",
+      "body": "12/3に本人と決めた。①7〜9月 デザイン（原則 → Figmaで模写 → 改造 → 自作アプリの画面を作り直す） ②10〜12月 AIでマネタイズ・SNS（個人開発スタートアップの教科書・Skillsで発信を自動化） ③2028年1〜3月 iOS開発（売るアプリをClaude Codeで作り、App Storeに出す。Macは持っている） ④2028年4月〜 電気工事士（試験の回は決めるときに確認する）。★1つずつやる。重ねない。日の割り当ては6/27の後に作る。"
+    }
+  ],
+  "evening": {
+    "from": "2026-12-07",
+    "weekdays": [
+      "月",
+      "火",
+      "木"
+    ],
+    "time": "18:30〜",
+    "minutes": 30,
+    "items": [
+      {
+        "title": "はじめてのClaude Code入門",
+        "src": "ShinCode Academy",
+        "why": "仕事のAI駆動にすぐ使う"
+      },
+      {
+        "title": "Claude Codeセキュリティ入門",
+        "src": "ShinCode Academy",
+        "why": "仕事で使うので早めに"
+      },
+      {
+        "title": "Claude Codeハーネス設計と開発実践",
+        "src": "ShinCode Academy",
+        "why": "CLAUDE.md・フック・サブエージェントの土台"
+      },
+      {
+        "title": "業務・副業自動化のためのClaude Code Skills入門",
+        "src": "ShinCode Academy",
+        "why": "業務の自動化"
+      },
+      {
+        "title": "独習JSの2・3周目（予想問題 → 白紙お題）",
+        "src": "独習JSタブ",
+        "why": "講座が終わったら戻る"
+      }
+    ],
+    "note": "30分で終わらなくても時間が来たらやめる。朝の達成率には数えない。7月からはデザインに置き換える"
+  },
+  "afterPlan": [
+    {
+      "when": "2027年7〜9月",
+      "from": "2027-07-01",
+      "to": "2027-09-30",
+      "what": "デザイン",
+      "how": "4原則（ノンデザイナーズ・デザインブック）→ Figmaで模写 → 改造 → 自作アプリの画面を作り直す"
+    },
+    {
+      "when": "2027年10〜12月",
+      "from": "2027-10-01",
+      "to": "2027-12-31",
+      "what": "AIでマネタイズ・SNS",
+      "how": "ShinCode「個人開発スタートアップの教科書」「Skills入門」。作り直したアプリを公開し、発信を自動化する"
+    },
+    {
+      "when": "2028年1〜3月",
+      "from": "2028-01-01",
+      "to": "2028-03-31",
+      "what": "iOS開発",
+      "how": "ShinCode「Claude Code iOS開発実践」。売るアプリを作ってApp Storeに出す（Macあり）"
+    },
+    {
+      "when": "2028年4月〜",
+      "from": "2028-04-01",
+      "to": "2028-06-30",
+      "what": "電気工事士",
+      "how": "試験の回は決めるときに確認する"
+    }
+  ],
+  "gantt": [
+    {
+      "key": "p1",
+      "name": "TS入門・TS本1周目",
+      "tasks": [
+        {
+          "name": "JS・動画・TS-3・React環境（済）",
+          "steps": [
+            "v5s1",
+            "v5s2",
+            "v5s3",
+            "v5s4",
+            "v5s5",
+            "v5s6",
+            "v5s7",
+            "v5s8",
+            "v5s9",
+            "v5s10",
+            "v5s11",
+            "v5s12",
+            "v5s13",
+            "v5s14",
+            "v5s113"
+          ]
+        },
+        {
+          "name": "TS本 1章",
+          "steps": [
+            "v5s124"
+          ]
+        },
+        {
+          "name": "TS本 2章 基本の文法と型",
+          "steps": [
+            "v5s125",
+            "v5s126"
+          ]
+        },
+        {
+          "name": "TS本 3章 オブジェクトの型",
+          "steps": [
+            "v5s127",
+            "v5s128",
+            "v5s129",
+            "v5s130"
+          ]
+        },
+        {
+          "name": "TS本 4章 関数・ジェネリクス",
+          "steps": [
+            "v5s131",
+            "v5s132",
+            "v5s133"
+          ]
+        },
+        {
+          "name": "TS本 5章 クラス",
+          "steps": [
+            "v5s134",
+            "v5s135"
+          ]
+        },
+        {
+          "name": "TS本 6章 高度な型",
+          "steps": [
+            "v5s136",
+            "v5s137",
+            "v5s138",
+            "v5s139"
+          ]
+        },
+        {
+          "name": "TS本 7〜9章 モジュール・非同期・tsconfig",
+          "steps": [
+            "v5s140",
+            "v5s141",
+            "v5s142",
+            "v5s143"
+          ]
+        },
+        {
+          "name": "TS本1周目の締め",
+          "steps": [
+            "v5s144"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "p2",
+      "name": "React本1周目",
+      "tasks": [
+        {
+          "name": "React本 1〜2章 JSの基礎",
+          "steps": [
+            "v5s145",
+            "v5s146",
+            "v5s147"
+          ]
+        },
+        {
+          "name": "React本 3章 Reactの基礎",
+          "steps": [
+            "v5s148",
+            "v5s149",
+            "v5s150",
+            "v5s151"
+          ]
+        },
+        {
+          "name": "React本 4章 ToDo（＋TSで書き直す）",
+          "steps": [
+            "v5s152",
+            "v5s153",
+            "v5s154"
+          ]
+        },
+        {
+          "name": "React本 5章 Context",
+          "steps": [
+            "v5s155"
+          ]
+        },
+        {
+          "name": "React本 6章 メモアプリ",
+          "steps": [
+            "v5s156",
+            "v5s157",
+            "v5s158",
+            "v5s159",
+            "v5s160",
+            "v5s161"
+          ]
+        },
+        {
+          "name": "React本 7章・締め",
+          "steps": [
+            "v5s162",
+            "v5s163"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pa",
+      "name": "自作アプリ",
+      "tasks": [
+        {
+          "name": "題材を決める・Figmaで画面設計",
+          "steps": [
+            "v5s49",
+            "v5s192",
+            "v5s193"
+          ]
+        },
+        {
+          "name": "型・Vite・構成とGit",
+          "steps": [
+            "v5s50",
+            "v5s51",
+            "v5s52",
+            "v5s53"
+          ]
+        },
+        {
+          "name": "一覧・絞り込み・検索",
+          "steps": [
+            "v5s54",
+            "v5s56",
+            "v5s57"
+          ]
+        },
+        {
+          "name": "日付・公開・URLクエリ",
+          "steps": [
+            "v5s58",
+            "v5s60",
+            "v5s59"
+          ]
+        },
+        {
+          "name": "フォーム・モーダル",
+          "steps": [
+            "v5s62",
+            "v5s63",
+            "v5s64"
+          ]
+        },
+        {
+          "name": "保存・依存配列のバグ・集計・可視化",
+          "steps": [
+            "v5s65",
+            "v5s27",
+            "v5s68",
+            "v5s69"
+          ]
+        },
+        {
+          "name": "useReducer・カスタムフック・型の見直し",
+          "steps": [
+            "v5s119",
+            "v5s120",
+            "v5s122",
+            "v5s123"
+          ]
+        },
+        {
+          "name": "Claude Codeでレビュー・機能追加",
+          "steps": [
+            "v5s194",
+            "v5s195",
+            "v5s196"
+          ]
+        },
+        {
+          "name": "CMSに組み込む",
+          "steps": [
+            "v5s197",
+            "v5s198"
+          ]
+        },
+        {
+          "name": "README・配布版と読み比べ",
+          "steps": [
+            "v5s70",
+            "v5s71",
+            "v5s72"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pr",
+      "name": "本の2・3周目",
+      "tasks": [
+        {
+          "name": "TS本2周目（予想問題）",
+          "steps": [
+            "v5s164",
+            "v5s165",
+            "v5s166",
+            "v5s167",
+            "v5s168",
+            "v5s169",
+            "v5s170",
+            "v5s171"
+          ]
+        },
+        {
+          "name": "React本2周目（予想問題）",
+          "steps": [
+            "v5s172",
+            "v5s173",
+            "v5s174",
+            "v5s175",
+            "v5s176",
+            "v5s177",
+            "v5s178",
+            "v5s179"
+          ]
+        },
+        {
+          "name": "TS本3周目（白紙お題）",
+          "steps": [
+            "v5s180",
+            "v5s181",
+            "v5s182",
+            "v5s183",
+            "v5s184",
+            "v5s185"
+          ]
+        },
+        {
+          "name": "React本3周目（白紙お題）",
+          "steps": [
+            "v5s186",
+            "v5s187",
+            "v5s188",
+            "v5s189",
+            "v5s190"
+          ]
+        },
+        {
+          "name": "全体の締め",
+          "steps": [
+            "v5s191"
+          ]
+        }
+      ]
     }
   ],
   "references": [
@@ -9119,7 +9959,7 @@ export const PLAN = {
       "name": "プロを目指す人のためのTypeScript入門（Software Design plus・技術評論社）",
       "cost": "要購入",
       "url": "",
-      "week": "7・11〜15週目・29〜31週目・34〜35週目",
+      "week": "7・12〜15・17週目・32〜34週目・37〜38週目",
       "scope": "★1章から9章まで通読（1周目）→ 予想問題（2周目）→ 白紙お題（3周目）",
       "note": "★主教材（10/25から）。各章の「力試し」は解説の前に自分で解く。紙の本をすすめた（自分で打つため）"
     },
@@ -9173,7 +10013,7 @@ export const PLAN = {
       "name": "挫折しないReactの教科書 作りながら学ぶWeb開発",
       "cost": "要購入",
       "url": "",
-      "week": "17〜21週目・31〜33週目・36〜37週目",
+      "week": "18〜22週目・34〜36週目・39〜40週目",
       "scope": "★1章から7章まで通読（1周目）→ 予想問題（2周目）→ 白紙お題（3周目）",
       "note": "★主教材（10/25から）。4章ToDo・6章メモアプリは写経のあと本を閉じてTSで書き直す。コードは基本JSで、TSは7.3だけ。React公式は答え合わせ用に回す"
     },
@@ -9301,7 +10141,79 @@ export const PLAN = {
       "url": "https://claude-code-academy.dev/",
       "week": "余力枠のみ",
       "scope": "CLAUDE.md入門とレビュー役サブエージェントの回だけ",
-      "note": "v4で講座視聴は外した。CLAUDE.mdとCursorだけ余力枠に残っている"
+      "note": "v4で講座視聴は外した。★12/3からは下の ShinCode Academy の講座を夜の枠で使う（同じ講座。買い直さない）"
+    },
+    {
+      "track": "AI駆動開発",
+      "name": "ShinCode Academy：はじめてのClaude Code入門",
+      "cost": "購入済み",
+      "url": "https://shincode-academy.dev/",
+      "week": "夜の枠①（12/7〜）",
+      "scope": "全部",
+      "note": "★仕事のAI駆動にすぐ使う。30分で区切り、翌日の仕事で試す"
+    },
+    {
+      "track": "AI駆動開発",
+      "name": "ShinCode Academy：Claude Codeセキュリティ入門",
+      "cost": "購入済み",
+      "url": "https://shincode-academy.dev/",
+      "week": "夜の枠②",
+      "scope": "全部",
+      "note": "仕事で使うので早めに。権限とシークレットの扱い"
+    },
+    {
+      "track": "AI駆動開発",
+      "name": "ShinCode Academy：Claude Codeハーネス設計と開発実践",
+      "cost": "購入済み",
+      "url": "https://shincode-academy.dev/",
+      "week": "夜の枠③",
+      "scope": "全部",
+      "note": "CLAUDE.md・フック・サブエージェントなど、Claude Codeの土台づくり"
+    },
+    {
+      "track": "AI駆動開発",
+      "name": "ShinCode Academy：業務・副業自動化のためのClaude Code Skills入門",
+      "cost": "購入済み",
+      "url": "https://shincode-academy.dev/",
+      "week": "夜の枠④",
+      "scope": "全部",
+      "note": "業務の自動化。10〜12月のSNS自動化でも使う"
+    },
+    {
+      "track": "AI駆動開発",
+      "name": "ShinCode Academy：Claude Code個人開発スタートアップの教科書",
+      "cost": "購入済み",
+      "url": "https://shincode-academy.dev/",
+      "week": "6/27より後（2027年10〜12月）",
+      "scope": "全部",
+      "note": "次の計画。自作アプリを売る形にして公開する"
+    },
+    {
+      "track": "AI駆動開発",
+      "name": "ShinCode Academy：Claude Code iOS開発実践",
+      "cost": "購入済み",
+      "url": "https://shincode-academy.dev/",
+      "week": "6/27より後（2028年1〜3月）",
+      "scope": "全部",
+      "note": "次の計画。売るアプリをiOSで作る（Macあり）"
+    },
+    {
+      "track": "デザイン",
+      "name": "Figma（公式の学習コンテンツ）",
+      "cost": "無料",
+      "url": "https://www.figma.com/",
+      "week": "23週目（＋2027年7〜9月）",
+      "scope": "オートレイアウト・コンポーネント・スタイル",
+      "note": "★自作アプリの画面を作る前に設計する（v5s192〜193）。7月からのデザインの期間にも使う"
+    },
+    {
+      "track": "デザイン",
+      "name": "ノンデザイナーズ・デザインブック",
+      "cost": "要購入（7月に）",
+      "url": "",
+      "week": "6/27より後（2027年7月）",
+      "scope": "4原則（近接・整列・反復・コントラスト）",
+      "note": "次の計画のデザインの1冊目。案件のカンプを見て「なぜこの配置か」を言葉にする"
     },
     {
       "track": "AI駆動開発",

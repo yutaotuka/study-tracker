@@ -1,10 +1,10 @@
 // 初期化・ルーティング・イベント登録
-import * as store from "./storage.js?v=31";
-import * as view from "./render.js?v=31";
-import * as sync from "./sync.js?v=31";
-import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=31";
-import { PLAN } from "./data.js?v=31";
-import * as gantt from "./gantt-view.js?v=31";
+import * as store from "./storage.js?v=32";
+import * as view from "./render.js?v=32";
+import * as sync from "./sync.js?v=32";
+import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=32";
+import { PLAN } from "./data.js?v=32";
+import * as gantt from "./gantt-view.js?v=32";
 
 const main = document.querySelector("#main");
 const nav = document.querySelector("#nav");
@@ -25,8 +25,8 @@ let dokushu = null;
 async function loadDokushu() {
   if (!dokushu) {
     const [data, dview] = await Promise.all([
-      import("./dokushu.js?v=31"),
-      import("./dokushu-view.js?v=31"),
+      import("./dokushu.js?v=32"),
+      import("./dokushu-view.js?v=32"),
     ]);
     dokushu = { data: data.DOKUSHU, view: dview };
   }
@@ -72,6 +72,16 @@ function render() {
 
 // ---------- イベント委譲（main配下のクリックを1箇所で処理） ----------
 main.addEventListener("click", (e) => {
+  // ★v6.24：サマリーの前日・今日・翌日
+  const navBtn = e.target.closest("button[data-day-nav]");
+  if (navBtn) {
+    const v = navBtn.dataset.dayNav;
+    view.moveViewDate(v === "today" ? "today" : Number(v));
+    render();
+    const tp = main.querySelector(".today-panel");
+    if (tp && tp.scrollIntoView) tp.scrollIntoView({ block: "nearest" });
+    return;
+  }
   // 手順のチェック
   const stepRow = e.target.closest("tr[data-id]");
   if (stepRow && e.target.matches('input[type="checkbox"]')) {
@@ -165,7 +175,7 @@ function refreshCheckCards(id) {
     if (next) old.replaceWith(next);
   }
   // 「今日のチェック 1/3」の件数と、手順タブの見出しも直す
-  const day = PLAN.days.find((d) => d.date === todayIso());
+  const day = PLAN.days.find((d) => d.date === view.getViewDate());
   if (day) {
     const items = (day.plan || []).filter((p) => p.check);
     const counter = main.querySelector(".today-checks .ck-count");
@@ -339,6 +349,14 @@ document.querySelector("#import-file").addEventListener("change", async (e) => {
   } finally {
     e.target.value = "";
   }
+});
+
+// ★v6.24：サマリーの日付欄で日を選ぶ
+main.addEventListener("change", (e) => {
+  if (!e.target.matches("input[data-day-nav-date]")) return;
+  if (!e.target.value) return;
+  view.moveViewDate(e.target.value);
+  render();
 });
 
 document.querySelector("#reset").addEventListener("click", () => {

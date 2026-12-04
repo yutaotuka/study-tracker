@@ -1,6 +1,6 @@
 // 画面描画（DOM組み立てのみ。イベント登録は main.js 側）
-import { PLAN } from "./data.js?v=31";
-import * as store from "./storage.js?v=31";
+import { PLAN } from "./data.js?v=32";
+import * as store from "./storage.js?v=32";
 import {
   CATS,
   CAT_CLASS,
@@ -16,7 +16,7 @@ import {
   TRACK_LIST,
   TRACK_CLASS,
   wdOf,
-} from "./utils.js?v=31";
+} from "./utils.js?v=32";
 
 // ---------- 集計 ----------
 export function weekStats(weekNo) {
@@ -182,12 +182,62 @@ export function refDetail(refs) {
 }
 
 // ---------- サマリー ----------
-// 今日（期間外なら初日）の目安パネル
+// ★12/4（v6.24）：サマリーで見る日。null なら今日。前日・翌日ボタンで動かす
+let viewDate = null;
+export function getViewDate() {
+  return viewDate || todayIso();
+}
+// step: -1/+1 で前後の日へ。"today" で今日へ戻す。日付文字列ならその日へ
+export function moveViewDate(step) {
+  const days = PLAN.days;
+  if (step === "today") { viewDate = null; return; }
+  if (typeof step === "string") {
+    viewDate = days.some((d) => d.date === step) && step !== todayIso() ? step : null;
+    return;
+  }
+  const cur = getViewDate();
+  let i = days.findIndex((d) => d.date === cur);
+  if (i < 0) i = cur < days[0].date ? -1 : days.length; // 期間外から入るとき
+  const j = Math.max(0, Math.min(days.length - 1, i + step));
+  viewDate = days[j].date === todayIso() ? null : days[j].date;
+}
+
+function dayNav(day, isToday) {
+  const days = PLAN.days;
+  const i = days.findIndex((d) => d.date === day.date);
+  const btn = (label, nav, disabled, title) =>
+    el("button", {
+      class: "day-nav-btn",
+      text: label,
+      attrs: { type: "button", "data-day-nav": nav, title, ...(disabled ? { disabled: "" } : {}) },
+    });
+  return el("div", {
+    class: "day-nav",
+    children: [
+      btn("◀ 前日", "-1", i <= 0, "前の日の予定を見る"),
+      btn("今日", "today", isToday, "今日に戻る"),
+      btn("翌日 ▶", "1", i >= days.length - 1, "次の日の予定を見る"),
+      el("input", {
+        class: "day-nav-date",
+        attrs: {
+          type: "date", "data-day-nav-date": "",
+          min: days[0].date, max: days[days.length - 1].date, value: day.date,
+          "aria-label": "日付を選んで見る",
+        },
+      }),
+    ],
+  });
+}
+
+// 今日（または前後に動かした日。期間外なら初日）の目安パネル
 export function renderToday(root) {
-  const iso = todayIso();
-  const today = PLAN.days.find((d) => d.date === iso);
-  const day = today || PLAN.days[0];
-  const outOfRange = !today;
+  const realToday = todayIso();
+  const iso = getViewDate();
+  const found = PLAN.days.find((d) => d.date === iso);
+  const day = found || PLAN.days[0];
+  const outOfRange = !found;
+  const isToday = !viewDate && !outOfRange;
+  const diff = Math.round((Date.parse(day.date) - Date.parse(realToday)) / 86400000);
 
   const isSpare = day.plan.length === 0 && !day.done && !day.rest;
   const isRest = !!day.rest;
@@ -215,7 +265,11 @@ export function renderToday(root) {
         el("header", {
           children: [
             el("h2", {
-              text: outOfRange ? "初日の目安" : "今日やることの目安",
+              text: outOfRange
+                ? "初日の目安"
+                : isToday
+                  ? "今日やることの目安"
+                  : `${diff < 0 ? `${-diff}日前` : `${diff}日後`}にやることの目安`,
             }),
             el("span", {
               class: "meta",
@@ -231,6 +285,14 @@ export function renderToday(root) {
             }),
           ],
         }),
+        dayNav(day, isToday),
+        !outOfRange && !isToday
+          ? el("p", {
+              class: "view-other-day",
+              text: `${fmtDate(day.date)}（${day.wd}）の予定を表示しています（今日は${fmtDate(realToday)}）。` +
+                "記録やチェックはこの日の分として保存されます。",
+            })
+          : null,
         outOfRange
           ? el("p", {
               class: "muted",
@@ -412,7 +474,7 @@ export function todayChecks(day) {
     children: [
       el("h3", {
         children: [
-          el("span", { text: "今日の理解度チェック" }),
+          el("span", { text: day.date === todayIso() ? "今日の理解度チェック" : `${fmtDate(day.date)}の理解度チェック` }),
           el("span", {
             class: "ck-count",
             text: `${answered} / ${items.length}`,
@@ -511,7 +573,7 @@ function todayLog(day) {
     class: "today-log",
     attrs: { "data-date": day.date },
     children: [
-      el("h3", { text: "今日の記録" }),
+      el("h3", { text: day.date === todayIso() ? "今日の記録" : `${fmtDate(day.date)}の記録` }),
       el("div", { class: "num-row", children: nums }),
       el("p", {
         class: "total-line",

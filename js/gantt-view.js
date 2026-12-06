@@ -1,9 +1,9 @@
 // ★12/3（v6.19）：ガントチャート。大きめのカテゴリ → タスク（→ 手順）で期間と進み具合を見る
 // 手順の期間は日の割り当て（PLAN.days[].plan）から計算する。日付を手で持たないので、
 // 計画をずらしてもここは直さなくてよい。
-import * as store from "./storage.js?v=32";
-import { el, fmtDate, todayIso } from "./utils.js?v=32";
-import { PLAN } from "./data.js?v=32";
+import * as store from "./storage.js?v=33";
+import { el, fmtDate, todayIso } from "./utils.js?v=33";
+import { PLAN } from "./data.js?v=33";
 
 const DAY = 86400000;
 const toMs = (iso) => Date.parse(`${iso}T00:00:00Z`);

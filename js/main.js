@@ -1,10 +1,10 @@
 // 初期化・ルーティング・イベント登録
-import * as store from "./storage.js?v=33";
-import * as view from "./render.js?v=33";
-import * as sync from "./sync.js?v=33";
-import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=33";
-import { PLAN } from "./data.js?v=33";
-import * as gantt from "./gantt-view.js?v=33";
+import * as store from "./storage.js?v=35";
+import * as view from "./render.js?v=35";
+import * as sync from "./sync.js?v=35";
+import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=35";
+import { PLAN } from "./data.js?v=35";
+import * as gantt from "./gantt-view.js?v=35";
 
 const main = document.querySelector("#main");
 const nav = document.querySelector("#nav");
@@ -12,7 +12,8 @@ const nav = document.querySelector("#nav");
 const VIEWS = ["summary", "gantt", "steps", "tasks", "logs", "refs", "dokushu", "rules"];
 
 const filters = {
-  steps: { week: "all", cat: "all", q: "", hideDone: false, coreOnly: false },
+  // ★v6.26：開いたときは今週を出す（期間外なら全週）
+  steps: { week: (() => { const w = weekOf(PLAN.days, todayIso()); return w == null ? "all" : String(w); })(), cat: "all", q: "", hideDone: false, coreOnly: false },
   tasks: { track: "all", week: "all", scope: "active" },
   logs: { week: "all" },
   refs: { track: "all" },
@@ -25,8 +26,8 @@ let dokushu = null;
 async function loadDokushu() {
   if (!dokushu) {
     const [data, dview] = await Promise.all([
-      import("./dokushu.js?v=33"),
-      import("./dokushu-view.js?v=33"),
+      import("./dokushu.js?v=35"),
+      import("./dokushu-view.js?v=35"),
     ]);
     dokushu = { data: data.DOKUSHU, view: dview };
   }

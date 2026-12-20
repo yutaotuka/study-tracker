@@ -1,15 +1,15 @@
 // 初期化・ルーティング・イベント登録
-import * as store from "./storage.js?v=35";
-import * as view from "./render.js?v=35";
-import * as sync from "./sync.js?v=35";
-import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=35";
-import { PLAN } from "./data.js?v=35";
-import * as gantt from "./gantt-view.js?v=35";
+import * as store from "./storage.js?v=36";
+import * as view from "./render.js?v=36";
+import * as sync from "./sync.js?v=36";
+import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=36";
+import { PLAN } from "./data.js?v=36";
+import * as gantt from "./gantt-view.js?v=36";
 
 const main = document.querySelector("#main");
 const nav = document.querySelector("#nav");
 
-const VIEWS = ["summary", "gantt", "steps", "tasks", "logs", "refs", "dokushu", "rules"];
+const VIEWS = ["summary", "gantt", "steps", "tasks", "logs", "refs", "dokushu", "tsq", "rules"];
 
 const filters = {
   // ★v6.26：開いたときは今週を出す（期間外なら全週）
@@ -18,6 +18,7 @@ const filters = {
   logs: { week: "all" },
   refs: { track: "all" },
   dokushu: { round: "r2", ch: "all", show: "all" },
+  tsq: { round: "r2", ch: "all", show: "all" },
   gantt: { range: "plan", steps: false, closed: [] },
 };
 
@@ -26,8 +27,8 @@ let dokushu = null;
 async function loadDokushu() {
   if (!dokushu) {
     const [data, dview] = await Promise.all([
-      import("./dokushu.js?v=35"),
-      import("./dokushu-view.js?v=35"),
+      import("./dokushu.js?v=36"),
+      import("./dokushu-view.js?v=36"),
     ]);
     dokushu = { data: data.DOKUSHU, view: dview };
   }
@@ -51,6 +52,36 @@ async function renderDokushu() {
   }
 }
 
+// TS本問題タブ（2周目の予想問題）。独習JSタブと同じ部品・同じ保存先を使う
+let tsq = null;
+async function loadTsq() {
+  if (!tsq) {
+    const [data, dview] = await Promise.all([
+      import("./tsq.js?v=36"),
+      import("./dokushu-view.js?v=36"),
+    ]);
+    tsq = { data: data.TSQ, view: dview };
+  }
+  return tsq;
+}
+
+async function renderTsq() {
+  main.replaceChildren(el("p", { class: "muted", text: "問題を読み込み中…" }));
+  try {
+    const d = await loadTsq();
+    if (currentView() !== "tsq") return;
+    d.view.renderDokushu(main, filters.tsq, d.data);
+  } catch (err) {
+    console.error(err);
+    main.replaceChildren(
+      el("p", {
+        class: "empty",
+        text: "TS本の問題（js/tsq.js）が読み込めませんでした。ファイルがあるか確認し、Cmd+Shift+R で再読み込みしてください。",
+      })
+    );
+  }
+}
+
 function currentView() {
   const hash = location.hash.replace("#", "");
   return VIEWS.includes(hash) ? hash : "summary";
@@ -68,6 +99,7 @@ function render() {
   else if (v === "logs") view.renderLogs(main, filters.logs);
   else if (v === "refs") view.renderRefs(main, filters.refs);
   else if (v === "dokushu") renderDokushu();
+  else if (v === "tsq") renderTsq();
   else view.renderRules(main);
 }
 
@@ -119,10 +151,11 @@ main.addEventListener("click", (e) => {
 
   // 独習JSの○△×（理解度チェックとは別に保存する）
   const dkBtn = e.target.closest("button[data-dk]");
-  if (dkBtn && dokushu) {
+  const book = currentView() === "tsq" ? tsq : dokushu;
+  if (dkBtn && book) {
     const { dk, dkRound, result } = dkBtn.dataset;
     store.setDokushu(dk, dkRound, result);
-    dokushu.view.refreshItem(main, dokushu.data, dk, dkRound);
+    book.view.refreshItem(main, book.data, dk, dkRound);
     return;
   }
 
@@ -305,8 +338,13 @@ main.addEventListener("change", (e) => {
   }
   if (e.target.matches("select.dk-round, select.dk-ch, select.dk-show")) {
     const key = { "dk-round": "round", "dk-ch": "ch", "dk-show": "show" }[e.target.className];
-    filters.dokushu[key] = e.target.value;
-    renderDokushu();
+    if (currentView() === "tsq") {
+      filters.tsq[key] = e.target.value;
+      renderTsq();
+    } else {
+      filters.dokushu[key] = e.target.value;
+      renderDokushu();
+    }
   }
   if (e.target.matches("select.ref-filter")) {
     filters.refs.track = e.target.value;

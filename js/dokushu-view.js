@@ -1,7 +1,8 @@
-// 独習JSタブ（2周目・3周目の問題）。計画とは別枠なので、達成率・日次ログには数えない。
-// 問題データ（dokushu.js・約650KB）は、このタブを開いたときだけ読み込む。
-import * as store from "./storage.js?v=35";
-import { el } from "./utils.js?v=35";
+// 独習JSタブ（2周目・3周目の問題）と TS本問題タブ（2周目の予想問題）。計画の達成率・日次ログには数えない。
+// 問題データ（dokushu.js・約650KB／tsq.js・約210KB）は、タブを開いたときだけ読み込む。
+// data.rounds があればその周だけ（TS本は2周目だけ）、data.lead があればその説明文を出す。
+import * as store from "./storage.js?v=36";
+import { el } from "./utils.js?v=36";
 
 export const ROUNDS = [
   { key: "r2", label: "2周目（予想する）" },
@@ -20,6 +21,14 @@ export const SHOWS = [
   { value: "weak", label: "△と×だけ" },
   { value: "star", label: "★だけ" },
 ];
+
+function roundsOf(data) {
+  return data.rounds || ROUNDS;
+}
+
+function shortLabel(r) {
+  return r.short || (r.key === "r2" ? "2周" : "3周");
+}
 
 function allItems(data) {
   return data.chapters.flatMap((c) => c.items);
@@ -43,7 +52,7 @@ function statLine(data, round) {
   const items = allItems(data);
   const c = counts(items, round);
   const done = items.length - c.none;
-  const label = ROUNDS.find((r) => r.key === round).label;
+  const label = roundsOf(data).find((r) => r.key === round).label;
   const bar = el("div", { class: "dk-bar" });
   for (const k of ["o", "d", "x"]) {
     const seg = el("span", { class: `dk-seg dk-${k}` });
@@ -71,23 +80,23 @@ function html(cls, markup) {
 }
 
 /** 1項分。round の問題と答え、○△×ボタンを出す */
-export function itemCard(it, round, open = false) {
+export function itemCard(it, round, open = false, rounds = ROUNDS) {
   const cur = store.getDokushu(it.id, round);
   const pills = el("span", {
     class: "dk-pills",
-    children: ROUNDS.map((r) => {
+    children: rounds.map((r) => {
       const v = store.getDokushu(it.id, r.key);
       const mark = RESULTS.find((x) => x.key === v)?.label || "－";
       return el("span", {
         class: `dk-pill${v ? ` dk-${v}` : ""}${r.key === round ? " cur" : ""}`,
-        text: `${r.key === "r2" ? "2周" : "3周"} ${mark}`,
+        text: `${shortLabel(r)} ${mark}`,
       });
     }),
   });
 
   const summary = el("summary", {
     children: [
-      el("span", { class: "dk-id", text: it.id }),
+      el("span", { class: "dk-id", text: it.label || it.id }),
       el("span", { class: "dk-title", text: it.title }),
       it.star ? el("span", { class: "chip dk-star", text: "★" }) : null,
       ...it.marks.map((m) => el("span", { class: "chip dk-mark", text: m })),
@@ -137,26 +146,29 @@ export function renderDokushu(root, filters, data) {
   root.replaceChildren();
   const { round, ch, show } = filters;
 
+  const rounds = roundsOf(data);
   root.appendChild(
     el("p", {
       class: "lead",
       text:
+        data.lead ||
         "独習JavaScriptの2周目・3周目です。計画とは別枠なので、サマリーの達成率や日次ログには数えません。" +
-        "本の項を読んだら、その項の問題を解いて○△×を付けます。外したものは weak-points.md に1行。",
+          "本の項を読んだら、その項の問題を解いて○△×を付けます。外したものは weak-points.md に1行。",
     })
   );
 
   root.appendChild(
     el("div", {
       class: "dk-stats",
-      children: ROUNDS.map((r) => statLine(data, r.key)),
+      children: rounds.map((r) => statLine(data, r.key)),
     })
   );
 
   const bar = el("div", { class: "toolbar" });
   const rSel = el("select", { class: "dk-round" });
-  for (const r of ROUNDS) rSel.appendChild(el("option", { text: r.label, attrs: { value: r.key } }));
+  for (const r of rounds) rSel.appendChild(el("option", { text: r.label, attrs: { value: r.key } }));
   rSel.value = round;
+  if (rounds.length < 2) rSel.hidden = true;
   const cSel = el("select", { class: "dk-ch" });
   cSel.appendChild(el("option", { text: "全章", attrs: { value: "all" } }));
   for (const c of data.chapters) {
@@ -196,8 +208,9 @@ export function renderDokushu(root, filters, data) {
         ],
       })
     );
+    if (c.note) root.appendChild(html("dk-md dk-ch-note", c.note));
     const list = el("div", { class: "dk-list" });
-    for (const it of items) list.appendChild(itemCard(it, round));
+    for (const it of items) list.appendChild(itemCard(it, round, false, rounds));
     root.appendChild(list);
     shown += items.length;
   }
@@ -209,8 +222,8 @@ export function refreshItem(root, data, id, round) {
   const chapter = data.chapters.find((c) => c.items.some((it) => it.id === id));
   const it = chapter.items.find((x) => x.id === id);
   const old = root.querySelector(`[data-dk-item="${id}"]`);
-  if (old) old.replaceWith(itemCard(it, round, old.open));
-  for (const r of ROUNDS) {
+  if (old) old.replaceWith(itemCard(it, round, old.open, roundsOf(data)));
+  for (const r of roundsOf(data)) {
     const s = root.querySelector(`[data-dk-stat="${r.key}"]`);
     if (s) s.replaceWith(statLine(data, r.key));
   }

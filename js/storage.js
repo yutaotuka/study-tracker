@@ -13,6 +13,9 @@ const EMPTY = {
   checks: {},
   // 独習JS 2周目・3周目（計画とは別枠）。項IDごとに { r2: "o"|"d"|"x", r3: ... }
   dokushu: {},
+  // ★12/21（v6.29）：夜の枠でやった回。回ID（"教材キー@最初の単位"）ごとに { m: 教材キー, u0, u1, d: 押した日 }
+  // 単位の範囲で持つので、回の割り方（30分↔45分）が変わっても教材の進み具合は残る
+  evening: {},
   updatedAt: null,
 };
 
@@ -107,6 +110,19 @@ export function setDokushu(id, round, result) {
   else cur[round] = result;
   if (Object.keys(cur).length) state.dokushu[id] = cur;
   else delete state.dokushu[id];
+  persist();
+}
+
+/** 夜の回を「済」にしたか */
+export function isEveningDone(id) {
+  return !!state.evening?.[id];
+}
+
+/** 夜の回の「済」を付け外しする（session は PLAN.evening.sessions の1件） */
+export function toggleEvening(session, today) {
+  if (!state.evening) state.evening = {};
+  if (state.evening[session.id]) delete state.evening[session.id];
+  else state.evening[session.id] = { m: session.mat, u0: session.u0, u1: session.u1, d: today };
   persist();
 }
 

@@ -1,6 +1,6 @@
 // 画面描画（DOM組み立てのみ。イベント登録は main.js 側）
-import { PLAN } from "./data.js?v=36";
-import * as store from "./storage.js?v=36";
+import { PLAN } from "./data.js?v=37";
+import * as store from "./storage.js?v=37";
 import {
   CATS,
   CAT_CLASS,
@@ -16,7 +16,7 @@ import {
   TRACK_LIST,
   TRACK_CLASS,
   wdOf,
-} from "./utils.js?v=36";
+} from "./utils.js?v=37";
 
 // ---------- 集計 ----------
 export function weekStats(weekNo) {
@@ -336,6 +336,7 @@ export function renderToday(root) {
 }
 
 // ★12/3（v6.19）：夜の枠。月・火・木の18:30〜。朝の割り当て・達成率とは別に出す
+// ★12/21（v6.29）：1/4から45分。済ボタン・見直し（1/28）の案内・夜の枠タブへのリンクを足した
 export function eveningBox(day) {
   const ev = PLAN.evening;
   if (!ev || day.date < ev.from || !ev.weekdays.includes(day.wd)) return null;
@@ -343,21 +344,39 @@ export function eveningBox(day) {
   const i = sessions.findIndex((x) => x.date === day.date);
   const cur = i >= 0 ? sessions[i] : null;
   const next = i >= 0 ? sessions[i + 1] : sessions.find((x) => x.date > day.date);
+  const slot = [...(ev.slots || [])].reverse().find((s) => day.date >= s.from);
+  const time = cur ? cur.time : slot ? slot.time : ev.time;
+  const minutes = cur ? cur.slot : slot ? slot.minutes : ev.minutes;
+  const video = slot ? slot.video : 20;
+  const isReview = ev.review && ev.review.date === day.date;
   return el("div", {
     class: "evening-box",
     children: [
-      el("h3", { text: `★夜の予定（${ev.time}・${ev.minutes}分）` }),
+      el("h3", { text: `★夜の予定（${time}・${minutes}分）` }),
+      isReview
+        ? el("p", {
+            class: "ev-review due",
+            text: `★今日は見直しの日：${ev.review.title}。${ev.review.rule}（材料は「夜の枠」タブ）`,
+          })
+        : null,
       cur
         ? el("p", {
             children: [
               el("strong", { text: `第${cur.no}回 ${cur.course}` }),
-              el("span", { class: "muted", text: cur.minutes ? `（動画 約${cur.minutes}分）` : "" }),
+              el("span", {
+                class: "muted",
+                text: cur.minutes ? `（${cur.mat === "nondesign" || cur.mat === "ux-psy" || cur.mat === "chinmoku" ? "読む量" : "動画"} 約${cur.minutes}分）` : "",
+              }),
+              doneButton(cur),
             ],
           })
         : el("p", { class: "muted", text: "この日は夜の回がありません（年末年始など）。" }),
       cur ? el("ul", { children: cur.what.map((w) => el("li", { text: w })) }) : null,
       cur && !cur.course.startsWith("独習JS")
-        ? el("p", { class: "muted", text: "動画は20分まで。残りの10分で手元で試すか、明日の仕事で試すことを1行メモする。" })
+        ? el("p", {
+            class: "muted",
+            text: `動画・読むのは${video}分まで。残りの${minutes - video}分で手元で試すか、明日の仕事で試すことを1行メモする。`,
+          })
         : null,
       next
         ? el("p", {
@@ -365,8 +384,24 @@ export function eveningBox(day) {
             text: `次回 ${fmtDate(next.date)}（${next.wd}）：${next.course} ${next.what[0]}${next.what.length > 1 ? " ほか" : ""}`,
           })
         : null,
-      el("p", { class: "muted", text: ev.note }),
+      el("p", {
+        class: "muted",
+        children: [
+          el("span", { text: ev.note + " " }),
+          el("a", { text: "夜の枠タブ", attrs: { href: "#evening" } }),
+        ],
+      }),
     ],
+  });
+}
+
+// 夜の回の済ボタン（evening-view.js と同じ見た目。循環importを避けてここにも置く）
+function doneButton(ss) {
+  const on = store.isEveningDone(ss.id);
+  return el("button", {
+    class: `ev-done${on ? " on" : ""}`,
+    text: on ? "✓ 済" : "済にする",
+    attrs: { type: "button", "data-ev-id": ss.id, "aria-pressed": on ? "true" : "false" },
   });
 }
 

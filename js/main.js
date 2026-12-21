@@ -1,15 +1,16 @@
 // 初期化・ルーティング・イベント登録
-import * as store from "./storage.js?v=36";
-import * as view from "./render.js?v=36";
-import * as sync from "./sync.js?v=36";
-import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=36";
-import { PLAN } from "./data.js?v=36";
-import * as gantt from "./gantt-view.js?v=36";
+import * as store from "./storage.js?v=37";
+import * as view from "./render.js?v=37";
+import * as sync from "./sync.js?v=37";
+import { debounce, todayIso, weekOf, periodLabel, el } from "./utils.js?v=37";
+import { PLAN } from "./data.js?v=37";
+import * as gantt from "./gantt-view.js?v=37";
+import * as evening from "./evening-view.js?v=37";
 
 const main = document.querySelector("#main");
 const nav = document.querySelector("#nav");
 
-const VIEWS = ["summary", "gantt", "steps", "tasks", "logs", "refs", "dokushu", "tsq", "rules"];
+const VIEWS = ["summary", "gantt", "evening", "steps", "tasks", "logs", "refs", "dokushu", "tsq", "rules"];
 
 const filters = {
   // ★v6.26：開いたときは今週を出す（期間外なら全週）
@@ -27,8 +28,8 @@ let dokushu = null;
 async function loadDokushu() {
   if (!dokushu) {
     const [data, dview] = await Promise.all([
-      import("./dokushu.js?v=36"),
-      import("./dokushu-view.js?v=36"),
+      import("./dokushu.js?v=37"),
+      import("./dokushu-view.js?v=37"),
     ]);
     dokushu = { data: data.DOKUSHU, view: dview };
   }
@@ -57,8 +58,8 @@ let tsq = null;
 async function loadTsq() {
   if (!tsq) {
     const [data, dview] = await Promise.all([
-      import("./tsq.js?v=36"),
-      import("./dokushu-view.js?v=36"),
+      import("./tsq.js?v=37"),
+      import("./dokushu-view.js?v=37"),
     ]);
     tsq = { data: data.TSQ, view: dview };
   }
@@ -94,6 +95,7 @@ function render() {
   }
   if (v === "summary") view.renderSummary(main);
   else if (v === "gantt") gantt.renderGantt(main, filters.gantt, render);
+  else if (v === "evening") evening.renderEvening(main);
   else if (v === "steps") view.renderSteps(main, filters.steps);
   else if (v === "tasks") view.renderTasks(main, filters.tasks);
   else if (v === "logs") view.renderLogs(main, filters.logs);
@@ -105,6 +107,19 @@ function render() {
 
 // ---------- イベント委譲（main配下のクリックを1箇所で処理） ----------
 main.addEventListener("click", (e) => {
+  // ★v6.29：夜の回の「済」。開いていた一覧とスクロール位置はそのまま残す
+  const evBtn = e.target.closest("button[data-ev-id]");
+  if (evBtn) {
+    const ss = evening.sessionById(evBtn.dataset.evId);
+    if (!ss) return;
+    store.toggleEvening(ss, todayIso());
+    const open = [...main.querySelectorAll("details.ev-group[open]")].map((d) => d.dataset.mat);
+    const y = window.scrollY;
+    render();
+    for (const d of main.querySelectorAll("details.ev-group")) d.open = open.includes(d.dataset.mat) || d.open;
+    window.scrollTo(0, y);
+    return;
+  }
   // ★v6.24：サマリーの前日・今日・翌日
   const navBtn = e.target.closest("button[data-day-nav]");
   if (navBtn) {

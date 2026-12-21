@@ -1,8 +1,8 @@
 // 独習JSタブ（2周目・3周目の問題）と TS本問題タブ（2周目の予想問題）。計画の達成率・日次ログには数えない。
 // 問題データ（dokushu.js・約650KB／tsq.js・約210KB）は、タブを開いたときだけ読み込む。
 // data.rounds があればその周だけ（TS本は2周目だけ）、data.lead があればその説明文を出す。
-import * as store from "./storage.js?v=36";
-import { el } from "./utils.js?v=36";
+import * as store from "./storage.js?v=37";
+import { el } from "./utils.js?v=37";
 
 export const ROUNDS = [
   { key: "r2", label: "2周目（予想する）" },

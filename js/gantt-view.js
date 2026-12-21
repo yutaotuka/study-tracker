@@ -1,9 +1,9 @@
 // ★12/3（v6.19）：ガントチャート。大きめのカテゴリ → タスク（→ 手順）で期間と進み具合を見る
 // 手順の期間は日の割り当て（PLAN.days[].plan）から計算する。日付を手で持たないので、
 // 計画をずらしてもここは直さなくてよい。
-import * as store from "./storage.js?v=36";
-import { el, fmtDate, todayIso } from "./utils.js?v=36";
-import { PLAN } from "./data.js?v=36";
+import * as store from "./storage.js?v=37";
+import { el, fmtDate, todayIso } from "./utils.js?v=37";
+import { PLAN } from "./data.js?v=37";
 
 const DAY = 86400000;
 const toMs = (iso) => Date.parse(`${iso}T00:00:00Z`);
@@ -355,7 +355,7 @@ export function renderGantt(root, filters, rerender) {
       catRow(
         "ev",
         "夜の枠",
-        `${ev.weekdays.join("・")} ${ev.time} ${ev.minutes}分`,
+        `${ev.weekdays.join("・")} ${ev.time} ${(ev.slots || []).map((x) => `${x.minutes}分`).join("→") || `${ev.minutes}分`}`,
         bar("cat-ev", ev.from, (ev.sessions || []).at(-1)?.date || planEnd, null, "夜の枠", `${fmtDate(ev.from)}〜${fmtDate((ev.sessions || []).at(-1)?.date || planEnd)}・朝の達成率には数えない`)
       )
     );
@@ -371,7 +371,7 @@ export function renderGantt(root, filters, rerender) {
         const from = g.items[0].date;
         const to = g.items.at(-1).date;
         if (!inRange(from, to)) return;
-        const doneNote = `${g.items.length}回`;
+        const doneNote = `${g.items.filter((x) => store.isEveningDone(x.id)).length}/${g.items.length}回`;
         rows.push(
           taskRow(
             "gantt-task",
@@ -386,8 +386,8 @@ export function renderGantt(root, filters, rerender) {
             taskRow(
               "gantt-step",
               `第${ss.no}回 ${ss.what.join(" ／ ")}`,
-              ss.minutes ? `${ss.minutes}分` : "",
-              bar("cat-ev step", ss.date, ss.date, null, ss.what.join(" ／ "), `${fmtDate(ss.date)}（${ss.wd}）`)
+              (store.isEveningDone(ss.id) ? "✓ " : "") + (ss.minutes ? `${ss.minutes}分` : ""),
+              bar("cat-ev step", ss.date, ss.date, store.isEveningDone(ss.id) ? 1 : 0, ss.what.join(" ／ "), `${fmtDate(ss.date)}（${ss.wd}）`)
             )
           );
         }

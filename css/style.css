@@ -1692,3 +1692,30 @@ details.dk-ans > summary { cursor: pointer; color: var(--accent); font-weight: 6
 .day-nav-date { padding: 3px 6px; border: 1px solid var(--line, #ccc); border-radius: 6px; font: inherit; background: var(--card, #fff); color: inherit; }
 .view-other-day { margin: 0 0 10px; padding: 6px 10px; border-left: 4px solid #e0a100; background: rgba(224,161,0,.12); border-radius: 4px; }
 .dk-ch-note { margin: -4px 0 10px; font-size: 0.9em; color: var(--muted); }
+
+/* ★12/21（v6.29）：夜の枠タブと済ボタン */
+.ev-done { margin-left: 8px; padding: 2px 10px; font-size: 0.85rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); cursor: pointer; }
+.ev-done.on { background: var(--cc); border-color: var(--cc); color: #fff; }
+.ev-review { margin: 8px 0; padding: 8px 12px; border: 1px dashed var(--cc); border-radius: var(--radius); background: var(--panel); }
+.ev-review.due { border-style: solid; border-width: 2px; }
+.ev-review p { margin: 4px 0 0; }
+.ev-total { margin: 10px 0; }
+.ev-total p { margin: 2px 0; }
+.ev-mats { display: grid; gap: 8px; margin: 6px 0 14px; }
+.ev-mat { display: grid; grid-template-columns: 1fr 160px 44px; gap: 4px 10px; align-items: center; padding: 6px 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+.ev-mat.now { border-left: 4px solid var(--cc); }
+.ev-mat-head { min-width: 0; }
+.ev-bar { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+.ev-fill { display: block; height: 100%; background: var(--cc); }
+.ev-pct { text-align: right; font-variant-numeric: tabular-nums; }
+.ev-group { margin: 6px 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); padding: 4px 10px; }
+.ev-group summary { cursor: pointer; padding: 4px 0; font-weight: 600; }
+.ev-list { list-style: none; margin: 4px 0; padding: 0; }
+.ev-item { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; padding: 5px 0; border-top: 1px solid var(--line); }
+.ev-item .ev-done { margin-left: 0; }
+.ev-item.done .ev-what { color: var(--muted); }
+.ev-item.late .ev-date { color: #c0392b; font-weight: 600; }
+.ev-item.today { background: rgba(0, 0, 0, 0.04); }
+.ev-date { min-width: 6.5em; }
+.ev-what { flex: 1 1 280px; }
+@media (max-width: 640px) { .ev-mat { grid-template-columns: 1fr 44px; } .ev-bar { grid-column: 1 / -1; grid-row: 2; } }

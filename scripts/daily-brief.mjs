@@ -101,8 +101,9 @@ export function buildMessage(plan, progress, dateIso) {
   const ev = plan.evening;
   if (ev && day.date >= ev.from && ev.weekdays.includes(day.wd)) {
     lines.push("");
-    lines.push(`*夜の予定（${ev.time}・${ev.minutes}分）*`);
     const cur = (ev.sessions || []).find((x) => x.date === day.date);
+    lines.push(`*夜の予定（${cur ? cur.time : ev.time}・${cur ? cur.slot : ev.minutes}分）*`);
+    if (ev.review && ev.review.date === day.date) lines.push(`• ★今日は見直し：${ev.review.title}`);
     if (cur) {
       lines.push(`• 第${cur.no}回 ${cur.course}`);
       for (const w of cur.what) lines.push(`  ▸ ${w}`);
